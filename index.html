@@ -1,0 +1,2138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>The Bible Examined</title>
+<meta name="description" content="An indexed examination of biblical cruelty, violence, genital mutilation, slavery, religious persecution and contradictions.">
+<meta property="og:title" content="The Bible Examined">
+<meta property="og:description" content="An indexed examination of biblical cruelty, violence, genital mutilation, slavery, religious persecution and contradictions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrbang21.github.io/bible/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@MrBang21">
+<style>
+:root {
+	color-scheme: dark;
+
+	--bg: oklch(0.155 0.012 255);
+	--surface: oklch(0.198 0.014 255);
+	--surface-raised: oklch(0.238 0.016 255);
+	--surface-hover: oklch(0.285 0.018 255);
+
+	--border: oklch(0.33 0.018 255);
+	--border-strong: oklch(0.48 0.025 255);
+	--text: oklch(0.935 0.008 255);
+	--muted: oklch(0.71 0.018 255);
+
+	--accent: oklch(0.79 0.135 75);
+	--accent-hover: oklch(0.86 0.145 75);
+
+	--related-hue: 245;
+	--contradict-hue: 22;
+	--danger: oklch(0.72 0.17 25);
+
+	--radius: 12px;
+	--radius-small: 7px;
+	--max-width: 1440px;
+
+	--font: Inter, ui-sans-serif, system-ui, -apple-system,
+		BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+	/* Category hues (OKLCH hue angles) */
+	--hue-genital_mutilation: 12;
+	--hue-bodily_mutilation: 18;
+	--hue-sexual_violence: 6;
+	--hue-killing: 25;
+	--hue-infanticide: 30;
+	--hue-genocide: 36;
+	--hue-human_sacrifice: 44;
+	--hue-cruelty_and_torture: 54;
+	--hue-death_penalty: 68;
+	--hue-slavery: 80;
+	--hue-genetic_discrimination: 96;
+	--hue-religious_persecution: 112;
+	--hue-bodily_autonomy: 145;
+	--hue-subjugation_of_women: 175;
+	--hue-family_violence: 202;
+	--hue-child_abuse: 224;
+	--hue-war_crimes: 250;
+	--hue-collective_punishment: 274;
+	--hue-human_rights: 338;
+	--hue-other: 260;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font);
+	line-height: 1.6;
+	text-wrap: pretty;
+
+	a {
+		color: var(--accent);
+		text-decoration: none;
+
+		&:hover {
+			color: var(--accent-hover);
+		}
+	}
+
+	button,
+	input,
+	select {
+		font: inherit;
+	}
+
+	button {
+		cursor: pointer;
+	}
+}
+
+header {
+	background: linear-gradient(
+		135deg,
+		oklch(0.24 0.025 255),
+		oklch(0.175 0.014 255)
+	);
+	border-bottom: 1px solid var(--border);
+
+	.header-inner {
+		max-width: var(--max-width);
+		margin-inline: auto;
+		padding: 48px 24px 40px;
+	}
+
+	.eyebrow {
+		margin-bottom: 12px;
+		color: var(--accent);
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+	}
+
+	h1 {
+		margin: 0 0 10px;
+		font-size: clamp(2rem, 5vw, 3.35rem);
+		letter-spacing: -0.04em;
+		line-height: 1.12;
+		text-wrap: balance;
+	}
+
+	.subtitle {
+		max-width: 75ch;
+		color: var(--muted);
+		font-size: 1.05rem;
+	}
+}
+
+main {
+	max-width: var(--max-width);
+	margin-inline: auto;
+	padding: 28px 24px 72px;
+}
+
+.stats {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	margin-bottom: 24px;
+
+	.stat {
+		padding: 18px 20px;
+		background: var(--surface);
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+
+		strong {
+			display: block;
+			color: var(--accent);
+			font-size: 1.8rem;
+			font-variant-numeric: tabular-nums;
+			line-height: 1.25;
+		}
+
+		span {
+			color: var(--muted);
+			font-size: 0.85rem;
+		}
+	}
+}
+
+.controls {
+	padding: 20px;
+	margin-bottom: 26px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+
+	.control-grid {
+		display: grid;
+		grid-template-columns: minmax(220px, 1.75fr) repeat(4, minmax(150px, 1fr));
+		gap: 12px;
+	}
+
+	.control {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+		min-width: 0;
+
+		label {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			color: var(--muted);
+			font-size: 0.8rem;
+			font-weight: 650;
+
+			kbd {
+				padding: 1px 6px;
+				background: var(--surface-raised);
+				border: 1px solid var(--border);
+				border-radius: 4px;
+				color: var(--muted);
+				font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+				font-size: 0.7rem;
+				font-weight: 500;
+			}
+		}
+
+		input,
+		select {
+			width: 100%;
+			min-width: 0;
+			min-height: 42px;
+			padding: 9px 12px;
+			background: var(--surface-raised);
+			border: 1px solid var(--border);
+			border-radius: var(--radius-small);
+			color: var(--text);
+			outline: none;
+			transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+
+			&:hover {
+				border-color: var(--border-strong);
+			}
+
+			&:focus-visible {
+				border-color: var(--accent);
+				box-shadow: 0 0 0 3px oklch(0.79 0.135 75 / 0.18);
+			}
+		}
+	}
+
+	.control-actions {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 12px;
+		margin-top: 16px;
+		flex-wrap: wrap;
+	}
+}
+
+/* ---------------------------------------------------
+	Modern Customizable Select (appearance: base-select)
+--------------------------------------------------- */
+
+@supports (appearance: base-select) {
+	select,
+	::picker(select) {
+		appearance: base-select;
+	}
+
+	.controls .control select {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 8px;
+		padding: 8px 12px;
+		cursor: pointer;
+
+		&:open {
+			border-color: var(--accent);
+			background: var(--surface-hover);
+		}
+
+		&::picker-icon {
+			color: var(--muted);
+			font-size: 0.75rem;
+			transition: rotate 0.18s ease, color 0.15s ease;
+		}
+
+		&:hover::picker-icon,
+		&:open::picker-icon {
+			color: var(--accent);
+		}
+
+		&:open::picker-icon {
+			rotate: 180deg;
+		}
+
+		> button {
+			display: flex;
+			align-items: center;
+			flex: 1;
+			min-width: 0;
+			padding: 0;
+			background: none;
+			border: 0;
+			color: inherit;
+			text-align: left;
+		}
+	}
+
+	selectedcontent {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		width: 100%;
+		min-width: 0;
+
+		.opt-body {
+			display: flex;
+			align-items: center;
+			gap: 6px;
+			min-width: 0;
+		}
+
+		.opt-label {
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+			font-size: 0.88rem;
+			font-weight: 550;
+		}
+
+		/* Hide verbose secondary details inside the closed select button */
+		.opt-meta,
+		.opt-desc,
+		.opt-count,
+		.opt-default {
+			display: none;
+		}
+	}
+
+	::picker(select) {
+		margin-block: 6px;
+		padding: 6px;
+		max-inline-size: min(420px, calc(100vw - 28px));
+		max-block-size: min(440px, 62vh);
+		overflow-y: auto;
+		background: oklch(0.215 0.016 255);
+		border: 1px solid var(--border-strong);
+		border-radius: var(--radius);
+		box-shadow:
+			0 18px 42px oklch(0.06 0.01 255 / 0.65),
+			0 2px 8px oklch(0.06 0.01 255 / 0.4);
+		color: var(--text);
+		opacity: 0;
+		transform: translateY(-4px);
+		transition:
+			opacity 0.15s ease,
+			transform 0.15s ease,
+			display 0.15s allow-discrete,
+			overlay 0.15s allow-discrete;
+	}
+
+	select:open::picker(select) {
+		opacity: 1;
+		transform: translateY(0);
+
+		@starting-style {
+			opacity: 0;
+			transform: translateY(-4px);
+		}
+	}
+
+	select option {
+		display: flex;
+		align-items: flex-start;
+		gap: 10px;
+		padding: 9px 10px;
+		border-radius: var(--radius-small);
+		color: var(--text);
+		cursor: pointer;
+		transition: background 0.12s ease;
+
+		&:hover,
+		&:focus-visible {
+			background: var(--surface-hover);
+			outline: none;
+		}
+
+		&:checked {
+			background: oklch(0.28 0.03 75 / 0.45);
+		}
+
+		&::checkmark {
+			order: 10;
+			margin-left: auto;
+			align-self: center;
+			color: var(--accent);
+			font-weight: 800;
+		}
+	}
+
+	.opt-swatch {
+		--hue: var(--hue-other);
+
+		flex-shrink: 0;
+		width: 10px;
+		height: 10px;
+		margin-top: 6px;
+		border-radius: 999px;
+		background: oklch(0.74 0.15 var(--hue));
+		box-shadow: 0 0 0 2px oklch(0.38 0.09 var(--hue) / 0.6);
+
+		selectedcontent & {
+			margin-top: 0;
+		}
+
+		&.is-all {
+			background: linear-gradient(
+				135deg,
+				oklch(0.78 0.14 30),
+				oklch(0.78 0.14 150),
+				oklch(0.78 0.14 270)
+			);
+			box-shadow: none;
+		}
+	}
+
+	.opt-badge {
+		flex-shrink: 0;
+		padding: 2px 7px;
+		background: oklch(0.29 0.035 75);
+		border: 1px solid oklch(0.45 0.09 75);
+		border-radius: 5px;
+		color: var(--accent);
+		font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.03em;
+		line-height: 1.45;
+	}
+
+	.opt-body {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+		flex: 1;
+		min-width: 0;
+	}
+
+	.opt-row {
+		display: flex;
+		align-items: center;
+		gap: 7px;
+		flex-wrap: wrap;
+	}
+
+	.opt-label {
+		font-size: 0.88rem;
+		font-weight: 600;
+		line-height: 1.35;
+	}
+
+	.opt-count {
+		padding: 1px 6px;
+		background: var(--surface);
+		border: 1px solid var(--border);
+		border-radius: 999px;
+		color: var(--muted);
+		font-size: 0.7rem;
+		font-variant-numeric: tabular-nums;
+		font-weight: 600;
+	}
+
+	.opt-default {
+		padding: 1px 6px;
+		background: oklch(0.3 0.05 145);
+		border: 1px solid oklch(0.46 0.1 145);
+		border-radius: 999px;
+		color: oklch(0.88 0.1 145);
+		font-size: 0.66rem;
+		font-weight: 700;
+		letter-spacing: 0.03em;
+		text-transform: uppercase;
+	}
+
+	.opt-meta,
+	.opt-desc {
+		color: var(--muted);
+		font-size: 0.76rem;
+		line-height: 1.4;
+	}
+}
+
+.button {
+	padding: 8px 14px;
+	background: var(--surface-raised);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-small);
+	color: var(--text);
+	font-size: 0.84rem;
+	font-weight: 600;
+	transition: background 0.15s, border-color 0.15s;
+
+	&:hover {
+		background: var(--surface-hover);
+		border-color: var(--border-strong);
+	}
+
+	&:disabled {
+		opacity: 0.45;
+		cursor: not-allowed;
+	}
+}
+
+.results-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 12px;
+	margin-bottom: 18px;
+	flex-wrap: wrap;
+
+	h2 {
+		margin: 0;
+		font-size: 1.35rem;
+	}
+}
+
+.result-count {
+	color: var(--muted);
+	font-size: 0.85rem;
+	font-variant-numeric: tabular-nums;
+}
+
+.results {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+@keyframes highlight-card {
+	0% {
+		border-color: var(--accent);
+		box-shadow: 0 0 0 3px oklch(0.79 0.135 75 / 0.35);
+	}
+	100% {
+		border-color: var(--border);
+		box-shadow: 0 0 0 0 oklch(0.79 0.135 75 / 0);
+	}
+}
+
+.title-link {
+	color: var(--text);
+	text-decoration: none;
+	transition: color 0.15s;
+
+	&::after {
+		content: " ↗";
+		display: inline-block;
+		color: var(--accent);
+		font-size: 0.82em;
+		font-weight: 600;
+		opacity: 0.55;
+		transform: translate(0, 0);
+		transition: opacity 0.15s, transform 0.15s;
+	}
+
+	&:hover,
+	&:focus-visible {
+		color: var(--accent-hover);
+		text-decoration: none;
+
+		&::after {
+			opacity: 1;
+			transform: translate(2px, -2px);
+		}
+	}
+}
+
+.card,
+.group {
+	scroll-margin-top: 24px;
+
+	&.is-highlighted {
+		animation: highlight-card 1.8s ease-out;
+	}
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	padding: 20px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	transition: border-color 0.15s, background 0.15s;
+
+	&:hover {
+		border-color: var(--border-strong);
+	}
+
+	.card-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 12px;
+		margin-bottom: 10px;
+	}
+
+	.reference {
+		margin-bottom: 3px;
+		color: var(--accent);
+		font-size: 0.88rem;
+		font-weight: 700;
+		letter-spacing: 0.01em;
+
+		a {
+			color: inherit;
+
+			&:hover {
+				color: var(--accent-hover);
+				text-decoration: underline;
+			}
+		}
+	}
+
+	h3 {
+		margin: 0;
+		font-size: 1.12rem;
+		line-height: 1.35;
+		text-wrap: balance;
+	}
+
+	.card-meta {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+		flex-shrink: 0;
+	}
+
+	.entry-id {
+		padding: 3px 7px;
+		background: transparent;
+		border: 1px solid transparent;
+		border-radius: 5px;
+		color: oklch(0.58 0.018 255);
+		font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+		font-size: 0.7rem;
+		transition: color 0.15s, border-color 0.15s, background 0.15s;
+
+		&:hover {
+			background: var(--surface-raised);
+			border-color: var(--border);
+			color: var(--muted);
+		}
+	}
+
+	.testament {
+		padding: 3px 8px;
+		background: var(--surface-raised);
+		border: 1px solid var(--border);
+		border-radius: 5px;
+		color: var(--muted);
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+	}
+
+	blockquote {
+		margin: 14px 0;
+		padding: 12px 16px;
+		background: var(--surface-raised);
+		border-left: 3px solid var(--accent);
+		border-radius: 0 var(--radius-small) var(--radius-small) 0;
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: 1.02rem;
+		font-style: italic;
+	}
+
+	.description {
+		margin: 6px 0 4px;
+		color: var(--muted);
+		font-size: 0.9rem;
+	}
+
+	.detail {
+		margin-top: 12px;
+		font-size: 0.85rem;
+
+		> strong {
+			color: var(--text);
+		}
+
+		p {
+			margin: 4px 0 0;
+			color: var(--muted);
+		}
+	}
+
+	.cross-section {
+		margin-top: 14px;
+		padding-top: 12px;
+		border-top: 1px solid oklch(0.28 0.016 255);
+
+		.cross-heading {
+			display: flex;
+			align-items: center;
+			gap: 6px;
+			margin-bottom: 8px;
+			font-size: 0.78rem;
+			font-weight: 700;
+			letter-spacing: 0.03em;
+			text-transform: uppercase;
+		}
+
+		&.related .cross-heading {
+			color: oklch(0.82 0.09 var(--related-hue));
+		}
+
+		&.contradicting .cross-heading {
+			color: oklch(0.82 0.13 var(--contradict-hue));
+		}
+	}
+}
+
+.tags {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+	margin: 8px 0 4px;
+
+	.tag {
+		--hue: var(--hue-other);
+
+		display: inline-flex;
+		align-items: center;
+		padding: 3px 9px;
+		background: oklch(0.28 0.06 var(--hue));
+		border: 1px solid oklch(0.4 0.11 var(--hue));
+		border-radius: 5px;
+		color: oklch(0.9 0.11 var(--hue));
+		font-size: 0.72rem;
+		font-weight: 600;
+		line-height: 1.5;
+		transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+
+		&:hover {
+			background: oklch(0.34 0.085 var(--hue));
+			border-color: oklch(0.52 0.14 var(--hue));
+		}
+
+		&[aria-pressed="true"] {
+			background: oklch(0.38 0.11 var(--hue));
+			border-color: oklch(0.75 0.15 var(--hue));
+			box-shadow: 0 0 0 2px oklch(0.7 0.14 var(--hue) / 0.28);
+		}
+	}
+}
+
+.cross-refs {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+
+	.cross-ref {
+		--ref-hue: var(--related-hue);
+
+		display: inline-flex;
+		align-items: center;
+		gap: 5px;
+		padding: 4px 10px;
+		background: oklch(0.26 0.05 var(--ref-hue));
+		border: 1px solid oklch(0.39 0.1 var(--ref-hue));
+		border-radius: 5px;
+		color: oklch(0.9 0.09 var(--ref-hue));
+		font-size: 0.75rem;
+		font-weight: 600;
+		line-height: 1.4;
+		transition: background 0.15s, border-color 0.15s;
+
+		&:hover {
+			background: oklch(0.33 0.08 var(--ref-hue));
+			border-color: oklch(0.54 0.13 var(--ref-hue));
+			color: oklch(0.96 0.07 var(--ref-hue));
+			text-decoration: none;
+		}
+
+		&.is-contradicting {
+			--ref-hue: var(--contradict-hue);
+
+			&::before {
+				content: "≠";
+				font-weight: 800;
+				opacity: 0.85;
+			}
+		}
+
+		&.is-related::before {
+			content: "↔";
+			opacity: 0.75;
+		}
+
+		&.is-external::after {
+			content: "↗";
+			font-size: 0.85em;
+			opacity: 0.7;
+		}
+	}
+}
+
+.group {
+	grid-column: 1 / -1;
+	padding: 22px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+
+	.group-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 12px;
+		margin-bottom: 6px;
+	}
+
+	h3 {
+		margin: 0;
+		font-size: 1.22rem;
+		text-wrap: balance;
+	}
+
+	.classification-badge {
+		flex-shrink: 0;
+		padding: 4px 9px;
+		background: oklch(0.27 0.055 var(--contradict-hue));
+		border: 1px solid oklch(0.4 0.11 var(--contradict-hue));
+		border-radius: 5px;
+		color: oklch(0.88 0.1 var(--contradict-hue));
+		font-size: 0.72rem;
+		font-weight: 600;
+	}
+
+	.explanation {
+		margin: 10px 0 18px;
+		color: var(--muted);
+		font-size: 0.93rem;
+	}
+
+	.passages {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 12px;
+	}
+
+	.passage {
+		min-width: 0;
+		padding: 15px 16px;
+		background: var(--surface-raised);
+		border: 1px solid var(--border);
+		border-radius: var(--radius-small);
+		transition: border-color 0.15s;
+
+		&:hover {
+			border-color: var(--border-strong);
+		}
+
+		h4 {
+			margin: 0 0 8px;
+			font-size: 0.96rem;
+
+			.title-link {
+				color: var(--accent);
+
+				&:hover {
+					color: var(--accent-hover);
+				}
+			}
+		}
+
+		blockquote {
+			margin: 0;
+			color: var(--text);
+			font-family: Georgia, "Times New Roman", serif;
+			font-size: 0.96rem;
+			font-style: italic;
+		}
+	}
+}
+
+.empty {
+	grid-column: 1 / -1;
+	padding: 60px 20px;
+	border: 1px dashed var(--border);
+	border-radius: var(--radius);
+	color: var(--muted);
+	text-align: center;
+}
+
+.status {
+	padding: 18px;
+	margin-bottom: 20px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-small);
+	color: var(--muted);
+
+	&.error {
+		border-color: oklch(0.5 0.15 25);
+		color: var(--danger);
+	}
+}
+
+footer {
+	padding: 28px 20px;
+	border-top: 1px solid var(--border);
+	color: var(--muted);
+	font-size: 0.8rem;
+	text-align: center;
+}
+
+@media (max-width: 1160px) {
+	.controls .control-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+		.control:first-child {
+			grid-column: 1 / -1;
+		}
+	}
+}
+
+@media (max-width: 850px) {
+	.stats {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.results,
+	.group .passages {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 560px) {
+	main {
+		padding: 18px 14px 50px;
+	}
+
+	header .header-inner {
+		padding: 32px 16px;
+	}
+
+	.controls .control-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.stats .stat {
+		padding: 14px;
+	}
+
+	.group .group-header {
+		flex-direction: column;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+</style>
+</head>
+
+<body>
+<header>
+	<div class="header-inner">
+		<div class="eyebrow">Independent biblical reference database</div>
+		<h1 id="pageTitle">The Bible Examined</h1>
+		<div class="subtitle" id="pageSubtitle">
+			An indexed examination of biblical cruelty, violence,
+			genital mutilation, slavery, religious persecution,
+			bodily autonomy and contradictions.
+		</div>
+	</div>
+</header>
+
+<main>
+	<section class="stats" aria-label="Database statistics">
+		<div class="stat">
+			<strong id="totalEntries">0</strong>
+			<span>Biblical passages</span>
+		</div>
+		<div class="stat">
+			<strong id="otEntries">0</strong>
+			<span>Old Testament</span>
+		</div>
+		<div class="stat">
+			<strong id="ntEntries">0</strong>
+			<span>New Testament</span>
+		</div>
+		<div class="stat">
+			<strong id="totalContradictions">0</strong>
+			<span>Contradiction topics</span>
+		</div>
+	</section>
+
+	<section class="controls" aria-label="Search and filter controls">
+		<div class="control-grid">
+			<div class="control">
+				<label for="search">
+					<span>Search the database</span>
+					<kbd title="Press / to search">/</kbd>
+				</label>
+				<input
+					type="search"
+					id="search"
+					placeholder="Search verses, subjects, descriptions..."
+					autocomplete="off">
+			</div>
+
+			<div class="control">
+				<label for="category">Category</label>
+				<select id="category" name="category">
+					<button><selectedcontent></selectedcontent></button>
+					<option value="">
+						<span class="opt-swatch is-all" aria-hidden="true"></span>
+						<span class="opt-body">
+							<span class="opt-label">All categories</span>
+							<span class="opt-desc">Show passages across every category</span>
+						</span>
+					</option>
+				</select>
+			</div>
+
+			<div class="control">
+				<label for="testament">Testament</label>
+				<select id="testament" name="testament">
+					<button><selectedcontent></selectedcontent></button>
+					<option value="">
+						<span class="opt-body">
+							<span class="opt-label">Both testaments</span>
+							<span class="opt-desc">Hebrew Bible (OT) &amp; Christian Greek Scriptures (NT)</span>
+						</span>
+					</option>
+					<option value="OT">
+						<span class="opt-badge">OT</span>
+						<span> </span>
+						<span class="opt-body">
+							<span class="opt-label">Old Testament</span>
+							<span class="opt-desc">Mosaic law, conquest narratives &amp; prophets</span>
+						</span>
+					</option>
+					<option value="NT">
+						<span class="opt-badge">NT</span>
+						<span> </span>
+						<span class="opt-body">
+							<span class="opt-label">New Testament</span>
+							<span class="opt-desc">Gospels, Pauline epistles &amp; Revelation</span>
+						</span>
+					</option>
+				</select>
+			</div>
+
+			<div class="control">
+				<label for="contentType">Content type</label>
+				<select id="contentType" name="contentType">
+					<button><selectedcontent></selectedcontent></button>
+					<option value="all">
+						<span class="opt-body">
+							<span class="opt-label">Everything</span>
+							<span class="opt-desc">Individual passages and contradiction groups</span>
+						</span>
+					</option>
+					<option value="passages">
+						<span class="opt-body">
+							<span class="opt-label">Biblical passages</span>
+							<span class="opt-desc">Indexed verses, laws and atrocity narratives</span>
+						</span>
+					</option>
+					<option value="contradictions">
+						<span class="opt-body">
+							<span class="opt-label">Contradictions</span>
+							<span class="opt-desc">Side-by-side conflicting biblical claims</span>
+						</span>
+					</option>
+				</select>
+			</div>
+
+			<div class="control">
+				<label for="translation">Bible translation</label>
+				<select id="translation" name="translation">
+					<button><selectedcontent></selectedcontent></button>
+				</select>
+			</div>
+		</div>
+
+		<div class="control-actions">
+			<span id="filterSummary" class="result-count">Loading database...</span>
+			<button type="button" class="button" id="resetFilters">Reset filters</button>
+		</div>
+	</section>
+
+	<div id="status" class="status" role="status" aria-live="polite">
+		Loading bible.json...
+	</div>
+
+	<section aria-labelledby="resultsTitle">
+		<div class="results-header">
+			<h2 id="resultsTitle">Database entries</h2>
+			<span class="result-count" id="resultCount"></span>
+		</div>
+		<div class="results" id="results"></div>
+	</section>
+</main>
+
+<footer id="pageFooter">
+	The Bible Examined &middot; Independent biblical reference database.
+</footer>
+
+<!-- Templates -->
+
+<template id="categoryOptionTemplate">
+	<option>
+		<span class="opt-swatch" aria-hidden="true"></span>
+		<span class="opt-body">
+			<span class="opt-row">
+				<span class="opt-label"></span>
+				<span> </span>
+				<span class="opt-count"></span>
+			</span>
+			<span class="opt-desc"></span>
+		</span>
+	</option>
+</template>
+
+<template id="translationOptionTemplate">
+	<option>
+		<span class="opt-badge"></span>
+		<span> </span>
+		<span class="opt-body">
+			<span class="opt-row">
+				<span class="opt-label"></span>
+				<span class="opt-default" hidden>Default</span>
+			</span>
+			<span class="opt-meta"></span>
+		</span>
+	</option>
+</template>
+
+<template id="tagTemplate">
+	<button type="button" class="tag"></button>
+</template>
+
+<template id="crossRefTemplate">
+	<a class="cross-ref"></a>
+</template>
+
+<template id="entryTemplate">
+	<article class="card">
+		<div class="card-header">
+			<div class="title-container">
+				<div class="reference">
+					<a class="reference-link" target="_blank" rel="noopener noreferrer"></a>
+				</div>
+				<h3>
+					<a class="title-link" target="_blank" rel="noopener noreferrer"></a>
+				</h3>
+			</div>
+			<div class="card-meta">
+				<a class="entry-id" title="Direct link to this entry"></a>
+				<span class="testament"></span>
+			</div>
+		</div>
+		<div class="tags"></div>
+		<blockquote class="quote"></blockquote>
+		<p class="description"></p>
+		<div class="detail classification" hidden>
+			<strong>Classification: </strong><span></span>
+		</div>
+		<div class="detail anatomy" hidden>
+			<strong>Anatomical details</strong>
+			<p></p>
+		</div>
+		<div class="detail medical" hidden>
+			<strong>Medical indication</strong>
+			<p></p>
+		</div>
+		<div class="detail severity" hidden>
+			<strong>Severity: </strong><span></span>
+		</div>
+		<div class="detail cross-section related" hidden>
+			<div class="cross-heading">Related passages</div>
+			<div class="cross-refs related-links"></div>
+		</div>
+		<div class="detail cross-section contradicting" hidden>
+			<div class="cross-heading">Contradicting verses</div>
+			<div class="cross-refs contradicting-links"></div>
+		</div>
+	</article>
+</template>
+
+<template id="contradictionTemplate">
+	<article class="group">
+		<div class="group-header">
+			<h3></h3>
+			<span class="classification-badge" hidden></span>
+		</div>
+		<div class="tags"></div>
+		<p class="explanation"></p>
+		<div class="passages"></div>
+	</article>
+</template>
+
+<template id="contradictionPassageTemplate">
+	<div class="passage">
+		<h4>
+			<a class="title-link" target="_blank" rel="noopener noreferrer"></a>
+		</h4>
+		<blockquote class="quote"></blockquote>
+	</div>
+</template>
+
+<template id="emptyTemplate">
+	<div class="empty">
+		No matching entries found. Try adjusting your search or clearing active filters.
+	</div>
+</template>
+
+<script type="module">
+const DATA_FILE = "./bible.json";
+const TRANSLATION_STORAGE = "bible-examined-translation";
+const FALLBACK_URL_TEMPLATE =
+	"https://www.biblegateway.com/passage/?search={REFERENCE}&version={VERSION}";
+
+const elements = {
+	pageTitle: document.querySelector("#pageTitle"),
+	pageSubtitle: document.querySelector("#pageSubtitle"),
+	pageFooter: document.querySelector("#pageFooter"),
+	metaDescription: document.querySelector('meta[name="description"]'),
+	search: document.querySelector("#search"),
+	category: document.querySelector("#category"),
+	testament: document.querySelector("#testament"),
+	contentType: document.querySelector("#contentType"),
+	translation: document.querySelector("#translation"),
+	results: document.querySelector("#results"),
+	resultsTitle: document.querySelector("#resultsTitle"),
+	resultCount: document.querySelector("#resultCount"),
+	filterSummary: document.querySelector("#filterSummary"),
+	status: document.querySelector("#status"),
+	reset: document.querySelector("#resetFilters"),
+	totalEntries: document.querySelector("#totalEntries"),
+	otEntries: document.querySelector("#otEntries"),
+	ntEntries: document.querySelector("#ntEntries"),
+	totalContradictions: document.querySelector("#totalContradictions")
+};
+
+const database = {
+	title: "",
+	description: "",
+	urlTemplate: FALLBACK_URL_TEMPLATE,
+	translations: {},
+	defaultTranslation: "",
+	categories: {},
+	entries: [],
+	contradictions: []
+};
+
+/** @type {Map<string, object>} */
+let entriesById = new Map();
+
+/** @type {Map<string, { reference: string, subject: string, targetId: string }>} */
+let contradictionPassagesById = new Map();
+
+/* ---------------------------------------------------
+	Template & string utilities
+--------------------------------------------------- */
+
+function cloneTemplate(id) {
+	const template = document.getElementById(id);
+
+	if (!template) {
+		throw new Error(`Missing HTML template: ${id}`);
+	}
+
+	return template.content.cloneNode(true);
+}
+
+const normalize = (value) => String(value ?? "").toLowerCase();
+
+function categorySlug(category) {
+	return String(category ?? "")
+		.trim()
+		.toLowerCase()
+		.replace(/[^a-z0-9_-]/g, "_");
+}
+
+function categoryHue(slug) {
+	let hash = 0;
+	for (const char of slug) {
+		hash = (hash * 31 + char.charCodeAt(0)) % 360;
+	}
+	return hash;
+}
+
+function humanizeCategory(category) {
+	return String(category)
+		.replaceAll("_", " ")
+		.replace(/\b\w/g, (char) => char.toUpperCase());
+}
+
+function getCategoryInfo(category) {
+	const key = String(category ?? "").trim();
+	const definition = database.categories[key];
+
+	return {
+		key,
+		name: definition?.name || humanizeCategory(key),
+		description: definition?.description || ""
+	};
+}
+
+function resolveCategoryHueVar(slug) {
+	return `var(--hue-${slug}, ${categoryHue(slug)})`;
+}
+
+/* ---------------------------------------------------
+	Translations & passage URLs
+--------------------------------------------------- */
+
+function normalizeTranslations(data) {
+	// Guard against accidental nested { translations: { translations: { ... } } }
+	const raw =
+		data.translations?.translations &&
+		typeof data.translations.translations === "object"
+			? data.translations.translations
+			: data.translations;
+
+	if (raw && typeof raw === "object" && Object.keys(raw).length > 0) {
+		return raw;
+	}
+
+	// Legacy single-translation fallback if translations map is absent
+	const fallbackCode = data.translation || "KJV";
+	return {
+		[fallbackCode]: {
+			name: data.source || fallbackCode,
+			abbreviation: fallbackCode,
+			default: true
+		}
+	};
+}
+
+function findDefaultTranslation(translations) {
+	for (const [key, info] of Object.entries(translations)) {
+		if (info?.default === true) {
+			return info.abbreviation || key;
+		}
+	}
+	const [firstKey, firstInfo] = Object.entries(translations)[0] ?? [];
+	return firstInfo?.abbreviation || firstKey || "";
+}
+
+function getTranslation() {
+	return elements.translation.value || database.defaultTranslation;
+}
+
+function getActiveTranslationInfo() {
+	const code = getTranslation();
+	return (
+		database.translations[code] ||
+		Object.values(database.translations).find(
+			(t) => t?.abbreviation === code
+		) || { name: code, abbreviation: code }
+	);
+}
+
+function getExternalPassageURL(reference) {
+	const version = getTranslation();
+	const template = database.urlTemplate || FALLBACK_URL_TEMPLATE;
+	const hasVersionPlaceholder = template.includes("{VERSION}");
+
+	const populated = template
+		.replaceAll("{REFERENCE}", encodeURIComponent(reference))
+		.replaceAll("{VERSION}", encodeURIComponent(version));
+
+	const url = new URL(populated, window.location.href);
+	if (!hasVersionPlaceholder && version) {
+		url.searchParams.set("version", version);
+	}
+
+	return url.href;
+}
+
+function getPassageLinkTitle(reference) {
+	const info = getActiveTranslationInfo();
+	const label = info.name
+		? `${info.name} (${info.abbreviation || getTranslation()})`
+		: getTranslation();
+	return `Read ${reference} in ${label}`;
+}
+
+/* ---------------------------------------------------
+	Tags & Cross-References
+--------------------------------------------------- */
+
+function createCategoryTag(category) {
+	const tag = cloneTemplate("tagTemplate").querySelector(".tag");
+	const info = getCategoryInfo(category);
+	const slug = categorySlug(info.key);
+	const isActive = elements.category.value === info.key;
+
+	tag.dataset.category = info.key;
+	tag.textContent = info.name;
+	tag.title = info.description
+		? `${info.description} (Click to filter)`
+		: `Filter by ${info.name}`;
+	tag.setAttribute("aria-pressed", String(isActive));
+	tag.style.setProperty("--hue", resolveCategoryHueVar(slug));
+
+	return tag;
+}
+
+function addTags(container, categories = []) {
+	if (!Array.isArray(categories)) return;
+
+	const seen = new Set();
+	for (const key of categories) {
+		if (!key || seen.has(key)) continue;
+		seen.add(key);
+		container.append(createCategoryTag(key));
+	}
+}
+
+function resolvePassageReference(item) {
+	if (item && typeof item === "object") {
+		const entry = item.id ? entriesById.get(item.id) : null;
+		if (entry) {
+			return {
+				reference: entry.reference,
+				note: item.note || entry.subject,
+				targetId: entry.id
+			};
+		}
+
+		const contra = item.id ? contradictionPassagesById.get(item.id) : null;
+		if (contra) {
+			return {
+				reference: item.reference || contra.reference,
+				note: item.note || contra.subject,
+				targetId: contra.targetId
+			};
+		}
+
+		if (item.reference) {
+			return {
+				reference: item.reference,
+				note: item.note || "",
+				targetId: null
+			};
+		}
+
+		return null;
+	}
+
+	const id = String(item ?? "").trim();
+	if (!id) return null;
+
+	const entry = entriesById.get(id);
+	if (entry?.reference) {
+		return {
+			reference: entry.reference,
+			note: entry.subject || "",
+			targetId: entry.id
+		};
+	}
+
+	const contra = contradictionPassagesById.get(id);
+	if (contra) {
+		return {
+			reference: contra.reference,
+			note: contra.subject,
+			targetId: contra.targetId
+		};
+	}
+
+	return null;
+}
+
+function createCrossRefLink(item, kind = "related") {
+	const resolved = resolvePassageReference(item);
+
+	if (!resolved) {
+		console.warn(`Unresolved ${kind} passage:`, item);
+		return null;
+	}
+
+	const link = cloneTemplate("crossRefTemplate").querySelector(".cross-ref");
+	const prefix = kind === "contradicting" ? "Contradicts" : "Related";
+
+	link.classList.add(
+		kind === "contradicting" ? "is-contradicting" : "is-related"
+	);
+	link.textContent = resolved.reference;
+	link.title = resolved.note
+		? `${prefix}: ${resolved.reference} — ${resolved.note}`
+		: `${prefix}: ${resolved.reference}`;
+
+	if (resolved.targetId) {
+		link.href = `#${resolved.targetId}`;
+		link.dataset.targetId = resolved.targetId;
+	} else {
+		link.href = getExternalPassageURL(resolved.reference);
+		link.target = "_blank";
+		link.rel = "noopener noreferrer";
+		link.classList.add("is-external");
+	}
+
+	return link;
+}
+
+function populateCrossRefs(card, sectionSelector, listSelector, items, kind) {
+	const section = card.querySelector(sectionSelector);
+	const list = card.querySelector(listSelector);
+
+	if (!Array.isArray(items) || items.length === 0) {
+		section.hidden = true;
+		return;
+	}
+
+	for (const item of items) {
+		const link = createCrossRefLink(item, kind);
+		if (link) list.append(link);
+	}
+
+	section.hidden = list.children.length === 0;
+}
+
+/* ---------------------------------------------------
+	DOM detail helpers
+--------------------------------------------------- */
+
+function setOptionalText(container, selector, value) {
+	const element = container.querySelector(selector);
+	if (!value) {
+		element.hidden = true;
+		return;
+	}
+	element.hidden = false;
+	element.textContent = value;
+}
+
+function setOptionalDetail(container, selector, value) {
+	const detail = container.querySelector(selector);
+	if (!value) {
+		detail.hidden = true;
+		return;
+	}
+	detail.hidden = false;
+	const target = detail.querySelector("p") ?? detail.querySelector("span");
+	if (target) target.textContent = value;
+}
+
+/* ---------------------------------------------------
+	Database indexing & loading
+--------------------------------------------------- */
+
+function applyMetadata() {
+	if (database.title) {
+		document.title = database.title;
+		elements.pageTitle.textContent = database.title;
+		elements.pageFooter.textContent =
+			`${database.title} · Independent biblical reference database.`;
+	}
+
+	if (database.description) {
+		elements.pageSubtitle.textContent = database.description;
+		elements.metaDescription?.setAttribute("content", database.description);
+	}
+}
+
+function indexDatabase() {
+	entriesById = new Map(
+		database.entries.map((entry) => [entry.id, entry])
+	);
+
+	contradictionPassagesById = new Map();
+	for (const group of database.contradictions) {
+		const groupDomId = `contradiction-${group.id}`;
+		for (const passage of group.passages || []) {
+			if (passage.id) {
+				contradictionPassagesById.set(passage.id, {
+					reference: passage.reference,
+					subject: group.subject,
+					targetId: groupDomId
+				});
+			}
+		}
+	}
+
+	// Keep contradicting_passages symmetric between full entries
+	for (const entry of database.entries) {
+		if (!Array.isArray(entry.contradicting_passages)) continue;
+
+		for (const ref of entry.contradicting_passages) {
+			const targetId = typeof ref === "string" ? ref : ref?.id;
+			const target = targetId ? entriesById.get(targetId) : null;
+			if (!target) continue;
+
+			target.contradicting_passages ??= [];
+			const alreadyLinked = target.contradicting_passages.some(
+				(item) => (typeof item === "string" ? item : item?.id) === entry.id
+			);
+
+			if (!alreadyLinked) {
+				target.contradicting_passages.push(entry.id);
+			}
+
+			if (Array.isArray(target.related_passages)) {
+				target.related_passages = target.related_passages.filter(
+					(item) => (typeof item === "string" ? item : item?.id) !== entry.id
+				);
+			}
+		}
+	}
+}
+
+async function loadDatabase() {
+	try {
+		const response = await fetch(DATA_FILE, { cache: "no-cache" });
+
+		if (!response.ok) {
+			throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+		}
+
+		const data = await response.json();
+
+		if (!Array.isArray(data.entries)) {
+			throw new Error("Invalid JSON: entries must be an array.");
+		}
+		// randomize the entries
+		data.entries.sort(() => Math.random() - 0.5);
+
+		database.title = data.title || "";
+		database.description = data.description || "";
+		database.urlTemplate = data.url_template || FALLBACK_URL_TEMPLATE;
+		database.translations = normalizeTranslations(data);
+		database.defaultTranslation = findDefaultTranslation(database.translations);
+		database.categories = data.categories || {};
+		database.entries = data.entries;
+		database.contradictions = Array.isArray(data.contradictions)
+			? data.contradictions
+			: [];
+
+		applyMetadata();
+		indexDatabase();
+		elements.status.hidden = true;
+		initializeApp();
+	} catch (error) {
+		console.error("Database loading failed:", error);
+		elements.status.className = "status error";
+		elements.status.textContent =
+			`Unable to load bible.json. Ensure it exists in the same directory as index.html ` +
+			`and is served over HTTP/HTTPS. (${error.message})`;
+	}
+}
+
+/* ---------------------------------------------------
+	Dropdown population (base-select ready)
+--------------------------------------------------- */
+
+function populateTranslations() {
+	const fragment = document.createDocumentFragment();
+
+	for (const [key, info] of Object.entries(database.translations)) {
+		const code = info?.abbreviation || key;
+		const name = info?.name || code;
+		const metaParts = [info?.year, info?.language].filter(Boolean);
+
+		const optionFragment = cloneTemplate("translationOptionTemplate");
+		const option = optionFragment.querySelector("option");
+
+		option.value = code;
+		option.querySelector(".opt-badge").textContent = code;
+		option.querySelector(".opt-label").textContent = name;
+
+		const defaultBadge = option.querySelector(".opt-default");
+		defaultBadge.hidden = info?.default !== true;
+
+		const meta = option.querySelector(".opt-meta");
+		if (metaParts.length > 0) {
+			meta.textContent = metaParts.join(" · ");
+		} else {
+			meta.hidden = true;
+		}
+
+		fragment.append(optionFragment);
+	}
+
+	elements.translation.append(fragment);
+}
+
+function populateCategories() {
+	const counts = new Map();
+
+	for (const entry of database.entries) {
+		for (const cat of entry.categories || []) {
+			counts.set(cat, (counts.get(cat) || 0) + 1);
+		}
+	}
+	for (const item of database.contradictions) {
+		for (const cat of item.categories || []) {
+			counts.set(cat, (counts.get(cat) || 0) + 1);
+		}
+	}
+
+	const sorted = [...counts.keys()].sort((a, b) =>
+		getCategoryInfo(a).name.localeCompare(getCategoryInfo(b).name)
+	);
+
+	const fragment = document.createDocumentFragment();
+
+	for (const category of sorted) {
+		const info = getCategoryInfo(category);
+		const slug = categorySlug(info.key);
+		const optionFragment = cloneTemplate("categoryOptionTemplate");
+		const option = optionFragment.querySelector("option");
+
+		option.value = info.key;
+		option
+			.querySelector(".opt-swatch")
+			.style.setProperty("--hue", resolveCategoryHueVar(slug));
+		option.querySelector(".opt-label").textContent = info.name;
+		option.querySelector(".opt-count").textContent = counts.get(category);
+
+		const desc = option.querySelector(".opt-desc");
+		if (info.description) {
+			desc.textContent = info.description;
+		} else {
+			desc.hidden = true;
+		}
+
+		fragment.append(optionFragment);
+	}
+
+	elements.category.append(fragment);
+}
+
+/* ---------------------------------------------------
+	State, URL sync & initialization
+--------------------------------------------------- */
+
+function hasSelectOption(selectEl, value) {
+	return Boolean(
+		value && [...selectEl.options].some((opt) => opt.value === value)
+	);
+}
+
+function restoreState() {
+	const savedTranslation = localStorage.getItem(TRANSLATION_STORAGE);
+	const params = new URLSearchParams(window.location.search);
+
+	const preferredTranslation =
+		[params.get("version"), savedTranslation, database.defaultTranslation].find(
+			(candidate) => hasSelectOption(elements.translation, candidate)
+		) || elements.translation.options[0]?.value || "";
+
+	if (preferredTranslation) {
+		elements.translation.value = preferredTranslation;
+	}
+
+	if (params.has("q")) {
+		elements.search.value = params.get("q");
+	}
+
+	const category = params.get("category");
+	elements.category.value = hasSelectOption(elements.category, category)
+		? category
+		: "";
+
+	const testament = params.get("testament");
+	elements.testament.value = hasSelectOption(elements.testament, testament)
+		? testament
+		: "";
+
+	const type = params.get("type");
+	elements.contentType.value = hasSelectOption(elements.contentType, type)
+		? type
+		: "all";
+}
+
+function syncURLState() {
+	const params = new URLSearchParams();
+	const q = elements.search.value.trim();
+	const currentVersion = getTranslation();
+
+	if (q) params.set("q", q);
+	if (elements.category.value) params.set("category", elements.category.value);
+	if (elements.testament.value) params.set("testament", elements.testament.value);
+	if (elements.contentType.value !== "all") {
+		params.set("type", elements.contentType.value);
+	}
+	if (currentVersion && currentVersion !== database.defaultTranslation) {
+		params.set("version", currentVersion);
+	}
+
+	const query = params.toString();
+	const nextURL = `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`;
+	window.history.replaceState(null, "", nextURL);
+}
+
+function updateStatistics() {
+	const { entries, contradictions } = database;
+	elements.totalEntries.textContent = entries.length;
+	elements.otEntries.textContent = entries.filter((e) => e.testament === "OT").length;
+	elements.ntEntries.textContent = entries.filter((e) => e.testament === "NT").length;
+	elements.totalContradictions.textContent = contradictions.length;
+}
+
+function initializeApp() {
+	populateTranslations();
+	populateCategories();
+	restoreState();
+	updateStatistics();
+	attachEvents();
+	render();
+
+	if (window.location.hash.length > 1) {
+		navigateToCard(window.location.hash.slice(1), false);
+	}
+}
+
+/* ---------------------------------------------------
+	Filtering
+--------------------------------------------------- */
+
+function serializeRefField(ref) {
+	return typeof ref === "string"
+		? ref
+		: `${ref?.id ?? ""} ${ref?.reference ?? ""} ${ref?.note ?? ""}`;
+}
+
+function matchesSearch(item, query) {
+	if (!query) return true;
+
+	const fields = [
+		item.id,
+		item.reference,
+		item.subject,
+		item.quote,
+		item.context,
+		item.classification,
+		item.medical_indication,
+		item.anatomical_details,
+		...(item.categories || []),
+		...(item.related_passages || []).map(serializeRefField),
+		...(item.contradicting_passages || []).map(serializeRefField)
+	];
+
+	return fields.some((field) => normalize(field).includes(query));
+}
+
+function matchesCategory(item, category) {
+	return !category || (item.categories || []).includes(category);
+}
+
+function getFilteredEntries() {
+	const query = normalize(elements.search.value.trim());
+	const category = elements.category.value;
+	const testament = elements.testament.value;
+
+	return database.entries.filter(
+		(entry) =>
+			matchesSearch(entry, query) &&
+			matchesCategory(entry, category) &&
+			(!testament || entry.testament === testament)
+	);
+}
+
+function getFilteredContradictions() {
+	const query = normalize(elements.search.value.trim());
+	const category = elements.category.value;
+
+	return database.contradictions.filter((item) => {
+		const passageMatches = (item.passages || []).some((p) =>
+			matchesSearch(p, query)
+		);
+		const groupFields = [
+			item.id,
+			item.subject,
+			item.explanation,
+			item.classification,
+			...(item.categories || [])
+		];
+		const groupMatches =
+			!query || groupFields.some((f) => normalize(f).includes(query));
+
+		return (!query || passageMatches || groupMatches) && matchesCategory(item, category);
+	});
+}
+
+/* ---------------------------------------------------
+	Rendering
+--------------------------------------------------- */
+
+function renderEntry(entry) {
+	const fragment = cloneTemplate("entryTemplate");
+	const card = fragment.querySelector(".card");
+	const externalURL = entry.reference ? getExternalPassageURL(entry.reference) : "#";
+	const linkTitle = entry.reference ? getPassageLinkTitle(entry.reference) : "";
+
+	if (entry.id) {
+		card.id = entry.id;
+	}
+
+	const refLink = card.querySelector(".reference-link");
+	refLink.textContent = entry.reference || "";
+	refLink.href = externalURL;
+	refLink.title = linkTitle;
+
+	const titleLink = card.querySelector(".title-link");
+	titleLink.textContent = entry.subject || entry.reference || "";
+	titleLink.href = externalURL;
+	titleLink.title = linkTitle;
+
+	const idAnchor = card.querySelector(".entry-id");
+	if (entry.id) {
+		idAnchor.textContent = `#${entry.id}`;
+		idAnchor.href = `#${entry.id}`;
+	} else {
+		idAnchor.hidden = true;
+	}
+
+	card.querySelector(".testament").textContent = entry.testament || "";
+
+	addTags(card.querySelector(".tags"), entry.categories);
+
+	setOptionalText(card, ".quote", entry.quote);
+	setOptionalText(card, ".description", entry.context);
+	setOptionalDetail(card, ".classification", entry.classification);
+	setOptionalDetail(card, ".anatomy", entry.anatomical_details);
+	setOptionalDetail(card, ".medical", entry.medical_indication);
+	setOptionalDetail(card, ".severity", entry.severity);
+
+	populateCrossRefs(
+		card,
+		".related",
+		".related-links",
+		entry.related_passages,
+		"related"
+	);
+
+	populateCrossRefs(
+		card,
+		".contradicting",
+		".contradicting-links",
+		entry.contradicting_passages,
+		"contradicting"
+	);
+
+	return fragment;
+}
+
+function renderContradiction(item) {
+	const fragment = cloneTemplate("contradictionTemplate");
+	const group = fragment.querySelector(".group");
+
+	if (item.id) {
+		group.id = `contradiction-${item.id}`;
+	}
+
+	group.querySelector("h3").textContent = item.subject || "";
+
+	const badge = group.querySelector(".classification-badge");
+	if (item.classification) {
+		badge.hidden = false;
+		badge.textContent = item.classification;
+	}
+
+	group.querySelector(".explanation").textContent = item.explanation || "";
+	addTags(group.querySelector(".tags"), item.categories);
+
+	const passagesContainer = group.querySelector(".passages");
+
+	for (const passage of item.passages || []) {
+		const passageFragment = cloneTemplate("contradictionPassageTemplate");
+		const passageCard = passageFragment.querySelector(".passage");
+		const titleLink = passageCard.querySelector(".title-link");
+
+		titleLink.textContent = passage.reference || "";
+		titleLink.href = getExternalPassageURL(passage.reference);
+		titleLink.title = getPassageLinkTitle(passage.reference);
+
+		const quote = passageCard.querySelector(".quote");
+		if (passage.quote) {
+			quote.textContent = passage.quote;
+		} else {
+			quote.hidden = true;
+		}
+
+		passagesContainer.append(passageFragment);
+	}
+
+	return fragment;
+}
+
+function hasActiveFilters() {
+	return Boolean(
+		elements.search.value.trim() ||
+		elements.category.value ||
+		elements.testament.value ||
+		elements.contentType.value !== "all"
+	);
+}
+
+function render() {
+	const entries = getFilteredEntries();
+	const contradictions = getFilteredContradictions();
+	const type = elements.contentType.value;
+	const batch = document.createDocumentFragment();
+
+	let displayed = 0;
+
+	if (type !== "contradictions") {
+		for (const entry of entries) {
+			batch.append(renderEntry(entry));
+			displayed++;
+		}
+	}
+
+	if (type !== "passages") {
+		for (const item of contradictions) {
+			batch.append(renderContradiction(item));
+			displayed++;
+		}
+	}
+
+	if (displayed === 0) {
+		batch.append(cloneTemplate("emptyTemplate"));
+	}
+
+	elements.results.replaceChildren(batch);
+
+	elements.resultsTitle.textContent =
+		type === "contradictions"
+			? "Biblical contradictions"
+			: type === "passages"
+				? "Biblical passages"
+				: "Database entries";
+
+	elements.resultCount.textContent =
+		`${displayed} result${displayed === 1 ? "" : "s"}`;
+
+	const activeInfo = getActiveTranslationInfo();
+	elements.filterSummary.textContent =
+		`${entries.length} passage${entries.length === 1 ? "" : "s"} · ` +
+		`${contradictions.length} contradiction${contradictions.length === 1 ? "" : "s"} · ` +
+		`Links: ${activeInfo.abbreviation || getTranslation()}`;
+
+	elements.reset.disabled = !hasActiveFilters();
+	syncURLState();
+}
+
+/* ---------------------------------------------------
+	Navigation & events
+--------------------------------------------------- */
+
+function navigateToCard(targetId, updateHash = true) {
+	let target = document.getElementById(targetId);
+
+	if (!target && (entriesById.has(targetId) || targetId.startsWith("contradiction-"))) {
+		elements.search.value = "";
+		elements.category.value = "";
+		elements.testament.value = "";
+		elements.contentType.value = "all";
+		render();
+		target = document.getElementById(targetId);
+	}
+
+	if (!target) return;
+
+	if (updateHash) {
+		window.history.pushState(null, "", `#${targetId}`);
+	}
+
+	target.classList.remove("is-highlighted");
+	void target.offsetWidth;
+	target.classList.add("is-highlighted");
+	target.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function attachEvents() {
+	elements.search.addEventListener("input", render);
+	elements.category.addEventListener("change", render);
+	elements.testament.addEventListener("change", render);
+	elements.contentType.addEventListener("change", render);
+
+	elements.translation.addEventListener("change", () => {
+		localStorage.setItem(TRANSLATION_STORAGE, getTranslation());
+		render();
+	});
+
+	elements.reset.addEventListener("click", () => {
+		elements.search.value = "";
+		elements.category.value = "";
+		elements.testament.value = "";
+		elements.contentType.value = "all";
+		render();
+	});
+
+	elements.results.addEventListener("click", (event) => {
+		const tagButton = event.target.closest("button.tag[data-category]");
+		if (tagButton) {
+			const selected = tagButton.dataset.category;
+			elements.category.value =
+				elements.category.value === selected ? "" : selected;
+			render();
+			return;
+		}
+
+		const internalRef = event.target.closest("a.cross-ref[data-target-id]");
+		if (internalRef && !event.metaKey && !event.ctrlKey) {
+			event.preventDefault();
+			navigateToCard(internalRef.dataset.targetId);
+		}
+	});
+
+	document.addEventListener("keydown", (event) => {
+		if (
+			event.key === "/" &&
+			!["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+		) {
+			event.preventDefault();
+			elements.search.focus();
+			elements.search.select();
+		}
+	});
+}
+
+loadDatabase();
+</script>
+</body>
+</html>
