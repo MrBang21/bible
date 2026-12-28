@@ -1223,6 +1223,8 @@ footer {
 </template>
 
 <script type="module">
+"use strict";
+const BOOKS_FILE = "./books.json";
 const DATA_FILE = "./bible.json";
 const TRANSLATION_STORAGE = "bible-examined-translation";
 const FALLBACK_URL_TEMPLATE =
@@ -1260,6 +1262,91 @@ const database = {
 	entries: [],
 	contradictions: []
 };
+
+
+/** @type {Map<string, number> | null} */
+let bookOrder = null;
+
+async function ensureBookOrder() {
+	if (bookOrder) return bookOrder;
+
+	const response = await fetch(BOOKS_FILE, { cache: "no-cache" });
+	if (!response.ok) {
+		throw new Error(`books.json — HTTP ${response.status}: ${response.statusText}`);
+	}
+
+	const books = await response.json();
+	if (!Array.isArray(books)) {
+		throw new Error("Invalid books.json: expected an array.");
+	}
+
+	bookOrder = new Map();
+
+	for (let i = 0; i < books.length; i++) {
+		const book = books[i];
+		const name = typeof book === "string" ? book : book?.name;
+		if (!name) continue;
+
+		bookOrder.set(name.trim().toLowerCase(), i);
+
+		if (Array.isArray(book?.aliases)) {
+			for (const alias of book.aliases) {
+				bookOrder.set(alias.trim().toLowerCase(), i);
+			}
+		}
+	}
+
+	return bookOrder;
+}
+
+/**
+ * Packs Book, Chapter, Start Verse, and End Verse into a single primitive number
+ * so sorting allocates zero temporary objects per passage.
+ * Max safe integer (9,007,199,254,740,991) easily fits:
+ * book (0-99) * 1e9 + chapter (0-999) * 1e6 + verseStart (0-999) * 1e3 + verseEnd (0-999)
+ */
+function getReferenceRank(reference, orderMap) {
+	const match = String(reference ?? "")
+		.trim()
+		.match(/^(.+?)\s+(\d+)(?::(\d+)(?:[–-](\d+))?)?/);
+
+	if (!match) return Number.MAX_SAFE_INTEGER;
+
+	const bookIndex = orderMap.get(match[1].trim().toLowerCase()) ?? 999;
+	const chapter = Number(match[2]);
+	const verseStart = match[3] ? Number(match[3]) : 0;
+	const verseEnd = match[4] ? Number(match[4]) : verseStart;
+
+	return bookIndex * 1e9 + chapter * 1e6 + verseStart * 1e3 + verseEnd;
+}
+
+/**
+ * Sorts the passed array IN PLACE by canonical Bible order and returns the same array reference.
+ */
+async function sortBibleBooks(passages) {
+	if (!Array.isArray(passages) || passages.length < 2) {
+		return passages;
+	}
+
+	const orderMap = await ensureBookOrder();
+	const rankCache = new Map();
+
+	const rankOf = (item) => {
+		const ref = typeof item === "string" ? item : item?.reference ?? "";
+		let rank = rankCache.get(ref);
+		if (rank === undefined) {
+			rank = getReferenceRank(ref, orderMap);
+			rankCache.set(ref, rank);
+		}
+		return rank;
+	};
+
+	// .sort() mutates `passages` in place and returns the same array reference
+	passages.sort((a, b) => rankOf(a) - rankOf(b));
+	rankCache.clear();
+
+	return passages;
+}
 
 /** @type {Map<string, object>} */
 let entriesById = new Map();
@@ -1633,8 +1720,8 @@ async function loadDatabase() {
 		if (!Array.isArray(data.entries)) {
 			throw new Error("Invalid JSON: entries must be an array.");
 		}
-		// randomize the entries
-		data.entries.sort(() => Math.random() - 0.5);
+		// sort the entries by canonical Bible order (OT then NT)
+		data.entries = await sortBibleBooks(data.entries);
 
 		database.title = data.title || "";
 		database.description = data.description || "";
