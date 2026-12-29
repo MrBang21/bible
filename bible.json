@@ -130,223 +130,257 @@
 	},
 	"entries": [
 		{
-			"id": "deuteronomy_23.1",
-			"reference": "Deuteronomy 23:1",
+			"id": "genesis_17.10-14",
+			"group_id": "male_genital_mutilation",
+			"reference": "Genesis 17:10-14",
 			"testament": "OT",
-			"subject": "Banishing men with crushed testicles or severed penises",
-			"categories": ["genital_mutilation", "genetic_discrimination", "religious_persecution", "human_rights"],
-			"quote": "A man whose testicles are crushed or whose penis is cut off is barred from entering the assembly of the LORD.",
-			"context": "Permanently excludes men who have suffered castration, emasculation or severe genital injury from participating in the religious community.",
-			"classification": "Explicit genital-status exclusion law",
-			"anatomical_details": "Targets males with crushed testes or a severed penile shaft, penalizing victims of congenital conditions, accidents or forced castration.",
-			"related_passages": ["deuteronomy_23.2", "deuteronomy_23.3", "genesis_17.10-14"],
+			"subject": "Compulsory genital cutting of infants and enslaved males on pain of being cut off",
+			"categories": ["genital_mutilation", "bodily_mutilation", "bodily_autonomy", "child_abuse", "slavery", "religious_persecution"],
+			"quote": "Commands that every eight-day-old male infant—including enslaved males born in the house or bought with money from foreigners—must have the flesh of his foreskin circumcised as an everlasting covenant, decreeing that any uncircumcised male be cut off from his people.",
+			"context": "Mandates permanent genital cutting on non-consenting eight-day-old infants and purchased slaves alike, penalizing intact males who remain uncircumcised.",
+			"classification": "Explicit compulsory infant and slave genital cutting law",
+			"anatomical_details": "The foreskin is healthy, protective, erogenous penile tissue containing specialized nerve endings; excising it permanently alters penile anatomy.",
+			"medical_indication": "None; mandated strictly as a permanent religious covenant mark.",
+			"related_passages": [
+				"genesis_34.13-29",
+				"exodus_4.24-26",
+				"leviticus_12.3",
+				"joshua_5.2-9",
+				"1_samuel_18.25-27",
+				"luke_2.21"
+			],
+			"contradicting_passages": [
+				"acts_15.1-29",
+				"1_corinthians_7.18-19",
+				"galatians_5.2-6",
+				"galatians_6.15",
+				"philippians_3.2-3"
+			]
+		},
+		{
+			"id": "genesis_19.8",
+			"reference": "Genesis 19:8",
+			"testament": "OT",
+			"subject": "Lot offering his two virgin daughters to a mob to protect his male guests",
+			"categories": ["sexual_violence", "subjugation_of_women", "family_violence", "child_abuse"],
+			"quote": "Records Lot offering to bring his two virgin daughters outside to the men surrounding his house so the crowd may do to them whatever seems good in their eyes.",
+			"context": "Despite offering his own daughters to a violent mob, Lot is later described in 2 Peter 2:7-8 as a 'righteous man.'",
+			"classification": "Patriarchal disposal of daughters",
+			"related_passages": ["exodus_21.7-11", "judges_19.22-29"],
 			"contradicting_passages": [
 				{
-					"reference": "Isaiah 56:3-5",
-					"note": "Promises eunuchs acceptance in God's house and a name better than sons and daughters"
-				},
-				{
-					"reference": "Acts 8:27-38",
-					"note": "An Ethiopian eunuch is baptized and welcomed into the Christian faith without restriction"
-				},
-				{
-					"reference": "Matthew 19:12",
-					"note": "Jesus speaks approvingly of eunuchs—whether born so, made so by others, or symbolic—for the kingdom of heaven"
+					"reference": "2 Peter 2:7-8",
+					"note": "Calls Lot a 'righteous' man tormented by surrounding lawlessness, without criticizing his offer of his daughters"
 				}
 			]
 		},
 		{
-			"id": "deuteronomy_23.2",
-			"reference": "Deuteronomy 23:2",
+			"id": "genesis_34.13-29",
+			"group_id": "male_genital_mutilation",
+			"reference": "Genesis 34:13-29",
 			"testament": "OT",
-			"subject": "Ten-generation ban on children born out of wedlock",
-			"categories": ["collective_punishment", "genetic_discrimination", "child_abuse", "human_rights"],
-			"quote": "A person of illegitimate birth—and their descendants down to the tenth generation—is forbidden from entering the assembly of the LORD.",
-			"context": "Punishes children born of forbidden or non-marital unions, along with ten generations of their innocent descendants, with civic and religious ostracism.",
-			"classification": "Explicit multi-generational discrimination law",
-			"related_passages": ["deuteronomy_23.1", "deuteronomy_23.3", "isaiah_14.21", "2_samuel_21.1-9"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
+			"subject": "Using mass circumcision to incapacitate and slaughter a city's men and plunder its women and children",
+			"categories": ["genital_mutilation", "bodily_mutilation", "killing", "war_crimes", "subjugation_of_women"],
+			"quote": "Describes Jacob's sons deceitfully requiring every male of Shechem to be circumcised, then attacking on the third day while the men were incapacitated in pain—killing every male and seizing the women, little ones and property as plunder.",
+			"context": "Exploits the acute postoperative pain of adult circumcision to massacre an entire city's male population and capture its women and children.",
+			"classification": "Genital cutting weaponized for massacre and plunder",
+			"anatomical_details": "Adult foreskin excision causing acute debilitating pain and immobility on the third day after cutting.",
+			"related_passages": [
+				"genesis_17.10-14",
+				"deuteronomy_20.13-14",
+				"joshua_5.2-9",
+				"1_samuel_18.25-27"
+			]
 		},
 		{
-			"id": "deuteronomy_23.3",
-			"reference": "Deuteronomy 23:3",
+			"id": "exodus_4.24-26",
+			"group_id": "male_genital_mutilation",
+			"reference": "Exodus 4:24-26",
 			"testament": "OT",
-			"subject": "Perpetual ethnic ban against Ammonites and Moabites",
-			"categories": ["genetic_discrimination", "collective_punishment", "religious_persecution", "human_rights"],
-			"quote": "No Ammonite or Moabite may enter the assembly of the LORD, even to the tenth generation and forever.",
-			"context": "Imposes a permanent ethnic and ancestral banishment on entire nations for the actions of their distant ancestors during the Exodus.",
-			"classification": "Explicit ethnic exclusion law",
-			"related_passages": ["deuteronomy_23.1", "deuteronomy_23.2", "leviticus_25.44-46"],
+			"subject": "Cutting off a son's foreskin with a sharp stone to stop the LORD from killing",
+			"categories": ["genital_mutilation", "bodily_mutilation", "child_abuse", "bodily_autonomy", "religious_persecution"],
+			"quote": "Recounts the LORD confronting Moses at an encampment and seeking to kill him until Zipporah cuts off her son's foreskin with a sharp stone and casts it at his feet.",
+			"context": "Depicts a lethal divine threat averted only through emergency genital cutting performed on a child with a sharp stone.",
+			"classification": "Genital cutting coerced by divine death threat",
+			"anatomical_details": "Emergency amputation of a child's foreskin using a sharp flint stone without anesthesia or sterile instruments.",
+			"medical_indication": "None; performed strictly to avert a divine threat of death.",
+			"related_passages": [
+				"genesis_17.10-14",
+				"leviticus_12.3",
+				"joshua_5.2-9"
+			],
+			"contradicting_passages": [
+				"1_corinthians_7.18-19",
+				"galatians_5.2-6"
+			]
+		},
+		{
+			"id": "exodus_12.29",
+			"reference": "Exodus 12:29",
+			"testament": "OT",
+			"subject": "God striking dead every Egyptian firstborn—from Pharaoh's heir to captives' children—at midnight",
+			"categories": ["infanticide", "killing", "child_abuse", "collective_punishment"],
+			"quote": "Records the LORD striking dead every firstborn across Egypt at midnight, from Pharaoh's firstborn heir down to the firstborn of the captive in the dungeon, as well as firstborn livestock.",
+			"context": "After repeatedly hardening Pharaoh's heart, God kills Egyptian firstborns across every social stratum—including offspring of powerless prisoners and female servants (Exodus 11:5).",
+			"classification": "Narrative of mass divine killing of firstborns",
+			"related_passages": ["1_samuel_15.2-3", "2_samuel_12.14-18", "psalm_137.8-9", "hosea_13.16"],
 			"contradicting_passages": [
 				{
-					"reference": "Ruth 1:4; 4:13-22",
-					"note": "Ruth, a Moabitess, is fully integrated into Israel and becomes the great-grandmother of King David (and ancestor of Jesus in Matthew 1:5)"
+					"reference": "Deuteronomy 24:16",
+					"note": "States that each person should be put to death only for their own sin"
 				},
 				{
-					"reference": "Acts 10:34-35",
-					"note": "Declares that God shows no partiality among nations and accepts people from every ethnic group"
+					"reference": "Ezekiel 18:20",
+					"note": "Declares that offspring shall not bear the guilt of others' iniquity"
 				}
 			]
+		},
+		{
+			"id": "exodus_20.5",
+			"reference": "Exodus 20:5",
+			"testament": "OT",
+			"subject": "God punishing children to the third and fourth generation for the iniquity of their fathers",
+			"categories": ["collective_punishment", "child_abuse", "religious_persecution", "human_rights"],
+			"quote": "Declares in the Decalogue that the LORD is a jealous God who visits the iniquity of the fathers upon the children to the third and fourth generations of those who hate him.",
+			"context": "Codifies multi-generational divine retribution against descendants for ancestral religious offenses.",
+			"classification": "Explicit generational-punishment declaration",
+			"related_passages": ["deuteronomy_23.2", "2_samuel_12.14-18", "2_samuel_21.1-14", "isaiah_14.21"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Forbids punishing children for their fathers' sins"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "Declares unequivocally that a son shall not bear the guilt of his father's iniquity"
+				}
+			]
+		},
+		{
+			"id": "exodus_20.12",
+			"reference": "Exodus 20:12",
+			"testament": "OT",
+			"subject": "Commanding children to honor their father and mother",
+			"categories": ["family_violence"],
+			"quote": "Commands honoring one's father and mother so that one's days may be long upon the land.",
+			"context": "Establishes filial honor as a core Decalogue duty, later invoked alongside lethal filial-cursing laws (Mark 7:10) yet contrasted by sectarian demands to divide households and 'hate' parents for discipleship (Matthew 10:34-36; Luke 14:26).",
+			"classification": "Core filial-honor command",
+			"related_passages": ["exodus_21.17", "leviticus_20.9", "mark_7.10"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 10:34-36",
+					"note": "Jesus declares he came to bring a sword setting sons and daughters against their own parents"
+				},
+				{
+					"reference": "Luke 14:26",
+					"note": "Jesus states that anyone who does not 'hate' their own father and mother cannot be his disciple"
+				}
+			]
+		},
+		{
+			"id": "exodus_20.13",
+			"reference": "Exodus 20:13",
+			"testament": "OT",
+			"subject": "Decalogue prohibition against murder",
+			"categories": ["killing", "human_rights"],
+			"quote": "Commands 'You shall not murder' (traditionally rendered 'You shall not kill') in the Ten Commandments.",
+			"context": "Establishes a foundational prohibition against unlawful killing that stands in tension with numerous Mosaic statutes ordering summary or collective executions for religious, familial and victimless offenses.",
+			"classification": "Core prohibition against lethal violence",
+			"related_passages": ["matthew_5.38-39", "matthew_5.44", "luke_9.54-56"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 22:18",
+					"note": "Commands putting accused female sorcerers to death"
+				},
+				{
+					"reference": "Exodus 31:14-15",
+					"note": "Mandates capital punishment for performing work on the Sabbath"
+				},
+				{
+					"reference": "Exodus 32:27-28",
+					"note": "Orders Levites to slaughter roughly three thousand brothers, companions and neighbors in camp"
+				},
+				{
+					"reference": "1 Samuel 15:2-3",
+					"note": "Orders the total slaughter of Amalekite men, women, children and nursing infants"
+				}
+			]
+		},
+		{
+			"id": "exodus_21.2-6",
+			"reference": "Exodus 21:2-6",
+			"testament": "OT",
+			"subject": "Retaining an enslaved man's wife and children to bind him to lifelong servitude and ear-piercing",
+			"categories": ["slavery", "family_violence", "bodily_mutilation", "bodily_autonomy", "human_rights"],
+			"quote": "Rules that if a master gives a Hebrew servant a wife and she bears children, the wife and children remain the master's property when the man's six-year term ends; to remain with his family, he must have his ear pierced with an awl at the doorpost and serve permanently.",
+			"context": "Leverages family separation to convert temporary Hebrew bondservants into permanent servants marked by physical piercing.",
+			"classification": "Explicit slavery and bodily marking law",
+			"related_passages": ["exodus_21.7-11", "exodus_21.20-21", "leviticus_25.44-46"]
+		},
+		{
+			"id": "exodus_21.7-11",
+			"reference": "Exodus 21:7-11",
+			"testament": "OT",
+			"subject": "Fathers selling daughters into marital servitude without the six-year release given to men",
+			"categories": ["slavery", "subjugation_of_women", "sexual_violence", "child_abuse", "human_rights"],
+			"quote": "Stipulates that when a man sells his daughter as a female servant, she does not go free after six years like male servants, remaining bound as a concubine or son's bride unless redeemed or denied basic maintenance.",
+			"context": "Regulates the sale of daughters into domestic and marital servitude, withholding the automatic seventh-year emancipation granted to enslaved Hebrew males (while requiring free release in v. 11 only if food, clothing and marital rights are withheld).",
+			"classification": "Explicit female servitude regulation",
+			"related_passages": ["exodus_21.2-6", "exodus_21.20-21", "leviticus_25.44-46", "deuteronomy_22.28-29"]
+		},
+		{
+			"id": "exodus_21.17",
+			"reference": "Exodus 21:17",
+			"testament": "OT",
+			"subject": "Executing anyone who curses their father or mother",
+			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
+			"quote": "Mandates capital punishment for anyone who curses or reviles their father or mother.",
+			"context": "Prescribes lethal execution for verbal cursing directed at parents, without exempting minors.",
+			"classification": "Explicit death command",
+			"related_passages": ["leviticus_20.9", "deuteronomy_21.18-21", "mark_7.10"]
+		},
+		{
+			"id": "exodus_21.20-21",
+			"reference": "Exodus 21:20-21",
+			"testament": "OT",
+			"subject": "Shielding masters who beat enslaved people with a rod if they survive a day or two because they are 'his money'",
+			"categories": ["slavery", "cruelty_and_torture", "human_rights"],
+			"quote": "Rules that while beating a male or female servant to immediate death with a rod brings punishment, the owner goes unpunished if the victim remains alive a day or two, because the servant is his money.",
+			"context": "Defines enslaved human beings as their owner's financial property and grants legal immunity for severe rod beatings unless death occurs immediately under the master's hand.",
+			"classification": "Explicit slave-beating immunity law",
+			"related_passages": ["exodus_21.2-6", "leviticus_25.44-46", "luke_12.47-48", "1_peter_2.18"]
 		},
 		{
 			"id": "exodus_22.18",
 			"reference": "Exodus 22:18",
 			"testament": "OT",
-			"subject": "Executing accused witches",
+			"subject": "Commanding the execution of female sorcerers",
 			"categories": ["killing", "religious_persecution", "death_penalty", "subjugation_of_women"],
-			"quote": "Commands that no woman accused of sorcery or witchcraft be permitted to remain alive.",
-			"context": "Mandates lethal execution for anyone labeled a witch, historically used to justify mass persecutions and executions.",
+			"quote": "Commands that a sorceress or woman practicing witchcraft must not be permitted to remain alive.",
+			"context": "Mandates capital punishment for women deemed sorceresses, historically invoked to justify witch trials and executions.",
 			"classification": "Explicit death command",
 			"related_passages": ["leviticus_20.27", "deuteronomy_13.6-10"],
 			"contradicting_passages": [
 				{
 					"reference": "Exodus 20:13",
-					"note": "Issues a blanket prohibition against killing"
+					"note": "Issues a core Decalogue prohibition against murder/killing"
 				}
 			]
-		},
-		{
-			"id": "leviticus_20.10",
-			"reference": "Leviticus 20:10",
-			"testament": "OT",
-			"subject": "Executing adulterers",
-			"categories": ["killing", "death_penalty", "bodily_autonomy", "human_rights"],
-			"quote": "Mandates that both the man and the married woman caught in adultery must be put to death.",
-			"context": "Prescribes capital punishment for consensual extramarital sexual relations.",
-			"classification": "Explicit death command",
-			"related_passages": ["deuteronomy_22.20-21", "leviticus_20.13"],
-			"contradicting_passages": [
-				{
-					"reference": "John 8:3-11",
-					"note": "Jesus halts the execution of a woman caught in adultery and refuses to condemn her to death"
-				}
-			]
-		},
-		{
-			"id": "leviticus_24.14-16",
-			"reference": "Leviticus 24:14-16",
-			"testament": "OT",
-			"subject": "Public stoning for blasphemy",
-			"categories": ["killing", "religious_persecution", "death_penalty", "human_rights"],
-			"quote": "Orders the entire community to take a person who blasphemes God's name outside the camp and stone him to death.",
-			"context": "Requires collective execution by stoning for speech deemed irreverent toward the deity, applying equally to native Israelites and foreigners.",
-			"classification": "Explicit death command",
-			"related_passages": ["2_chronicles_15.12-13", "deuteronomy_13.6-10", "exodus_32.27-28"],
-			"contradicting_passages": [
-				{
-					"reference": "Matthew 5:44",
-					"note": "Instructs followers to bless those who curse them rather than retaliating with violence"
-				}
-			]
-		},
-		{
-			"id": "deuteronomy_13.6-10",
-			"reference": "Deuteronomy 13:6-10",
-			"testament": "OT",
-			"subject": "Stoning your own spouse, child or friend for suggesting other gods",
-			"categories": ["killing", "religious_persecution", "family_violence", "death_penalty", "human_rights"],
-			"quote": "Commands showing no pity and throwing the first stone to execute a brother, son, daughter, spouse or closest friend who privately suggests worshipping other gods.",
-			"context": "Requires family members to act as executioners against their own loved ones for private religious dissent.",
-			"classification": "Explicit death command against family",
-			"related_passages": ["zechariah_13.3", "2_chronicles_15.12-13", "exodus_32.27-28", "leviticus_24.14-16"]
-		},
-		{
-			"id": "zechariah_13.3",
-			"reference": "Zechariah 13:3",
-			"testament": "OT",
-			"subject": "Parents stabbing their own child for false prophecy",
-			"categories": ["killing", "religious_persecution", "family_violence", "child_abuse"],
-			"quote": "Depicts a prophet's own father and mother stabbing him through the body while he prophesies.",
-			"context": "Celebrates a future era of religious zeal in which parents murder their own son for unauthorized religious speech.",
-			"classification": "Endorsed lethal family violence",
-			"related_passages": ["deuteronomy_13.6-10", "deuteronomy_21.18-21"]
-		},
-		{
-			"id": "leviticus_20.27",
-			"reference": "Leviticus 20:27",
-			"testament": "OT",
-			"subject": "Stoning mediums and spiritists to death",
-			"categories": ["killing", "religious_persecution", "death_penalty"],
-			"quote": "Commands that any man or woman practicing mediumship or divination be stoned to death.",
-			"context": "Mandates lethal stoning for non-approved spiritual practices.",
-			"classification": "Explicit death command",
-			"related_passages": ["exodus_22.18", "leviticus_24.14-16"]
-		},
-		{
-			"id": "2_chronicles_15.12-13",
-			"reference": "2 Chronicles 15:12-13",
-			"testament": "OT",
-			"subject": "Executing anyone—young or old—who refuses religious allegiance",
-			"categories": ["killing", "religious_persecution", "death_penalty", "child_abuse", "human_rights"],
-			"quote": "Establishes a sworn oath that anyone refusing to seek the God of Israel must be executed, regardless of whether they are young or old, male or female.",
-			"context": "Enforces compulsory religious conformity on pain of death across all ages and sexes.",
-			"classification": "Explicit death command",
-			"related_passages": ["deuteronomy_13.6-10", "exodus_32.27-28", "leviticus_24.14-16"],
-			"contradicting_passages": [
-				{
-					"reference": "Luke 9:54-56",
-					"note": "Jesus rebukes disciples who want to call down lethal fire on a village that rejected him"
-				}
-			]
-		},
-		{
-			"id": "exodus_32.27-28",
-			"reference": "Exodus 32:27-28",
-			"testament": "OT",
-			"subject": "Massacre of three thousand brothers, friends and neighbors",
-			"categories": ["killing", "religious_persecution", "family_violence", "death_penalty"],
-			"quote": "Orders Levites to strap on swords and go through the camp slaughtering brothers, friends and neighbors, leaving roughly three thousand men dead.",
-			"context": "Moses claims divine authority to order an immediate domestic massacre of fellow Israelites over the golden calf idol.",
-			"classification": "Explicit mass killing command",
-			"related_passages": ["deuteronomy_13.6-10", "2_chronicles_15.12-13", "numbers_25.1-9"]
-		},
-		{
-			"id": "numbers_25.1-9",
-			"reference": "Numbers 25:1-9",
-			"testament": "OT",
-			"subject": "Impaling an interfaith couple rewarded with a divine covenant",
-			"categories": ["killing", "religious_persecution", "cruelty_and_torture"],
-			"quote": "Describes Phinehas driving a spear simultaneously through an Israelite man and a Midianite woman inside a tent, halting a lethal divine plague that killed twenty-four thousand.",
-			"context": "God praises vigilantism and double homicide against an interfaith union, rewarding the killer with a perpetual priesthood.",
-			"classification": "Divinely rewarded vigilante killing",
-			"related_passages": ["exodus_32.27-28", "deuteronomy_13.6-10"]
-		},
-		{
-			"id": "numbers_16.31-49",
-			"reference": "Numbers 16:31-49",
-			"testament": "OT",
-			"subject": "Families buried alive and 14,700 killed by plague for protesting",
-			"categories": ["killing", "collective_punishment", "child_abuse", "religious_persecution"],
-			"quote": "Describes the earth swallowing rebels along with their entire households alive, divine fire incinerating 250 men, and a subsequent plague killing 14,700 citizens who protested the deaths.",
-			"context": "Inflicts mass slaughter on entire families and thousands of bystanders solely for challenging Moses and Aaron's religious authority.",
-			"classification": "Narrative of divine mass extermination",
-			"related_passages": ["exodus_32.27-28", "exodus_12.29"]
-		},
-		{
-			"id": "numbers_1.48-51",
-			"reference": "Numbers 1:48-51",
-			"testament": "OT",
-			"subject": "Summary execution for approaching the sanctuary",
-			"categories": ["killing", "religious_persecution", "death_penalty"],
-			"quote": "Commands that any unauthorized outsider who comes near the sacred tabernacle must be put to death.",
-			"context": "Prescribes lethal force against non-Levites merely for proximity to ritual objects.",
-			"classification": "Explicit death command",
-			"related_passages": ["exodus_31.14-15"]
 		},
 		{
 			"id": "exodus_31.14-15",
 			"reference": "Exodus 31:14-15",
 			"testament": "OT",
-			"subject": "Executing anyone who works on the Sabbath",
+			"subject": "Executing anyone who performs work on the Sabbath",
 			"categories": ["killing", "religious_persecution", "death_penalty", "human_rights"],
-			"quote": "Mandates capital punishment for anyone performing work on the seventh day of the week.",
-			"context": "Enforces ritual rest by executing people for ordinary labor (illustrated in Numbers 15:32-36, where a man is stoned to death for gathering sticks).",
+			"quote": "Mandates the death penalty for anyone who profanes the Sabbath or performs work on the seventh day.",
+			"context": "Enforces ritual rest through capital punishment for ordinary labor (illustrated in Numbers 15:32-36, where a man is stoned to death for gathering sticks).",
 			"classification": "Explicit death command",
-			"related_passages": ["numbers_1.48-51", "leviticus_24.14-16"],
+			"related_passages": ["leviticus_24.14-16", "numbers_1.48-51"],
 			"contradicting_passages": [
 				{
 					"reference": "Mark 2:27",
-					"note": "Jesus declares the Sabbath was made to serve humanity rather than humanity serving the Sabbath"
+					"note": "Jesus declares the Sabbath was made for humanity rather than humanity for the Sabbath"
 				},
 				{
 					"reference": "Romans 14:5",
@@ -355,561 +389,27 @@
 			]
 		},
 		{
-			"id": "deuteronomy_20.16-17",
-			"reference": "Deuteronomy 20:16-17",
+			"id": "exodus_32.27-28",
+			"reference": "Exodus 32:27-28",
 			"testament": "OT",
-			"subject": "Extermination of entire Canaanite populations",
-			"categories": ["genocide", "killing", "war_crimes", "child_abuse", "collective_punishment"],
-			"quote": "Commands Israelite forces not to leave alive anything that breathes in the cities of six named nations, ordering their total annihilation.",
-			"context": "Mandates complete ethnic and civilian extermination of indigenous populations, sparing neither women nor infants.",
-			"classification": "Explicit genocide command",
-			"related_passages": ["1_samuel_15.2-3", "deuteronomy_20.13", "numbers_31.17-18"]
-		},
-		{
-			"id": "1_samuel_15.2-3",
-			"reference": "1 Samuel 15:2-3",
-			"testament": "OT",
-			"subject": "Divine order to slaughter men, women, children and nursing infants",
-			"categories": ["genocide", "killing", "infanticide", "child_abuse", "war_crimes", "collective_punishment"],
-			"quote": "Commands King Saul to attack Amalek and kill every man, woman, child, nursing infant and domestic animal without sparing anything.",
-			"context": "Orders the total eradication of an ethnic group—explicitly targeting babies—as retaliation for actions taken generations earlier during the Exodus.",
-			"classification": "Explicit genocide and infanticide command",
-			"related_passages": ["deuteronomy_20.16-17", "numbers_31.17-18", "psalm_137.8-9", "exodus_12.29"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
-		},
-		{
-			"id": "numbers_31.17-18",
-			"reference": "Numbers 31:17-18",
-			"testament": "OT",
-			"subject": "Slaughtering captive boys and keeping 32,000 virgin girls as war booty",
-			"categories": ["genocide", "killing", "child_abuse", "sexual_violence", "subjugation_of_women", "war_crimes"],
-			"quote": "Orders troops to execute every captive male child and every woman who has had sexual relations, while keeping all virgin girls alive for themselves.",
-			"context": "Moses grows angry that captive women and children were spared, commanding the massacre of boys and mothers while distributing young virgin girls among soldiers and priests.",
-			"classification": "Explicit child massacre and sexual enslavement command",
-			"related_passages": ["deuteronomy_20.16-17", "deuteronomy_20.13", "deuteronomy_21.10-14", "judges_21.10-23", "1_samuel_15.2-3"]
-		},
-		{
-			"id": "deuteronomy_20.13",
-			"reference": "Deuteronomy 20:13",
-			"testament": "OT",
-			"subject": "Massacring every male inhabitant of conquered cities and seizing women and children",
-			"categories": ["killing", "war_crimes", "slavery", "subjugation_of_women"],
-			"quote": "Commands putting every adult male in a besieged city to the sword while seizing the women, children and livestock as plunder.",
-			"context": "Codifies mass execution of surrendered or defeated male populations and the enslavement of surviving women and children.",
-			"classification": "Explicit wartime atrocity law",
-			"related_passages": ["deuteronomy_20.16-17", "numbers_31.17-18", "deuteronomy_21.10-14"]
-		},
-		{
-			"id": "judges_21.10-23",
-			"reference": "Judges 21:10-23",
-			"testament": "OT",
-			"subject": "Massacre of a town and mass abduction of girls for forced marriage",
-			"categories": ["killing", "sexual_violence", "subjugation_of_women", "war_crimes", "infanticide"],
-			"quote": "Describes sending twelve thousand fighters to slaughter the women and children of Jabesh-gilead while seizing four hundred virgin girls, followed by ambushing and kidnapping dancing girls at Shiloh.",
-			"context": "Israelite elders orchestrate a civilian massacre and a mass kidnapping scheme to supply wives to the tribe of Benjamin.",
-			"classification": "Narrative of mass murder and forced marriage",
-			"related_passages": ["numbers_31.17-18", "deuteronomy_21.10-14", "judges_19.22-29"]
-		},
-		{
-			"id": "deuteronomy_21.10-14",
-			"reference": "Deuteronomy 21:10-14",
-			"testament": "OT",
-			"subject": "Taking captive women from conquered enemies as forced wives",
-			"categories": ["sexual_violence", "subjugation_of_women", "war_crimes", "bodily_autonomy"],
-			"quote": "Permits a soldier who desires a beautiful female war captive to bring her home, shave her head, give her one month to mourn her slain parents, and then take her sexually as a wife.",
-			"context": "Legalizes non-consensual marriage and sexual access to traumatized female prisoners of war whose families were just killed.",
-			"classification": "Explicit wartime forced-marriage law",
-			"related_passages": ["numbers_31.17-18", "deuteronomy_22.28-29", "judges_21.10-23"]
-		},
-		{
-			"id": "deuteronomy_22.28-29",
-			"reference": "Deuteronomy 22:28-29",
-			"testament": "OT",
-			"subject": "Forcing a rape victim to marry her attacker for fifty silver pieces",
-			"categories": ["sexual_violence", "subjugation_of_women", "bodily_autonomy", "human_rights"],
-			"quote": "Requires a man who seizes and rapes an unbetrothed young woman to pay her father fifty silver shekels and keep her permanently as his wife.",
-			"context": "Treats sexual assault as property damage against the father and condemns the victim to lifelong marriage to her rapist.",
-			"classification": "Explicit forced-marriage law",
-			"related_passages": ["deuteronomy_22.20-21", "deuteronomy_21.10-14", "exodus_21.7-11"]
-		},
-		{
-			"id": "deuteronomy_22.20-21",
-			"reference": "Deuteronomy 22:20-21",
-			"testament": "OT",
-			"subject": "Stoning a bride to death on her father's doorstep if she lacks proof of virginity",
-			"categories": ["killing", "subjugation_of_women", "bodily_autonomy", "death_penalty", "family_violence"],
-			"quote": "Commands dragging a bride to the entrance of her father's house so the men of the city can stone her to death if tokens of virginity are not produced.",
-			"context": "Mandates honour-killing by stoning based on anatomically unreliable tests of female virginity, with no equivalent virginity test or penalty for grooms.",
-			"classification": "Explicit gender-based execution law",
-			"related_passages": ["leviticus_20.10", "deuteronomy_22.28-29"],
-			"contradicting_passages": [
-				{
-					"reference": "John 8:7",
-					"note": "Jesus challenges would-be stoners by demanding that only a sinless person throw the first stone"
-				}
-			]
-		},
-		{
-			"id": "deuteronomy_25.11-12",
-			"reference": "Deuteronomy 25:11-12",
-			"testament": "OT",
-			"subject": "Pitilessly cutting off a woman's hand for grabbing an attacker's genitals",
-			"categories": ["bodily_mutilation", "bodily_autonomy", "subjugation_of_women", "cruelty_and_torture"],
-			"quote": "Orders cutting off a wife's hand without showing any pity if she intervenes to rescue her husband from a beating by grabbing the assailant's genitals.",
-			"context": "Inflicts permanent amputation on a woman defending her spouse's safety.",
-			"classification": "Explicit mutilation command",
-			"related_passages": ["deuteronomy_23.1"],
-			"contradicting_passages": [
-				{
-					"reference": "Matthew 5:38-39",
-					"note": "Jesus repudiates retaliatory bodily mutilation under Mosaic law"
-				}
-			]
-		},
-		{
-			"id": "judges_19.22-29",
-			"reference": "Judges 19:22-29",
-			"testament": "OT",
-			"subject": "Throwing a concubine to a mob for fatal gang-rape, then cutting her into twelve pieces",
-			"categories": ["sexual_violence", "subjugation_of_women", "bodily_mutilation", "cruelty_and_torture"],
-			"quote": "Recounts a host offering his virgin daughter to a mob and a Levite shoving his concubine outside to be gang-raped until morning, before carving her body into twelve pieces.",
-			"context": "Treats women as expendable shields for male guests, culminating in fatal sexual assault and corpse/body dismemberment.",
-			"classification": "Narrative of extreme sexual violence and dismemberment",
-			"related_passages": ["genesis_19.8", "judges_21.10-23", "2_samuel_12.11-12"]
-		},
-		{
-			"id": "genesis_19.8",
-			"reference": "Genesis 19:8",
-			"testament": "OT",
-			"subject": "Righteous Lot offering his two virgin daughters to a mob for gang-rape",
-			"categories": ["sexual_violence", "subjugation_of_women", "family_violence", "child_abuse"],
-			"quote": "Records Lot offering to bring his two virgin daughters outside to a violent crowd, inviting the mob to do to them whatever pleases them.",
-			"context": "Despite offering his own daughters to be violated by a mob, Lot is praised in 2 Peter 2:7-8 as a 'righteous man.'",
-			"classification": "Endorsed patriarchal disposal of daughters",
-			"related_passages": ["judges_19.22-29", "exodus_21.7-11"],
-			"contradicting_passages": [
-				{
-					"reference": "2 Peter 2:7-8",
-					"note": "Calls Lot a 'just' and 'righteous' man tormented by the lawless deeds around him, ignoring his offer of his daughters"
-				}
-			]
-		},
-		{
-			"id": "2_samuel_12.11-12",
-			"reference": "2 Samuel 12:11-12",
-			"testament": "OT",
-			"subject": "God punishing David by having his wives publicly raped in broad daylight",
-			"categories": ["sexual_violence", "subjugation_of_women", "collective_punishment", "bodily_autonomy"],
-			"quote": "Declares in God's name that David's wives will be seized before his eyes and handed over to another man to lie with them publicly under the open sun.",
-			"context": "God orchestrates the public sexual violation of innocent women (fulfilled by Absalom on a palace roof in 2 Samuel 16:22) merely as a humiliation tactic against their husband.",
-			"classification": "Divinely decreed sexual violence",
-			"related_passages": ["2_samuel_12.14-18", "judges_19.22-29"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
-		},
-		{
-			"id": "exodus_21.7-11",
-			"reference": "Exodus 21:7-11",
-			"testament": "OT",
-			"subject": "Fathers selling their daughters into permanent sexual servitude",
-			"categories": ["slavery", "subjugation_of_women", "sexual_violence", "child_abuse", "human_rights"],
-			"quote": "Specifies that when a man sells his daughter as a female slave, she does not go free after six years the way male slaves do.",
-			"context": "Codifies the sale of daughters as domestic and sexual concubines denied the six-year release granted to enslaved Hebrew men.",
-			"classification": "Explicit female sex-slavery regulation",
-			"related_passages": ["exodus_21.2-6", "exodus_21.20-21", "leviticus_25.44-46", "deuteronomy_22.28-29"]
-		},
-		{
-			"id": "1_timothy_2.11-12",
-			"reference": "1 Timothy 2:11-12",
-			"testament": "NT",
-			"subject": "Banning women from teaching or holding authority and commanding silence",
-			"categories": ["subjugation_of_women", "human_rights"],
-			"quote": "Commands women to learn in complete silence and full submission, forbidding any woman to teach or exercise authority over a man.",
-			"context": "Grounds permanent female subordination and enforced silence in creation mythology, blaming Eve for deception.",
-			"classification": "Explicit New Testament female-subjugation doctrine",
-			"related_passages": ["exodus_21.7-11", "ephesians_6.5"],
-			"contradicting_passages": [
-				{
-					"reference": "Galatians 3:28",
-					"note": "Asserts there is neither male nor female in Christ"
-				},
-				{
-					"reference": "Judges 4:4-5",
-					"note": "Deborah serves openly as prophetess, judge and leader over Israelite men"
-				}
-			]
-		},
-		{
-			"id": "exodus_21.2-6",
-			"reference": "Exodus 21:2-6",
-			"testament": "OT",
-			"subject": "Holding an enslaved man's wife and children hostage to coerce lifelong slavery and ear-piercing",
-			"categories": ["slavery", "family_violence", "bodily_mutilation", "bodily_autonomy", "human_rights"],
-			"quote": "Rules that if a master gives a Hebrew slave a wife and she bears children, the wife and children remain the master's property; to stay with them, the man must have his ear pierced with an awl at a doorpost and serve forever.",
-			"context": "Exploits love for one's spouse and children to trap temporary bondservants into permanent chattel servitude marked by physical mutilation.",
-			"classification": "Explicit slavery and bodily marking law",
-			"related_passages": ["exodus_21.7-11", "exodus_21.20-21", "leviticus_25.44-46"]
-		},
-		{
-			"id": "exodus_21.20-21",
-			"reference": "Exodus 21:20-21",
-			"testament": "OT",
-			"subject": "Permitting masters to beat enslaved people severely with a rod because they are 'his money'",
-			"categories": ["slavery", "cruelty_and_torture", "human_rights"],
-			"quote": "Declares that if a man beats his male or female slave with a rod and the victim survives a day or two before dying or recovering, the owner goes unpunished because the slave is his property.",
-			"context": "Explicitly defines enslaved humans as financial property and shields slaveholders from punishment for brutal beatings unless death is immediate.",
-			"classification": "Explicit slave-beating immunity law",
-			"related_passages": ["leviticus_25.44-46", "exodus_21.2-6", "1_peter_2.18", "luke_12.47-48"]
-		},
-		{
-			"id": "leviticus_25.44-46",
-			"reference": "Leviticus 25:44-46",
-			"testament": "OT",
-			"subject": "Buying foreign slaves as permanent inherited chattel property",
-			"categories": ["slavery", "genetic_discrimination", "human_rights"],
-			"quote": "Authorizes purchasing male and female slaves from surrounding nations and resident foreigners, owning them as permanent possessions and bequeathing them to children as inherited property forever.",
-			"context": "Establishes lifelong, hereditary chattel slavery based on national origin—directly refuting claims that biblical slavery was merely voluntary indentured servitude.",
-			"classification": "Explicit hereditary chattel-slavery law",
-			"related_passages": ["exodus_21.20-21", "exodus_21.2-6", "exodus_21.7-11", "ephesians_6.5"],
-			"contradicting_passages": [
-				{
-					"reference": "Galatians 3:28",
-					"note": "Proclaims there is neither slave nor free person in Christ"
-				},
-				{
-					"reference": "Leviticus 19:33-34",
-					"note": "Commands treating foreigners living in the land like native-born citizens and loving them as oneself"
-				}
-			]
-		},
-		{
-			"id": "ephesians_6.5",
-			"reference": "Ephesians 6:5",
-			"testament": "NT",
-			"subject": "Commanding enslaved people to obey earthly masters with fear and trembling as Christ",
-			"categories": ["slavery", "human_rights"],
-			"quote": "Orders slaves to obey their human masters with fear, trembling and sincere devotion, just as they would obey Christ.",
-			"context": "Sanctifies slaveholding in the New Testament by equating submission to slave owners with obedience to God.",
-			"classification": "Explicit New Testament slavery command",
-			"related_passages": ["1_peter_2.18", "luke_12.47-48", "leviticus_25.44-46", "exodus_21.20-21"],
-			"contradicting_passages": [
-				{
-					"reference": "1 Corinthians 7:23",
-					"note": "Urges believers not to become slaves of human masters"
-				}
-			]
-		},
-		{
-			"id": "1_peter_2.18",
-			"reference": "1 Peter 2:18",
-			"testament": "NT",
-			"subject": "Ordering enslaved people to submit even to cruel and abusive masters",
-			"categories": ["slavery", "cruelty_and_torture", "human_rights"],
-			"quote": "Commands household slaves to submit to their masters in full fear—not only to kind and gentle owners, but also to harsh and perverse ones.",
-			"context": "Instructs abused slaves to endure violent mistreatment quietly as something commendable before God.",
-			"classification": "Explicit New Testament command to endure slave abuse",
-			"related_passages": ["ephesians_6.5", "exodus_21.20-21", "luke_12.47-48"]
-		},
-		{
-			"id": "luke_12.47-48",
-			"reference": "Luke 12:47-48",
-			"testament": "NT",
-			"subject": "Jesus using the severe whipping of disobedient slaves as a model of divine judgment",
-			"categories": ["slavery", "cruelty_and_torture", "human_rights"],
-			"quote": "Depicts a master beating an unprepared slave with many lashes—and beating an ignorant slave as well—as an analogy for God's punishment.",
-			"context": "Normalizes the brutal flogging of enslaved people—including those unaware of their master's wishes—to illustrate divine accountability.",
-			"classification": "Endorsed slave-flogging analogy",
-			"related_passages": ["exodus_21.20-21", "1_peter_2.18", "ephesians_6.5"]
-		},
-		{
-			"id": "leviticus_20.13",
-			"reference": "Leviticus 20:13",
-			"testament": "OT",
-			"subject": "Executing men for consensual same-sex relations",
-			"categories": ["killing", "death_penalty", "bodily_autonomy", "religious_persecution", "human_rights"],
-			"quote": "Mandates that if a man lies with another man as with a woman, both must be put to death and their blood is upon them.",
-			"context": "Prescribes capital punishment for consensual male homosexual intimacy.",
-			"classification": "Explicit death command",
-			"related_passages": ["romans_1.26-32", "leviticus_20.10"]
-		},
-		{
-			"id": "romans_1.26-32",
-			"reference": "Romans 1:26-32",
-			"testament": "NT",
-			"subject": "Declaring people in same-sex relationships 'worthy of death'",
-			"categories": ["religious_persecution", "bodily_autonomy", "human_rights"],
-			"quote": "Condemns female and male same-sex desire as degrading and unnatural, concluding that those practicing such things deserve death.",
-			"context": "Stigmatizes consensual same-sex attraction alongside murder and malice, pronouncing its practitioners deserving of lethal judgment.",
-			"classification": "New Testament condemnation pronouncing death-worthiness",
-			"related_passages": ["leviticus_20.13"],
-			"contradicting_passages": [
-				{
-					"reference": "Romans 2:1",
-					"note": "Immediately warns in the very next verse that anyone judging another condemns themselves"
-				}
-			]
-		},
-		{
-			"id": "exodus_21.17",
-			"reference": "Exodus 21:17",
-			"testament": "OT",
-			"subject": "Executing children who curse their father or mother",
-			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
-			"quote": "Mandates capital punishment for anyone who curses or speaks revilingly toward their father or mother.",
-			"context": "Prescribes lethal execution for verbal disrespect toward parents.",
-			"classification": "Explicit death command",
-			"related_passages": ["leviticus_20.9", "mark_7.10", "deuteronomy_21.18-21"]
-		},
-		{
-			"id": "leviticus_20.9",
-			"reference": "Leviticus 20:9",
-			"testament": "OT",
-			"subject": "Death penalty for cursing either parent",
-			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
-			"quote": "Reiterates that anyone who curses their father or mother must certainly be executed, placing blame for their blood upon themselves.",
-			"context": "Reinforces capital punishment for filial verbal offenses.",
-			"classification": "Explicit death command",
-			"related_passages": ["exodus_21.17", "mark_7.10", "deuteronomy_21.18-21"]
-		},
-		{
-			"id": "deuteronomy_21.18-21",
-			"reference": "Deuteronomy 21:18-21",
-			"testament": "OT",
-			"subject": "Parents handing a rebellious son over to be stoned to death by the town",
-			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
-			"quote": "Instructs parents of a stubborn, disobedient son to bring him to city elders—accusing him of gluttony and drunkenness—so all the men of the city can stone him to death.",
-			"context": "Authorizes lethal public stoning of defiant youths at their own parents' request.",
-			"classification": "Explicit child-execution law",
-			"related_passages": ["exodus_21.17", "leviticus_20.9", "mark_7.10", "proverbs_23.13-14"]
-		},
-		{
-			"id": "mark_7.10",
-			"reference": "Mark 7:10",
-			"testament": "NT",
-			"subject": "Jesus rebuking Pharisees for failing to uphold the death penalty against children who curse parents",
-			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
-			"quote": "Records Jesus criticizing religious leaders for setting aside God's commandment that whoever curses father or mother must die.",
-			"context": "Jesus invokes the Mosaic child-execution law as an authoritative divine command overridden by human tradition.",
-			"classification": "New Testament endorsement of OT death law",
-			"related_passages": ["exodus_21.17", "leviticus_20.9", "deuteronomy_21.18-21"],
-			"contradicting_passages": [
-				{
-					"reference": "Matthew 5:38-39",
-					"note": "Jesus rejects harsh retaliatory punishment in the Sermon on the Mount"
-				},
-				{
-					"reference": "Luke 14:26",
-					"note": "Jesus demands that followers 'hate' their own father and mother to be his disciples"
-				}
-			]
-		},
-		{
-			"id": "proverbs_23.13-14",
-			"reference": "Proverbs 23:13-14",
-			"testament": "OT",
-			"subject": "Commanding parents to beat children with a rod",
-			"categories": ["child_abuse", "family_violence", "cruelty_and_torture"],
-			"quote": "Urges parents not to hold back discipline, assuring them that beating a child with a rod will not kill him and will save his soul from the grave.",
-			"context": "Promotes physical beating of children with a weapon on the premise that non-lethal corporal force is spiritually beneficial.",
-			"classification": "Explicit corporal-beating instruction",
-			"related_passages": ["deuteronomy_21.18-21", "exodus_21.20-21"]
-		},
-		{
-			"id": "judges_11.30-39",
-			"reference": "Judges 11:30-39",
-			"testament": "OT",
-			"subject": "Jephthah burning his virgin daughter alive as a sacrifice to the LORD",
-			"categories": ["human_sacrifice", "killing", "child_abuse", "subjugation_of_women", "family_violence"],
-			"quote": "Recounts Jephthah vowing a burnt offering to the LORD for military victory and fulfilling that vow by sacrificing his only child, his virgin daughter.",
-			"context": "Unlike the binding of Isaac, no divine intervention stops Jephthah from burning his daughter; Hebrews 11:32 later praises Jephthah as a hero of faith.",
-			"classification": "Narrative of fulfilled child sacrifice",
-			"related_passages": ["2_samuel_21.1-9", "exodus_12.29"],
-			"contradicting_passages": [
-				{
-					"reference": "Deuteronomy 12:31",
-					"note": "Condemns burning sons and daughters in fire as a detestable abomination to the LORD"
-				},
-				{
-					"reference": "Jeremiah 7:31",
-					"note": "States that burning children in fire was something God never commanded and that never entered his mind"
-				}
-			]
-		},
-		{
-			"id": "2_samuel_21.1-9",
-			"reference": "2 Samuel 21:1-9",
-			"testament": "OT",
-			"subject": "Executing and displaying seven innocent sons and grandsons of Saul to appease God's famine",
-			"categories": ["human_sacrifice", "killing", "collective_punishment", "cruelty_and_torture"],
-			"quote": "Describes David handing over seven of Saul's male descendants to be executed and exposed 'before the LORD' until God finally ends a three-year famine.",
-			"context": "Treats the ritual execution of innocent descendants as effective blood-appeasement to persuade God to restore rain and crops (2 Samuel 21:14).",
-			"classification": "Divinely accepted human blood-appeasement",
-			"related_passages": ["judges_11.30-39", "2_samuel_12.14-18", "isaiah_14.21"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
-		},
-		{
-			"id": "2_samuel_12.14-18",
-			"reference": "2 Samuel 12:14-18",
-			"testament": "OT",
-			"subject": "God inflicting a seven-day fatal illness on a newborn baby to punish David's sin",
-			"categories": ["infanticide", "killing", "child_abuse", "collective_punishment", "cruelty_and_torture"],
-			"quote": "States that the LORD struck the infant born to David and Bathsheba with a severe illness so the baby lingered for seven days and died.",
-			"context": "Spares King David—the perpetrator of adultery and murder—while torturing and killing an innocent newborn in his place.",
-			"classification": "Narrative of divine infanticide",
-			"related_passages": ["exodus_12.29", "2_samuel_21.1-9", "1_samuel_15.2-3", "2_samuel_12.11-12"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
-		},
-		{
-			"id": "exodus_12.29",
-			"reference": "Exodus 12:29",
-			"testament": "OT",
-			"subject": "God slaughtering every Egyptian firstborn child—including prisoners' children—at midnight",
-			"categories": ["infanticide", "killing", "child_abuse", "collective_punishment"],
-			"quote": "Records the LORD striking dead every firstborn child across Egypt at midnight, from Pharaoh's heir down to the child of the captive in a dungeon.",
-			"context": "After repeatedly hardening Pharaoh's heart so he would not release Israel, God executes thousands of uninvolved children and infants—including children of powerless prisoners and slave girls (Exodus 11:5).",
-			"classification": "Narrative of mass divine infanticide",
-			"related_passages": ["2_samuel_12.14-18", "1_samuel_15.2-3", "psalm_137.8-9", "hosea_13.16"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
-		},
-		{
-			"id": "2_kings_2.23-24",
-			"reference": "2 Kings 2:23-24",
-			"testament": "OT",
-			"subject": "Forty-two youths mauled by bears after Elisha curses them for calling him bald",
-			"categories": ["child_abuse", "killing", "cruelty_and_torture"],
-			"quote": "Recounts prophet Elisha cursing a group of young boys in the name of the LORD for mocking his baldness, prompting two female bears to emerge from the woods and maul forty-two of them.",
-			"context": "Deploys lethal divine animal violence against dozens of minors over petty name-calling.",
-			"classification": "Narrative of divinely invoked mauling of youths",
-			"related_passages": ["exodus_21.17", "deuteronomy_21.18-21"]
-		},
-		{
-			"id": "isaiah_14.21",
-			"reference": "Isaiah 14:21",
-			"testament": "OT",
-			"subject": "Ordering the slaughter of children for the guilt of their ancestors",
-			"categories": ["killing", "child_abuse", "collective_punishment", "war_crimes"],
-			"quote": "Commands preparing a slaughterhouse for a ruler's children because of the iniquity of their fathers.",
-			"context": "Demands executing children specifically for ancestral sins.",
-			"classification": "Explicit generational-slaughter command",
-			"related_passages": ["psalm_137.8-9", "1_samuel_15.2-3", "2_samuel_21.1-9", "deuteronomy_23.2"],
-			"contradicting_passages": ["deuteronomy_24.16", "ezekiel_18.20"]
-		},
-		{
-			"id": "psalm_137.8-9",
-			"reference": "Psalm 137:8-9",
-			"testament": "OT",
-			"subject": "Pronouncing happiness and blessing on whoever smashes infants against rocks",
-			"categories": ["infanticide", "child_abuse", "cruelty_and_torture", "collective_punishment"],
-			"quote": "Declares blessed and happy the one who seizes Babylonian babies and dashes them against the stones.",
-			"context": "Celebrates the brutal murder of enemy infants as a righteous act of retaliatory justice.",
-			"classification": "Sanctified infanticide blessing",
-			"related_passages": ["1_samuel_15.2-3", "hosea_13.16", "2_kings_15.16", "isaiah_14.21"]
-		},
-		{
-			"id": "2_kings_15.16",
-			"reference": "2 Kings 15:16",
-			"testament": "OT",
-			"subject": "Ripping open all pregnant women of a city that refused to surrender",
-			"categories": ["killing", "subjugation_of_women", "infanticide", "war_crimes", "cruelty_and_torture"],
-			"quote": "Records Israelite King Menahem sacking Tiphsah and slitting open all the pregnant women inside it because the town did not open its gates.",
-			"context": "Documents extreme wartime disembowelment targeting expectant mothers and fetuses.",
-			"classification": "Narrative of wartime atrocity against pregnant women",
-			"related_passages": ["hosea_13.16", "psalm_137.8-9"]
-		},
-		{
-			"id": "hosea_13.16",
-			"reference": "Hosea 13:16",
-			"testament": "OT",
-			"subject": "Divine judgment dashing infants to pieces and ripping open pregnant women",
-			"categories": ["infanticide", "subjugation_of_women", "child_abuse", "collective_punishment", "cruelty_and_torture"],
-			"quote": "Declares that because Samaria rebelled against her God, her people will fall by the sword, her infants will be dashed to pieces and her pregnant women ripped open.",
-			"context": "Presents the slaughter of babies and disembowelment of pregnant mothers as God's own punishment for religious rebellion.",
-			"classification": "Divinely decreed atrocity against infants and mothers",
-			"related_passages": ["2_kings_15.16", "psalm_137.8-9", "1_samuel_15.2-3", "exodus_12.29"]
-		},
-		{
-			"id": "deuteronomy_28.53-57",
-			"reference": "Deuteronomy 28:53-57",
-			"testament": "OT",
-			"subject": "God threatening to make parents cannibalize their own sons, daughters and afterbirth",
-			"categories": ["cruelty_and_torture", "child_abuse", "family_violence", "collective_punishment"],
-			"quote": "Threatens that God will inflict siege starvation so severe that parents will secretly eat the flesh of their own sons and daughters—and mothers will eat their newborns and afterbirth—for disobedience.",
-			"context": "Uses induced family cannibalism of children as a divine terror threat to enforce religious obedience.",
-			"classification": "Divine curse of child cannibalism",
-			"related_passages": ["hosea_13.16", "exodus_12.29"]
-		},
-		{
-			"id": "revelation_14.10-11",
-			"reference": "Revelation 14:10-11",
-			"testament": "NT",
-			"subject": "Unending torture in fire and sulfur with no rest day or night forever",
-			"categories": ["cruelty_and_torture", "religious_persecution", "human_rights"],
-			"quote": "Declares that unbelievers will be tormented with fire and brimstone in the presence of holy angels and the Lamb, with the smoke of their torture rising forever without rest.",
-			"context": "Introduces infinite, conscious torture under the watch of Jesus ('the Lamb') for finite religious non-conformity—escalating Old Testament death penalties into eternal agony.",
-			"classification": "New Testament eternal-torture doctrine",
-			"related_passages": ["luke_12.47-48", "2_chronicles_15.12-13"],
-			"contradicting_passages": [
-				{
-					"reference": "1 John 4:8",
-					"note": "Claims that God's essential nature is love"
-				},
-				{
-					"reference": "Psalm 145:9",
-					"note": "Claims the LORD is good to all and has tender mercies over all his works"
-				}
-			]
-		},
-		{
-			"id": "1_samuel_18.25-27",
-			"group_id": "male_genital_mutilation",
-			"reference": "1 Samuel 18:25-27",
-			"testament": "OT",
-			"subject": "Harvesting two hundred foreskins as a royal bride-price",
-			"categories": ["genital_mutilation", "bodily_mutilation", "killing", "war_crimes"],
-			"quote": "Records Saul demanding one hundred Philistine foreskins as a dowry, after which David and his men kill two hundred Philistines and deliver their severed foreskins in full count to win the king's daughter.",
-			"context": "Combines lethal warfare with trophy genital mutilation as currency to purchase a bride.",
-			"classification": "Wartime genital trophy-taking",
-			"anatomical_details": "Severing two hundred human foreskins from slain men and presenting the genital tissue as payment.",
-			"related_passages": ["genesis_34.13-25", "joshua_5.2-9", "genesis_17.10-14"]
-		},
-		{
-			"id": "genesis_17.10-14",
-			"group_id": "male_genital_mutilation",
-			"reference": "Genesis 17:10-14",
-			"testament": "OT",
-			"subject": "Compulsory genital cutting of infants and enslaved males on pain of banishment",
-			"categories": ["genital_mutilation", "bodily_mutilation", "bodily_autonomy", "child_abuse", "slavery", "religious_persecution"],
-			"quote": "Commands that every eight-day-old male infant—including enslaved males born in the household or purchased with money—must have his foreskin cut off, punishing any uncircumcised male with being cut off from his people.",
-			"context": "Mandates permanent genital alteration on non-consenting eight-day-old babies and purchased slaves alike, punishing intact males who refuse genital cutting.",
-			"classification": "Explicit compulsory infant and slave genital cutting law",
-			"anatomical_details": "The foreskin is healthy, protective, erogenous penile tissue containing specialized nerve endings; amputating it permanently alters penile anatomy and function.",
-			"medical_indication": "None; mandated strictly as a permanent religious ownership and covenant brand.",
-			"related_passages": [
-				"leviticus_12.3",
-				"exodus_4.24-26",
-				"joshua_5.2-9",
-				"genesis_34.13-25",
-				"1_samuel_18.25-27",
-				"luke_2.21"
-			],
-			"contradicting_passages": [
-				"acts_15.1-29",
-				"galatians_5.2-6",
-				"1_corinthians_7.18-19",
-				"galatians_6.15",
-				"philippians_3.2-3"
-			]
+			"subject": "Slaughter of roughly three thousand brothers, companions and neighbors in camp",
+			"categories": ["killing", "religious_persecution", "family_violence", "death_penalty"],
+			"quote": "Orders Levites in God's name to strap on swords and pass from gate to gate through the camp killing brother, companion and neighbor, leaving about three thousand men dead.",
+			"context": "Moses invokes divine command to order an immediate domestic purge of fellow Israelites following the golden calf episode.",
+			"classification": "Explicit mass killing command",
+			"related_passages": ["numbers_25.1-13", "deuteronomy_13.6-10", "2_chronicles_15.12-13"]
 		},
 		{
 			"id": "leviticus_12.3",
 			"group_id": "male_genital_mutilation",
 			"reference": "Leviticus 12:3",
 			"testament": "OT",
-			"subject": "Mandatory genital cutting of eight-day-old male infants",
+			"subject": "Mandatory circumcision of eight-day-old male infants",
 			"categories": ["genital_mutilation", "bodily_mutilation", "child_abuse", "bodily_autonomy"],
-			"quote": "Commands cutting off the flesh of a newborn boy's foreskin on the eighth day after birth.",
-			"context": "Codifies irreversible surgical removal of healthy genital tissue from helpless infants incapable of consent.",
+			"quote": "Commands that on the eighth day after birth the flesh of a newborn boy's foreskin must be circumcised.",
+			"context": "Codifies irreversible removal of healthy genital tissue from eight-day-old infants incapable of consent.",
 			"classification": "Explicit infant genital cutting command",
-			"anatomical_details": "In newborns, the foreskin is naturally fused to the glans and must be forcibly separated before excision.",
+			"anatomical_details": "In newborns, the foreskin is naturally fused to the glans and must be forcibly separated prior to excision.",
 			"medical_indication": "None; imposed solely as ritual law.",
 			"related_passages": [
 				"genesis_17.10-14",
@@ -918,74 +418,1020 @@
 			],
 			"contradicting_passages": [
 				"acts_15.1-29",
-				"galatians_5.2-6",
 				"1_corinthians_7.18-19",
+				"galatians_5.2-6",
 				"galatians_6.15",
 				"philippians_3.2-3"
 			]
 		},
 		{
-			"id": "exodus_4.24-26",
-			"group_id": "male_genital_mutilation",
-			"reference": "Exodus 4:24-26",
+			"id": "leviticus_19.33-34",
+			"reference": "Leviticus 19:33-34",
 			"testament": "OT",
-			"subject": "Cutting off a child's foreskin with a sharp rock to stop God from killing Moses",
-			"categories": ["genital_mutilation", "bodily_mutilation", "child_abuse", "bodily_autonomy", "religious_persecution"],
-			"quote": "Recounts the LORD ambushing Moses at a lodging place and seeking to kill him until Zipporah slices off her son's foreskin with a flint stone and touches his feet with it.",
-			"context": "God threatens lethal violence until appeased by emergency genital cutting performed on a child with a sharp stone.",
-			"classification": "Genital mutilation coerced by divine death threat",
-			"anatomical_details": "Crude amputation of a child's foreskin using a sharp flint rock without anesthesia or sterile instruments.",
-			"medical_indication": "None; performed purely to appease a divine threat of murder.",
-			"related_passages": [
-				"genesis_17.10-14",
-				"leviticus_12.3",
-				"joshua_5.2-9"
-			],
+			"subject": "Commanding Israelites not to mistreat resident foreigners and to love them as native-born",
+			"categories": ["slavery", "genetic_discrimination", "human_rights"],
+			"quote": "Commands Israelites not to mistreat foreigners residing in their land, requiring that resident aliens be treated as native-born citizens and loved as oneself.",
+			"context": "Mandates equal treatment and love toward resident foreigners—directly contrasting with Leviticus 25:44-46, which authorizes buying children of resident foreigners as permanent inherited chattel slaves.",
+			"classification": "Equal-treatment mandate for resident foreigners",
+			"related_passages": ["acts_10.34-35", "galatians_3.28"],
 			"contradicting_passages": [
-				"galatians_5.2-6",
-				"1_corinthians_7.18-19"
+				{
+					"reference": "Leviticus 25:44-46",
+					"note": "Authorizes buying resident foreigners' children as permanent inherited chattel property"
+				},
+				{
+					"reference": "Deuteronomy 23:3",
+					"note": "Imposes a perpetual ethnic banishment against Ammonites and Moabites"
+				}
 			]
+		},
+		{
+			"id": "leviticus_20.9",
+			"reference": "Leviticus 20:9",
+			"testament": "OT",
+			"subject": "Death penalty for cursing either parent",
+			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
+			"quote": "Reiterates that anyone who curses their father or mother must surely be put to death, placing responsibility for their blood upon themselves.",
+			"context": "Reinforces capital punishment for filial verbal offenses.",
+			"classification": "Explicit death command",
+			"related_passages": ["exodus_21.17", "deuteronomy_21.18-21", "mark_7.10"]
+		},
+		{
+			"id": "leviticus_20.10",
+			"reference": "Leviticus 20:10",
+			"testament": "OT",
+			"subject": "Executing adulterers",
+			"categories": ["killing", "death_penalty", "bodily_autonomy", "human_rights"],
+			"quote": "Mandates that both the man and the married woman who commit adultery with one another must surely be put to death.",
+			"context": "Prescribes capital punishment for consensual extramarital sexual relations involving a married woman.",
+			"classification": "Explicit death command",
+			"related_passages": ["leviticus_20.13", "deuteronomy_22.20-21"],
+			"contradicting_passages": [
+				{
+					"reference": "John 8:3-11",
+					"note": "Jesus halts the stoning of a woman caught in adultery and refuses to condemn her to death"
+				}
+			]
+		},
+		{
+			"id": "leviticus_20.13",
+			"reference": "Leviticus 20:13",
+			"testament": "OT",
+			"subject": "Executing males who lie sexually with another male",
+			"categories": ["killing", "death_penalty", "bodily_autonomy", "religious_persecution", "human_rights"],
+			"quote": "Mandates that if a man lies with a male as with a woman, both have committed an abomination and must surely be put to death, placing their blood upon them.",
+			"context": "Prescribes capital punishment for male same-sex sexual relations.",
+			"classification": "Explicit death command",
+			"related_passages": ["leviticus_20.10", "romans_1.26-32"]
+		},
+		{
+			"id": "leviticus_20.27",
+			"reference": "Leviticus 20:27",
+			"testament": "OT",
+			"subject": "Stoning mediums and spiritists to death",
+			"categories": ["killing", "religious_persecution", "death_penalty"],
+			"quote": "Commands that any man or woman who acts as a medium or spiritist must be put to death by stoning.",
+			"context": "Mandates lethal public stoning for non-sanctioned spiritual or divinatory practices.",
+			"classification": "Explicit death command",
+			"related_passages": ["exodus_22.18", "leviticus_24.14-16"]
+		},
+		{
+			"id": "leviticus_24.14-16",
+			"reference": "Leviticus 24:14-16",
+			"testament": "OT",
+			"subject": "Public stoning for blasphemy",
+			"categories": ["killing", "religious_persecution", "death_penalty", "human_rights"],
+			"quote": "Orders the entire congregation to bring anyone who blasphemes the divine name outside the camp and stone them to death, whether native-born or foreigner.",
+			"context": "Requires collective execution by stoning for speech deemed blasphemous toward the deity.",
+			"classification": "Explicit death command",
+			"related_passages": ["exodus_32.27-28", "deuteronomy_13.6-10", "2_chronicles_15.12-13"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 5:44",
+					"note": "Instructs followers to bless those who curse them rather than retaliating with violence"
+				}
+			]
+		},
+		{
+			"id": "leviticus_24.19-20",
+			"reference": "Leviticus 24:19-20",
+			"testament": "OT",
+			"subject": "Mandating retaliatory bodily disfigurement—fracture for fracture, eye for eye, tooth for tooth",
+			"categories": ["bodily_mutilation", "cruelty_and_torture", "human_rights"],
+			"quote": "Commands that whoever causes a disfigurement in his neighbor must have the exact same injury inflicted on him: fracture for fracture, eye for eye, tooth for tooth.",
+			"context": "Codifies reciprocal judicial maiming in the Holiness Code, later quoted and repudiated by Jesus in Matthew 5:38-39.",
+			"classification": "Explicit retaliatory mutilation law",
+			"related_passages": ["deuteronomy_19.21", "deuteronomy_25.11-12"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 5:38-39",
+					"note": "Jesus explicitly cites 'eye for an eye and a tooth for a tooth' and overturns retaliatory maiming"
+				}
+			]
+		},
+		{
+			"id": "leviticus_25.44-46",
+			"reference": "Leviticus 25:44-46",
+			"testament": "OT",
+			"subject": "Purchasing foreign slaves as permanent inherited chattel property",
+			"categories": ["slavery", "genetic_discrimination", "human_rights"],
+			"quote": "Authorizes buying male and female bondservants from surrounding nations and resident foreigners, holding them as possessions, bequeathing them to children as inherited property, and enslaving them permanently.",
+			"context": "Codifies lifelong, hereditary chattel slavery based on non-Israelite origin, distinguishing foreign slaves from Israelite debtors.",
+			"classification": "Explicit hereditary chattel-slavery law",
+			"related_passages": ["exodus_21.2-6", "exodus_21.7-11", "exodus_21.20-21", "ephesians_6.5"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 19:33-34",
+					"note": "Commands treating foreigners residing in the land like native-born citizens and loving them as oneself"
+				},
+				{
+					"reference": "Galatians 3:28",
+					"note": "Proclaims there is neither slave nor free person in Christ"
+				}
+			]
+		},
+		{
+			"id": "leviticus_27.28-29",
+			"reference": "Leviticus 27:28-29",
+			"testament": "OT",
+			"subject": "Forbidding ransom and mandating death for any human being devoted to the LORD under the ban",
+			"categories": ["human_sacrifice", "killing", "death_penalty", "religious_persecution"],
+			"quote": "Stipulates that nothing devoted to the LORD under a sacred ban—whether human being, animal or inherited field—may be sold or redeemed, and that every devoted person must surely be put to death.",
+			"context": "Requires irrevocable lethal execution of human beings placed under a sacred ban (herem) to Yahweh, barring financial redemption.",
+			"classification": "Explicit irrevocable human-ban execution law",
+			"related_passages": ["deuteronomy_20.16-17", "judges_11.30-39", "1_samuel_15.2-3"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 12:31",
+					"note": "Condemns offering human beings in fire as an abomination hated by the LORD"
+				},
+				{
+					"reference": "Jeremiah 7:31",
+					"note": "Declares that burning human offspring as offerings never entered God's heart"
+				}
+			]
+		},
+		{
+			"id": "numbers_1.48-51",
+			"reference": "Numbers 1:48-51",
+			"testament": "OT",
+			"subject": "Summary execution for any non-Levite approaching the tabernacle",
+			"categories": ["killing", "religious_persecution", "death_penalty"],
+			"quote": "Appoints the tribe of Levi exclusively over the tabernacle and commands that any unauthorized outsider who comes near it must be put to death.",
+			"context": "Prescribes lethal punishment against non-Levites merely for approaching sacred objects.",
+			"classification": "Explicit death command",
+			"related_passages": ["exodus_31.14-15"]
+		},
+		{
+			"id": "numbers_16.31-49",
+			"reference": "Numbers 16:31-49",
+			"testament": "OT",
+			"subject": "Households swallowed alive, 250 incinerated and 14,700 killed by plague",
+			"categories": ["killing", "collective_punishment", "child_abuse", "religious_persecution"],
+			"quote": "Describes the ground splitting open to bury rebels and their households alive, divine fire consuming 250 incense-bearers, and a subsequent plague killing 14,700 Israelites who complained about the deaths.",
+			"context": "Inflicts collective destruction on entire households and thousands of protesters for challenging the priestly authority of Moses and Aaron.",
+			"classification": "Narrative of divine mass extermination",
+			"related_passages": ["exodus_12.29", "exodus_32.27-28"]
+		},
+		{
+			"id": "numbers_25.1-13",
+			"reference": "Numbers 25:1-13",
+			"testament": "OT",
+			"subject": "Impaling an Israelite-Midianite couple rewarded with a divine covenant of priesthood",
+			"categories": ["killing", "religious_persecution", "cruelty_and_torture"],
+			"quote": "Describes Phinehas driving a javelin simultaneously through an Israelite man and a Midianite woman inside a tent—halting a divine plague at twenty-four thousand dead—and receiving God's covenant of perpetual priesthood as a reward.",
+			"context": "Praises summary double homicide motivated by religious zeal against an interfaith union, granting the killer a lasting priestly covenant.",
+			"classification": "Divinely rewarded vigilante killing",
+			"related_passages": ["exodus_32.27-28", "deuteronomy_13.6-10"]
+		},
+		{
+			"id": "numbers_31.17-18",
+			"reference": "Numbers 31:17-18",
+			"testament": "OT",
+			"subject": "Commanding the slaughter of captive boys and non-virgin women while keeping virgin girls",
+			"categories": ["genocide", "killing", "child_abuse", "sexual_violence", "subjugation_of_women", "war_crimes"],
+			"quote": "Orders Israelite troops to kill every male among the captive children and every woman who has known a man intimately, while keeping all young virgin girls alive for themselves.",
+			"context": "After growing angry that Midianite women and children were spared (vv. 14-16), Moses orders the execution of boys and non-virgin women while distributing virgin girls—numbered at 32,000 in Numbers 31:35—as war captives.",
+			"classification": "Explicit child massacre and captive-taking command",
+			"related_passages": ["deuteronomy_20.13-14", "deuteronomy_20.16-17", "deuteronomy_21.10-14", "judges_21.10-23", "1_samuel_15.2-3"]
+		},
+		{
+			"id": "deuteronomy_12.31",
+			"reference": "Deuteronomy 12:31",
+			"testament": "OT",
+			"subject": "Condemning the burning of sons and daughters in fire to gods as a hated abomination",
+			"categories": ["human_sacrifice", "child_abuse", "killing"],
+			"quote": "Forbids worshipping the LORD in the manner of Canaanite nations, declaring that they perform every abomination the LORD hates by even burning their sons and daughters in fire to their gods.",
+			"context": "Denounces child sacrifice by fire as detestable to Yahweh, standing in sharp tension with Jephthah's unrebuked burnt-offering vow of his daughter to the LORD in Judges 11:30-39.",
+			"classification": "Prohibition against child sacrifice by fire",
+			"related_passages": ["jeremiah_7.31"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 27:28-29",
+					"note": "Mandates that any human being devoted under a sacred ban to the LORD cannot be redeemed and must be put to death"
+				},
+				{
+					"reference": "Judges 11:30-39",
+					"note": "Jephthah fulfills a burnt-offering vow to the LORD upon his virgin daughter without divine rebuke"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_13.6-10",
+			"reference": "Deuteronomy 13:6-10",
+			"testament": "OT",
+			"subject": "Stoning your own spouse, child, sibling or close friend for suggesting other gods",
+			"categories": ["killing", "religious_persecution", "family_violence", "death_penalty", "human_rights"],
+			"quote": "Commands showing neither pity nor concealment, and throwing the first stone to execute a brother, son, daughter, cherished spouse or closest friend who privately entices one to serve other gods.",
+			"context": "Requires family members to initiate the public stoning of their own loved ones for private religious dissent.",
+			"classification": "Explicit death command against family",
+			"related_passages": ["exodus_32.27-28", "leviticus_24.14-16", "2_chronicles_15.12-13", "zechariah_13.3"]
+		},
+		{
+			"id": "deuteronomy_19.21",
+			"reference": "Deuteronomy 19:21",
+			"testament": "OT",
+			"subject": "Commanding pitiless judicial retaliation: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot",
+			"categories": ["bodily_mutilation", "killing", "death_penalty", "cruelty_and_torture"],
+			"quote": "Commands that the eye must show no pity in judicial punishment, demanding life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+			"context": "Enforces strict retaliatory execution and bodily amputation without mercy, originally applied to malicious false witnesses (vv. 18-20) and later overturned in Matthew 5:38-39.",
+			"classification": "Explicit pitiless retaliation and mutilation law",
+			"related_passages": ["leviticus_24.19-20", "deuteronomy_25.11-12"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 5:38-39",
+					"note": "Jesus explicitly cites 'eye for an eye and a tooth for a tooth' and instructs followers to turn the other cheek"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_20.13-14",
+			"reference": "Deuteronomy 20:13-14",
+			"testament": "OT",
+			"subject": "Executing every male in conquered cities and seizing women and children as plunder",
+			"categories": ["killing", "war_crimes", "slavery", "subjugation_of_women"],
+			"quote": "Commands putting every male in a conquered distant city to the sword while taking the women, little ones, livestock and goods as spoil.",
+			"context": "Codifies the mass execution of defeated male populations alongside the capture and subjugation of surviving women and children.",
+			"classification": "Explicit wartime atrocity law",
+			"related_passages": ["numbers_31.17-18", "deuteronomy_20.16-17", "deuteronomy_21.10-14"]
+		},
+		{
+			"id": "deuteronomy_20.16-17",
+			"reference": "Deuteronomy 20:16-17",
+			"testament": "OT",
+			"subject": "Commanding total extermination of six Canaanite nations",
+			"categories": ["genocide", "killing", "war_crimes", "child_abuse", "collective_punishment"],
+			"quote": "Commands Israelite forces to leave nothing alive that breathes in the cities of six named nations given as an inheritance, ordering their complete destruction.",
+			"context": "Mandates total eradication of indigenous urban populations, sparing neither non-combatants nor children.",
+			"classification": "Explicit genocide command",
+			"related_passages": ["numbers_31.17-18", "deuteronomy_20.13-14", "1_samuel_15.2-3"]
+		},
+		{
+			"id": "deuteronomy_21.10-14",
+			"reference": "Deuteronomy 21:10-14",
+			"testament": "OT",
+			"subject": "Taking female prisoners of war as forced wives",
+			"categories": ["sexual_violence", "subjugation_of_women", "war_crimes", "bodily_autonomy"],
+			"quote": "Permits a soldier who desires a beautiful woman among war captives to bring her home, shave her head, trim her nails, allow one month to mourn her father and mother, and then take her sexually as his wife—requiring her release without sale if he later loses interest.",
+			"context": "Authorizes unilateral marriage and sexual access to female prisoners of war without requiring their consent.",
+			"classification": "Explicit wartime forced-marriage law",
+			"related_passages": ["numbers_31.17-18", "deuteronomy_22.28-29", "judges_21.10-23"]
+		},
+		{
+			"id": "deuteronomy_21.18-21",
+			"reference": "Deuteronomy 21:18-21",
+			"testament": "OT",
+			"subject": "Parents handing a stubborn, rebellious son over to be stoned to death by the city",
+			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
+			"quote": "Instructs parents of a stubborn, rebellious son who ignores their chastening to bring him to the city elders—accusing him of gluttony and drunkenness—so all the men of his city can stone him to death.",
+			"context": "Authorizes public stoning of defiant sons upon parental denunciation before local elders.",
+			"classification": "Explicit filial-execution law",
+			"related_passages": ["exodus_21.17", "leviticus_20.9", "proverbs_23.13-14", "mark_7.10"]
+		},
+		{
+			"id": "deuteronomy_22.20-21",
+			"reference": "Deuteronomy 22:20-21",
+			"testament": "OT",
+			"subject": "Stoning a bride to death at her father's doorway if proof of virginity is not found",
+			"categories": ["killing", "subjugation_of_women", "bodily_autonomy", "death_penalty", "family_violence"],
+			"quote": "Commands bringing a bride to the doorway of her father's house so the men of her city can stone her to death if physical evidence of virginity is not produced.",
+			"context": "Mandates lethal stoning based on unreliable physical indicators of female virginity, with no parallel virginity test or capital penalty for grooms.",
+			"classification": "Explicit gender-based execution law",
+			"related_passages": ["leviticus_20.10", "deuteronomy_22.28-29"],
+			"contradicting_passages": [
+				{
+					"reference": "John 8:3-11",
+					"note": "In John 8:7, Jesus challenges would-be stoners by demanding that only a sinless person cast the first stone"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_22.28-29",
+			"reference": "Deuteronomy 22:28-29",
+			"testament": "OT",
+			"subject": "Requiring a man who seizes and lies with an unbetrothed virgin to pay fifty shekels and marry her",
+			"categories": ["sexual_violence", "subjugation_of_women", "bodily_autonomy", "human_rights"],
+			"quote": "Stipulates that a man discovered after seizing and lying with an unbetrothed virgin must pay her father fifty silver shekels and keep her permanently as his wife without right of divorce.",
+			"context": "Compensates the father financially and binds the young woman to lifelong marriage with the man who humbled her, with no provision for her refusal.",
+			"classification": "Explicit forced-marriage law",
+			"related_passages": ["exodus_21.7-11", "deuteronomy_21.10-14", "deuteronomy_22.20-21"]
+		},
+		{
+			"id": "deuteronomy_23.1",
+			"reference": "Deuteronomy 23:1",
+			"testament": "OT",
+			"subject": "Barring men with crushed testicles or mutilated genitals from the religious assembly",
+			"categories": ["genital_mutilation", "genetic_discrimination", "religious_persecution", "human_rights"],
+			"quote": "Excludes any man emasculated by crushing of the testicles or severing of the male organ from entering the congregation of the LORD.",
+			"context": "Permanently excludes men who have suffered castration, emasculation or severe genital injury from full participation in the religious assembly.",
+			"classification": "Explicit genital-status exclusion law",
+			"anatomical_details": "Targets males with crushed testes or a severed penile shaft, penalizing victims of congenital conditions, accidents or forced castration.",
+			"related_passages": ["genesis_17.10-14", "deuteronomy_23.2", "deuteronomy_23.3"],
+			"contradicting_passages": [
+				{
+					"reference": "Isaiah 56:3-5",
+					"note": "Promises devout eunuchs acceptance inside God's house and a memorial better than sons and daughters"
+				},
+				{
+					"reference": "Matthew 19:12",
+					"note": "Jesus speaks approvingly of eunuchs—whether born so, made so by others, or symbolic—in connection with the kingdom of heaven"
+				},
+				{
+					"reference": "Acts 8:27-38",
+					"note": "An Ethiopian eunuch is baptized and welcomed into the Christian faith without restriction"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_23.2",
+			"reference": "Deuteronomy 23:2",
+			"testament": "OT",
+			"subject": "Ten-generation assembly ban on people of illegitimate birth and their descendants",
+			"categories": ["collective_punishment", "genetic_discrimination", "child_abuse", "human_rights"],
+			"quote": "Forbids a person of illegitimate birth—along with their descendants down to the tenth generation—from entering the religious assembly.",
+			"context": "Punishes children born of forbidden or illicit unions, along with ten generations of their innocent descendants, with religious and civic exclusion.",
+			"classification": "Explicit multi-generational discrimination law",
+			"related_passages": ["deuteronomy_23.1", "deuteronomy_23.3", "2_samuel_21.1-14", "isaiah_14.21"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Forbids punishing children for their fathers' offenses, insisting each person be judged only for their own sin"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "Declares that a son shall not bear the guilt of his father's iniquity"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_23.3",
+			"reference": "Deuteronomy 23:3",
+			"testament": "OT",
+			"subject": "Perpetual ethnic ban barring Ammonites and Moabites from the assembly",
+			"categories": ["genetic_discrimination", "collective_punishment", "religious_persecution", "human_rights"],
+			"quote": "Prohibits any Ammonite or Moabite from entering the religious assembly, extending the exclusion past the tenth generation forever.",
+			"context": "Imposes a permanent ethnic and ancestral banishment on entire nations for the actions of their distant ancestors during the Exodus (Deuteronomy 23:4).",
+			"classification": "Explicit ethnic exclusion law",
+			"related_passages": ["leviticus_25.44-46", "deuteronomy_23.1", "deuteronomy_23.2"],
+			"contradicting_passages": [
+				{
+					"reference": "Ruth 4:10-22",
+					"note": "Ruth the Moabitess is welcomed into Israel and becomes the great-grandmother of King David (and ancestor of Jesus in Matthew 1:5)"
+				},
+				{
+					"reference": "Acts 10:34-35",
+					"note": "Declares that God shows no partiality among nations and accepts people from every ethnic group"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_24.16",
+			"reference": "Deuteronomy 24:16",
+			"testament": "OT",
+			"subject": "Prohibiting the execution of children for their fathers' sins or fathers for their children's sins",
+			"categories": ["collective_punishment", "child_abuse", "death_penalty", "human_rights"],
+			"quote": "Commands that fathers shall not be put to death for their children, nor shall children be put to death for their fathers; a person shall be put to death only for their own sin.",
+			"context": "Establishes individual criminal culpability and forbids generational execution, directly conflicting with narratives and commands where God or Israel executes children and descendants for ancestral guilt.",
+			"classification": "Prohibition against generational capital punishment",
+			"related_passages": ["ezekiel_18.20"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 12:29",
+					"note": "God strikes dead Egyptian firstborn children across the land following Pharaoh's refusal"
+				},
+				{
+					"reference": "Exodus 20:5",
+					"note": "Declares that God visits the iniquity of fathers upon children to the third and fourth generations"
+				},
+				{
+					"reference": "Deuteronomy 23:2",
+					"note": "Excludes ten generations of innocent descendants because of an ancestor's illegitimate birth"
+				},
+				{
+					"reference": "1 Samuel 15:2-3",
+					"note": "Orders the slaughter of Amalekite children and nursing infants for ancestral hostility centuries earlier"
+				},
+				{
+					"reference": "2 Samuel 12:14-18",
+					"note": "God strikes David's newborn infant with a fatal illness specifically for David's sin"
+				},
+				{
+					"reference": "2 Samuel 21:1-14",
+					"note": "Seven of Saul's sons and grandsons are executed before the LORD to atone for Saul's bloodguilt"
+				},
+				{
+					"reference": "Isaiah 14:21",
+					"note": "Commands preparing slaughter for children because of the iniquity of their fathers"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_25.11-12",
+			"reference": "Deuteronomy 25:11-12",
+			"testament": "OT",
+			"subject": "Amputating a woman's hand without pity for seizing an attacker's genitals",
+			"categories": ["bodily_mutilation", "bodily_autonomy", "subjugation_of_women", "cruelty_and_torture"],
+			"quote": "Orders cutting off a wife's hand without pity if she intervenes to rescue her husband from a brawl by grabbing the opponent's genitals.",
+			"context": "Mandates irreversible punitive amputation against a woman defending her husband from physical violence.",
+			"classification": "Explicit mutilation command",
+			"related_passages": ["deuteronomy_23.1"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 5:38-39",
+					"note": "Jesus repudiates retaliatory bodily maiming taught under Mosaic law"
+				}
+			]
+		},
+		{
+			"id": "deuteronomy_28.53-57",
+			"reference": "Deuteronomy 28:53-57",
+			"testament": "OT",
+			"subject": "Covenant curse threatening siege starvation where parents eat their own children and afterbirth",
+			"categories": ["cruelty_and_torture", "child_abuse", "family_violence", "collective_punishment"],
+			"quote": "Warns that disobedience will bring enemy siege starvation so extreme that parents will eat the flesh of their own sons and daughters, and mothers will secretly consume their newborns and afterbirth.",
+			"context": "Uses induced family cannibalism under divine siege curses as a threat to enforce covenant obedience.",
+			"classification": "Divine curse of siege cannibalism",
+			"related_passages": ["exodus_12.29", "hosea_13.16"]
 		},
 		{
 			"id": "joshua_5.2-9",
 			"group_id": "male_genital_mutilation",
 			"reference": "Joshua 5:2-9",
 			"testament": "OT",
-			"subject": "Mass genital cutting of an entire male population with flint knives",
+			"subject": "Mass circumcision of Israel's male population with flint knives",
 			"categories": ["genital_mutilation", "bodily_mutilation", "bodily_autonomy"],
 			"quote": "Records God ordering Joshua to fashion flint knives and circumcise the male population of Israel en masse at the 'hill of the foreskins.'",
 			"context": "Enforces collective genital cutting across all uncircumcised Israelite males born during the wilderness years prior to military conquest.",
-			"classification": "State-enforced mass genital cutting",
-			"anatomical_details": "Mass excision of foreskins using stone blades, leaving the male population incapacitated during healing.",
+			"classification": "Collective enforced genital cutting",
+			"anatomical_details": "Mass excision of foreskins using flint blades, leaving the male population immobilized in camp until healed.",
 			"medical_indication": "None.",
 			"related_passages": [
 				"genesis_17.10-14",
+				"genesis_34.13-29",
 				"leviticus_12.3",
-				"genesis_34.13-25",
 				"1_samuel_18.25-27"
 			],
 			"contradicting_passages": [
 				"acts_15.1-29",
-				"galatians_5.2-6",
-				"1_corinthians_7.18-19"
+				"1_corinthians_7.18-19",
+				"galatians_5.2-6"
 			]
 		},
 		{
-			"id": "genesis_34.13-25",
-			"group_id": "male_genital_mutilation",
-			"reference": "Genesis 34:13-25",
+			"id": "judges_4.4-5",
+			"reference": "Judges 4:4-5",
 			"testament": "OT",
-			"subject": "Weaponizing mass genital cutting to incapacitate and slaughter an entire city's men",
-			"categories": ["genital_mutilation", "bodily_mutilation", "killing", "war_crimes", "subjugation_of_women"],
-			"quote": "Describes Jacob's sons deceitfully demanding that every male of Shechem be circumcised, then attacking on the third day while the men were in severe post-cutting pain—killing every male and plundering the women and children.",
-			"context": "Exploits the debilitating trauma of adult circumcision to massacre an entire city's male population and capture its women and children.",
-			"classification": "Genital mutilation used as a tactic for massacre",
-			"anatomical_details": "Adult foreskin amputation causing acute debilitating pain and immobility on the third postoperative day.",
-			"related_passages": [
-				"genesis_17.10-14",
-				"joshua_5.2-9",
-				"1_samuel_18.25-27",
-				"deuteronomy_20.13"
+			"subject": "Deborah serving openly as prophetess and judge holding authority over Israel",
+			"categories": ["subjugation_of_women", "human_rights"],
+			"quote": "Records that Deborah, a prophetess, was judging Israel at that time, holding court under the palm tree of Deborah as the children of Israel came up to her for judgment.",
+			"context": "Depicts a divinely recognized woman exercising supreme judicial, prophetic and military leadership over Israelite men—contrasting with 1 Timothy 2:11-12's ban on women teaching or holding authority over men.",
+			"classification": "Narrative of female prophetic and judicial authority",
+			"related_passages": ["galatians_3.28"],
+			"contradicting_passages": [
+				{
+					"reference": "1 Timothy 2:11-12",
+					"note": "Forbids any woman to teach or exercise authority over a man, commanding silence and submission"
+				}
+			]
+		},
+		{
+			"id": "judges_11.30-39",
+			"reference": "Judges 11:30-39",
+			"testament": "OT",
+			"subject": "Jephthah fulfilling his burnt-offering vow to the LORD upon his virgin daughter",
+			"categories": ["human_sacrifice", "killing", "child_abuse", "subjugation_of_women", "family_violence"],
+			"quote": "Recounts Jephthah vowing to offer as a burnt offering to the LORD whatever first greets him from his house after victory, then carrying out his vow upon his only child, his virgin daughter, after two months of mourning.",
+			"context": "Unlike the binding of Isaac, no divine intervention stops Jephthah from fulfilling his burnt-offering vow (widely read by scholars as actual human sacrifice, though some commentators argue for perpetual celibacy); Hebrews 11:32 later lists Jephthah among heroes of faith.",
+			"classification": "Narrative of fulfilled burnt-offering vow on a child",
+			"related_passages": ["exodus_12.29", "2_samuel_21.1-14"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 12:31",
+					"note": "Condemns burning sons and daughters in fire as an abomination that the LORD hates"
+				},
+				{
+					"reference": "Jeremiah 7:31",
+					"note": "States that burning sons and daughters in fire was something God never commanded and that never entered his heart"
+				}
+			]
+		},
+		{
+			"id": "judges_19.22-29",
+			"reference": "Judges 19:22-29",
+			"testament": "OT",
+			"subject": "Handing a concubine over to a mob for all-night gang-rape, then cutting her into twelve pieces",
+			"categories": ["sexual_violence", "subjugation_of_women", "bodily_mutilation", "cruelty_and_torture"],
+			"quote": "Recounts an elderly host offering his virgin daughter and a guest's concubine to a mob, after which the Levite pushes his concubine outside to be abused all night until she collapses at the threshold, then dismembers her body into twelve pieces.",
+			"context": "Depicts women treated as expendable shields to protect male guests, culminating in fatal gang assault (confirmed lethal in Judges 20:5) and dismemberment.",
+			"classification": "Narrative of extreme sexual violence and dismemberment",
+			"related_passages": ["genesis_19.8", "judges_21.10-23", "2_samuel_12.11-12"]
+		},
+		{
+			"id": "judges_21.10-23",
+			"reference": "Judges 21:10-23",
+			"testament": "OT",
+			"subject": "Massacring a town and abducting young women for forced marriage",
+			"categories": ["killing", "sexual_violence", "subjugation_of_women", "war_crimes", "infanticide"],
+			"quote": "Describes dispatching twelve thousand warriors to kill the men, non-virgin women and children of Jabesh Gilead while seizing four hundred young virgins, followed by instructing Benjamite men to ambush and carry off dancing young women at Shiloh.",
+			"context": "Israelite elders orchestrate a punitive town massacre and a mass abduction to supply wives to the tribe of Benjamin.",
+			"classification": "Narrative of mass killing and forced marriage",
+			"related_passages": ["numbers_31.17-18", "deuteronomy_21.10-14", "judges_19.22-29"]
+		},
+		{
+			"id": "ruth_4.10-22",
+			"reference": "Ruth 4:10-22",
+			"testament": "OT",
+			"subject": "Ruth the Moabitess welcomed into Israel's assembly and honored as great-grandmother of King David",
+			"categories": ["genetic_discrimination", "collective_punishment", "human_rights"],
+			"quote": "Records Boaz publicly marrying Ruth the Moabitess with the blessing of the elders and people at the gate, after which the LORD grants her conception in the direct royal lineage producing Obed, Jesse and King David.",
+			"context": "Celebrates the full civic and religious integration of a Moabite woman (earlier introduced in Ruth 1:4) into the royal ancestry of David and Jesus, directly contradicting the perpetual Moabite exclusion of Deuteronomy 23:3.",
+			"classification": "Narrative overturning ethnic banishment",
+			"related_passages": ["acts_10.34-35", "galatians_3.28"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 23:3",
+					"note": "Bars any Ammonite or Moabite from entering the assembly of the LORD forever"
+				}
+			]
+		},
+		{
+			"id": "1_samuel_15.2-3",
+			"reference": "1 Samuel 15:2-3",
+			"testament": "OT",
+			"subject": "Divine command to slaughter Amalekite men, women, children and nursing infants",
+			"categories": ["genocide", "killing", "infanticide", "child_abuse", "war_crimes", "collective_punishment"],
+			"quote": "Orders King Saul in the LORD's name to strike Amalek and utterly destroy everything they possess without sparing, killing man and woman, infant and nursing child, and livestock.",
+			"context": "Commands the total annihilation of an ethnic group—explicitly including babies—in retaliation for hostility centuries earlier during the Exodus.",
+			"classification": "Explicit genocide and infanticide command",
+			"related_passages": ["exodus_12.29", "numbers_31.17-18", "deuteronomy_20.16-17", "psalm_137.8-9"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Forbids putting children to death for their fathers' sins"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "Declares that a child shall not bear the iniquity of the parent"
+				}
+			]
+		},
+		{
+			"id": "1_samuel_18.25-27",
+			"group_id": "male_genital_mutilation",
+			"reference": "1 Samuel 18:25-27",
+			"testament": "OT",
+			"subject": "Harvesting two hundred Philistine foreskins as a royal bride-price",
+			"categories": ["genital_mutilation", "bodily_mutilation", "killing", "war_crimes"],
+			"quote": "Records Saul requesting a dowry of one hundred Philistine foreskins, after which David and his men kill two hundred Philistine men and present their severed foreskins in full count to marry the king's daughter.",
+			"context": "Combines lethal combat with genital trophy-taking as payment for a royal marriage.",
+			"classification": "Wartime genital trophy-taking",
+			"anatomical_details": "Severing two hundred human foreskins from slain men and presenting the genital tissue as bride-price.",
+			"related_passages": ["genesis_17.10-14", "genesis_34.13-29", "joshua_5.2-9"]
+		},
+		{
+			"id": "2_samuel_12.11-12",
+			"reference": "2 Samuel 12:11-12",
+			"testament": "OT",
+			"subject": "God punishing David by handing his wives over to be lain with publicly in broad daylight",
+			"categories": ["sexual_violence", "subjugation_of_women", "collective_punishment", "bodily_autonomy"],
+			"quote": "Declares in the LORD's name that David's wives will be taken before his eyes and given to a close associate who will lie with them publicly under the open sun.",
+			"context": "Uses the public sexual violation of uninvolved women (fulfilled by Absalom on the palace roof in 2 Samuel 16:21-22) as divine retribution against their husband.",
+			"classification": "Divinely decreed sexual violation",
+			"related_passages": ["judges_19.22-29", "2_samuel_12.14-18"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Insists each person be punished only for their own sin rather than another's offense"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "States that the person who sins is the one who must bear the punishment"
+				}
+			]
+		},
+		{
+			"id": "2_samuel_12.14-18",
+			"reference": "2 Samuel 12:14-18",
+			"testament": "OT",
+			"subject": "God striking David and Bathsheba's infant with a fatal seven-day illness for David's sin",
+			"categories": ["infanticide", "killing", "child_abuse", "collective_punishment", "cruelty_and_torture"],
+			"quote": "States that after sparing David's own life, the LORD struck the child born to David and Uriah's widow with severe illness so that the infant died on the seventh day.",
+			"context": "Spares King David—the perpetrator of adultery and Uriah's killing—while afflicting an innocent newborn with a fatal week-long illness in response to David's deed.",
+			"classification": "Narrative of divine infanticide",
+			"related_passages": ["exodus_12.29", "1_samuel_15.2-3", "2_samuel_12.11-12", "2_samuel_21.1-14"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Commands that children must not be put to death for their fathers' offenses"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "Insists that a son shall not bear the guilt of his father"
+				}
+			]
+		},
+		{
+			"id": "2_samuel_21.1-14",
+			"reference": "2 Samuel 21:1-14",
+			"testament": "OT",
+			"subject": "Executing and exposing seven sons and grandsons of Saul before the LORD to end a famine",
+			"categories": ["human_sacrifice", "killing", "collective_punishment", "cruelty_and_torture"],
+			"quote": "Describes a three-year famine attributed by God to Saul's bloodguilt, after which David hands over seven of Saul's male descendants to be executed and exposed 'before the LORD'—leading God to heed prayer for the land once their bones are buried.",
+			"context": "Presents the ritual execution of seven uninvolved descendants as effective blood-atonement before God puts an end to the famine.",
+			"classification": "Divinely accepted generational blood-appeasement",
+			"related_passages": ["judges_11.30-39", "2_samuel_12.14-18", "isaiah_14.21"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Forbids executing children for the sins of their fathers"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "Declares that a son shall not bear the guilt of his father's iniquity"
+				}
+			]
+		},
+		{
+			"id": "2_kings_2.23-24",
+			"reference": "2 Kings 2:23-24",
+			"testament": "OT",
+			"subject": "Forty-two youths mauled by bears after Elisha curses them for mocking his baldness",
+			"categories": ["child_abuse", "killing", "cruelty_and_torture"],
+			"quote": "Recounts prophet Elisha pronouncing a curse in the LORD's name upon youths who mocked his baldness, after which two female bears emerge from the woods and maul forty-two of the youths.",
+			"context": "Depicts severe animal mauling inflicted on forty-two young people following a prophetic curse over verbal jeering.",
+			"classification": "Narrative of divinely invoked mauling of youths",
+			"related_passages": ["exodus_21.17", "deuteronomy_21.18-21"]
+		},
+		{
+			"id": "2_kings_15.16",
+			"reference": "2 Kings 15:16",
+			"testament": "OT",
+			"subject": "Ripping open all pregnant women of a town that refused to open its gates",
+			"categories": ["killing", "subjugation_of_women", "infanticide", "war_crimes", "cruelty_and_torture"],
+			"quote": "Records Israelite King Menahem attacking Tiphsah and ripping open all its pregnant women because the town did not surrender to him.",
+			"context": "Chronicles extreme wartime brutality against expectant mothers by an Israelite king whose reign is subsequently condemned as evil in 2 Kings 15:18.",
+			"classification": "Narrative of wartime atrocity against pregnant women",
+			"related_passages": ["psalm_137.8-9", "hosea_13.16"]
+		},
+		{
+			"id": "2_chronicles_15.12-13",
+			"reference": "2 Chronicles 15:12-13",
+			"testament": "OT",
+			"subject": "Covenant oath to execute anyone—small or great, man or woman—who refuses to seek God",
+			"categories": ["killing", "religious_persecution", "death_penalty", "child_abuse", "human_rights"],
+			"quote": "Records Judah entering a sworn covenant that anyone refusing to seek the God of Israel would be put to death, whether small or great, man or woman.",
+			"context": "Enforces compulsory religious allegiance on pain of death across all ranks, ages and sexes.",
+			"classification": "Explicit death command",
+			"related_passages": ["exodus_32.27-28", "leviticus_24.14-16", "deuteronomy_13.6-10"],
+			"contradicting_passages": [
+				{
+					"reference": "Luke 9:54-56",
+					"note": "Jesus rebukes disciples who want to call down lethal fire on a village that rejected him"
+				}
+			]
+		},
+		{
+			"id": "psalm_137.8-9",
+			"reference": "Psalm 137:8-9",
+			"testament": "OT",
+			"subject": "Pronouncing happiness and blessing on whoever dashes Babylonian infants against the rock",
+			"categories": ["infanticide", "child_abuse", "cruelty_and_torture", "collective_punishment"],
+			"quote": "Addresses Babylon and pronounces happy the one who repays her and seizes and dashes her little ones against the rock.",
+			"context": "Voices an imprecatory blessing over the retaliatory killing of enemy infants.",
+			"classification": "Imprecatory infanticide blessing",
+			"related_passages": ["1_samuel_15.2-3", "2_kings_15.16", "isaiah_14.21", "hosea_13.16"]
+		},
+		{
+			"id": "psalm_145.9",
+			"reference": "Psalm 145:9",
+			"testament": "OT",
+			"subject": "Declaring the LORD good to all and merciful over all his works",
+			"categories": ["cruelty_and_torture", "human_rights"],
+			"quote": "Proclaims that the LORD is good to all, and that his tender mercies are over all his works.",
+			"context": "Asserts universal divine goodness and compassion toward all creation, standing in sharp tension with biblical depictions of genocide, infanticide and unending conscious torment.",
+			"classification": "Declaration of universal divine mercy",
+			"related_passages": ["1_john_4.8"],
+			"contradicting_passages": [
+				{
+					"reference": "1 Samuel 15:2-3",
+					"note": "Commands the pitiless slaughter of Amalekite men, women, children, infants and animals"
+				},
+				{
+					"reference": "Psalm 137:8-9",
+					"note": "Pronounces blessing on whoever dashes enemy infants against the rock"
+				},
+				{
+					"reference": "Revelation 14:10-11",
+					"note": "Depicts unending conscious torment in fire and brimstone without rest forever"
+				}
+			]
+		},
+		{
+			"id": "proverbs_23.13-14",
+			"reference": "Proverbs 23:13-14",
+			"testament": "OT",
+			"subject": "Instructing parents to beat children with a rod",
+			"categories": ["child_abuse", "family_violence", "cruelty_and_torture"],
+			"quote": "Urges not withholding correction from a child, asserting that beating him with a rod will not kill him and will deliver his soul from hell (Sheol).",
+			"context": "Promotes striking children with a rod on the premise that corporal beating yields spiritual deliverance.",
+			"classification": "Explicit corporal-beating instruction",
+			"related_passages": ["exodus_21.20-21", "deuteronomy_21.18-21"]
+		},
+		{
+			"id": "isaiah_14.21",
+			"reference": "Isaiah 14:21",
+			"testament": "OT",
+			"subject": "Commanding slaughter for a ruler's children because of their ancestors' guilt",
+			"categories": ["killing", "child_abuse", "collective_punishment", "war_crimes"],
+			"quote": "Commands preparing slaughter for the Babylonian king's children because of the iniquity of their fathers, lest they rise and possess the land.",
+			"context": "Calls for killing royal offspring explicitly on account of ancestral guilt.",
+			"classification": "Explicit generational-slaughter command",
+			"related_passages": ["deuteronomy_23.2", "1_samuel_15.2-3", "2_samuel_21.1-14", "psalm_137.8-9"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 24:16",
+					"note": "Prohibits putting children to death for their fathers' sins"
+				},
+				{
+					"reference": "Ezekiel 18:20",
+					"note": "Declares that a son shall not bear the iniquity of the father"
+				}
+			]
+		},
+		{
+			"id": "isaiah_56.3-5",
+			"reference": "Isaiah 56:3-5",
+			"testament": "OT",
+			"subject": "Promising devout eunuchs acceptance in God's house and an everlasting name",
+			"categories": ["genital_mutilation", "genetic_discrimination", "religious_persecution", "human_rights"],
+			"quote": "Urges eunuchs not to call themselves dry trees, promising those who keep the Sabbath and hold fast to God's covenant a place and a name inside God's house and walls better than sons and daughters.",
+			"context": "Reverses the Mosaic ban of Deuteronomy 23:1 by welcoming castrated men into full temple fellowship and promising them a permanent memorial.",
+			"classification": "Prophetic reversal of genital-status exclusion",
+			"related_passages": ["matthew_19.12", "acts_8.27-38"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 23:1",
+					"note": "Bars any man with crushed testicles or a severed male organ from entering the assembly of the LORD"
+				}
+			]
+		},
+		{
+			"id": "jeremiah_7.31",
+			"reference": "Jeremiah 7:31",
+			"testament": "OT",
+			"subject": "Declaring that burning sons and daughters in fire never entered God's heart",
+			"categories": ["human_sacrifice", "child_abuse", "killing"],
+			"quote": "Condemns building the high places of Tophet in the Valley of the Son of Hinnom to burn sons and daughters in the fire, declaring that God never commanded it nor did it come into his heart.",
+			"context": "Repudiates child sacrifice by fire as unthinkable to Yahweh, contrasting with Leviticus 27:28-29, Jephthah's burnt-offering vow (Judges 11:30-39) and blood-appeasement executions (2 Samuel 21:1-14).",
+			"classification": "Prophetic repudiation of child sacrifice",
+			"related_passages": ["deuteronomy_12.31"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 27:28-29",
+					"note": "Forbids redeeming any human being devoted under a sacred ban to the LORD, requiring their execution"
+				},
+				{
+					"reference": "Judges 11:30-39",
+					"note": "Jephthah vows and fulfills a burnt offering to the LORD upon his virgin daughter"
+				},
+				{
+					"reference": "2 Samuel 21:1-14",
+					"note": "God ends a three-year famine after seven descendants of Saul are executed before the LORD"
+				}
+			]
+		},
+		{
+			"id": "ezekiel_18.20",
+			"reference": "Ezekiel 18:20",
+			"testament": "OT",
+			"subject": "Declaring that a son shall never bear the guilt of his father's iniquity",
+			"categories": ["collective_punishment", "child_abuse", "human_rights"],
+			"quote": "Declares that the soul who sins shall die, insisting that a son shall not bear the guilt of the father, nor the father bear the guilt of the son.",
+			"context": "Explicitly rejects multi-generational divine punishment, directly contradicting Exodus 20:5, Deuteronomy 23:2, 2 Samuel 12:14-18 and 2 Samuel 21:1-14.",
+			"classification": "Prophetic rejection of generational punishment",
+			"related_passages": ["deuteronomy_24.16"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 12:29",
+					"note": "God kills Egyptian firstborn children across every household for Pharaoh's defiance"
+				},
+				{
+					"reference": "Exodus 20:5",
+					"note": "Declares that the LORD visits the iniquity of fathers upon children to the third and fourth generations"
+				},
+				{
+					"reference": "Deuteronomy 23:2",
+					"note": "Bans ten generations of innocent descendants because of an ancestor's illegitimate birth"
+				},
+				{
+					"reference": "1 Samuel 15:2-3",
+					"note": "Commands killing Amalekite infants for actions committed by distant ancestors"
+				},
+				{
+					"reference": "2 Samuel 12:14-18",
+					"note": "God strikes David and Bathsheba's newborn with a fatal illness for David's sin"
+				},
+				{
+					"reference": "2 Samuel 21:1-14",
+					"note": "Seven innocent descendants of Saul are executed before the LORD for Saul's offense"
+				},
+				{
+					"reference": "Isaiah 14:21",
+					"note": "Orders slaughter for children because of the iniquity of their fathers"
+				}
+			]
+		},
+		{
+			"id": "hosea_13.16",
+			"reference": "Hosea 13:16",
+			"testament": "OT",
+			"subject": "Divine judgment decreeing infants dashed to pieces and pregnant women ripped open",
+			"categories": ["infanticide", "subjugation_of_women", "child_abuse", "collective_punishment", "cruelty_and_torture"],
+			"quote": "Declares that Samaria is held guilty for rebelling against her God, decreeing that her people will fall by the sword, her infants will be dashed in pieces and her pregnant women ripped open.",
+			"context": "Frames the slaughter of babies and disembowelment of pregnant mothers as divine judgment for religious rebellion.",
+			"classification": "Divinely decreed atrocity against infants and mothers",
+			"related_passages": ["exodus_12.29", "1_samuel_15.2-3", "2_kings_15.16", "psalm_137.8-9"]
+		},
+		{
+			"id": "zechariah_13.3",
+			"reference": "Zechariah 13:3",
+			"testament": "OT",
+			"subject": "Parents piercing their own son to death for false prophecy",
+			"categories": ["killing", "religious_persecution", "family_violence", "child_abuse"],
+			"quote": "Depicts a prophet's own father and mother declaring he must not live for speaking falsehood in the LORD's name and thrusting him through while he prophesies.",
+			"context": "Portrays an idealized future era of religious zeal in which parents lethally stab their own offspring for unauthorized prophecy.",
+			"classification": "Endorsed lethal family violence",
+			"related_passages": ["deuteronomy_13.6-10", "deuteronomy_21.18-21"]
+		},
+		{
+			"id": "matthew_5.38-39",
+			"reference": "Matthew 5:38-39",
+			"testament": "NT",
+			"subject": "Jesus repudiating 'an eye for an eye and a tooth for a tooth' in favor of nonviolent non-resistance",
+			"categories": ["bodily_mutilation", "cruelty_and_torture", "death_penalty"],
+			"quote": "Cites the Mosaic rule 'An eye for an eye and a tooth for a tooth' and overturns it, instructing followers not to resist an evil person and to turn the other cheek when struck.",
+			"context": "Directly quotes and sets aside Old Testament retaliatory maiming statutes (Leviticus 24:19-20; Deuteronomy 19:21).",
+			"classification": "New Testament repudiation of retaliatory mutilation",
+			"related_passages": ["matthew_5.44", "john_8.3-11"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 24:19-20",
+					"note": "Mandates inflicting fracture for fracture, eye for eye and tooth for tooth"
+				},
+				{
+					"reference": "Deuteronomy 19:21",
+					"note": "Commands pitiless judicial maiming: eye for eye, tooth for tooth, hand for hand, foot for foot"
+				},
+				{
+					"reference": "Deuteronomy 25:11-12",
+					"note": "Commands pitilessly cutting off a woman's hand for grabbing an assailant's genitals"
+				},
+				{
+					"reference": "Mark 7:10",
+					"note": "Jesus affirms the Mosaic statute prescribing death for cursing parents"
+				}
+			]
+		},
+		{
+			"id": "matthew_5.44",
+			"reference": "Matthew 5:44",
+			"testament": "NT",
+			"subject": "Jesus commanding followers to love their enemies and bless those who curse them",
+			"categories": ["killing", "religious_persecution", "death_penalty"],
+			"quote": "Instructs followers to love their enemies, bless those who curse them, do good to those who hate them, and pray for those who spitefully use and persecute them.",
+			"context": "Replaces violent retaliation and capital punishment for hostile speech with nonviolent goodwill, contrasting sharply with Old Testament stoning and war-extermination commands.",
+			"classification": "New Testament command of enemy-love and nonviolence",
+			"related_passages": ["matthew_5.38-39", "luke_9.54-56"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 24:14-16",
+					"note": "Commands the entire community to stone blasphemers to death"
+				},
+				{
+					"reference": "Deuteronomy 20:16-17",
+					"note": "Orders total extermination of enemy Canaanite populations without leaving anything alive"
+				},
+				{
+					"reference": "Psalm 137:8-9",
+					"note": "Pronounces blessing on whoever dashes enemy Babylonian infants against rocks"
+				}
+			]
+		},
+		{
+			"id": "matthew_10.34-36",
+			"reference": "Matthew 10:34-36",
+			"testament": "NT",
+			"subject": "Jesus declaring he came not to bring peace on earth, but a sword dividing households into enemies",
+			"categories": ["family_violence", "religious_persecution"],
+			"quote": "Records Jesus warning not to think he came to bring peace on earth, declaring he came to bring a sword—setting a man against his father, a daughter against her mother, and making a person's enemies those of their own household.",
+			"context": "Frames religious allegiance to Jesus as an intentionally divisive force fracturing nuclear families into domestic adversaries.",
+			"classification": "Sectarian household-division declaration",
+			"related_passages": ["deuteronomy_13.6-10", "zechariah_13.3", "luke_14.26"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 20:12",
+					"note": "Commands honoring one's father and mother"
+				},
+				{
+					"reference": "Luke 2:14",
+					"note": "Proclaims peace on earth and goodwill toward humanity at Jesus' birth"
+				}
+			]
+		},
+		{
+			"id": "matthew_19.12",
+			"reference": "Matthew 19:12",
+			"testament": "NT",
+			"subject": "Jesus affirming eunuchs—born so, made so by others, or voluntary—for the kingdom of heaven",
+			"categories": ["genital_mutilation", "genetic_discrimination", "bodily_autonomy"],
+			"quote": "Notes that there are eunuchs born so from their mother's womb, eunuchs made eunuchs by men, and eunuchs who made themselves eunuchs for the kingdom of heaven's sake.",
+			"context": "Treats congenital, forcibly castrated and celibate eunuchs with honor rather than religious ostracism, contrasting with Deuteronomy 23:1.",
+			"classification": "New Testament affirmation of eunuchs",
+			"related_passages": ["isaiah_56.3-5", "acts_8.27-38"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 23:1",
+					"note": "Excludes castrated or genitally mutilated men from entering the assembly of the LORD"
+				}
+			]
+		},
+		{
+			"id": "mark_2.27",
+			"reference": "Mark 2:27",
+			"testament": "NT",
+			"subject": "Jesus declaring the Sabbath was made for humanity rather than humanity for the Sabbath",
+			"categories": ["religious_persecution", "death_penalty", "human_rights"],
+			"quote": "Declares in response to Sabbath accusations that the Sabbath was made for man, and not man for the Sabbath.",
+			"context": "Subordinates ritual Sabbath observance to human welfare, contrasting with Exodus 31:14-15, where performing work on the Sabbath incurs summary execution.",
+			"classification": "Human-centered reinterpretation of Sabbath law",
+			"related_passages": ["romans_14.5"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 31:14-15",
+					"note": "Mandates capital punishment for anyone performing work on the Sabbath"
+				}
+			]
+		},
+		{
+			"id": "mark_7.10",
+			"reference": "Mark 7:10",
+			"testament": "NT",
+			"subject": "Jesus citing the Mosaic death-penalty command against cursing parents as God's word",
+			"categories": ["killing", "child_abuse", "family_violence", "death_penalty"],
+			"quote": "Records Jesus quoting Moses' dual command to honor father and mother and to put to death anyone who curses father or mother while rebuking Pharisees for setting aside God's commandment.",
+			"context": "While criticizing the Pharisees' Corban tradition of withholding financial support from parents (Mark 7:9-13), Jesus cites the Mosaic curse-execution statute as an authoritative divine command.",
+			"classification": "New Testament citation of OT death law as divine command",
+			"related_passages": ["exodus_21.17", "leviticus_20.9", "deuteronomy_21.18-21"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 5:38-39",
+					"note": "Jesus rejects harsh retaliatory punishment in the Sermon on the Mount"
+				},
+				{
+					"reference": "Luke 14:26",
+					"note": "Jesus states that anyone who does not 'hate' their father and mother cannot be his disciple"
+				}
+			]
+		},
+		{
+			"id": "luke_2.14",
+			"reference": "Luke 2:14",
+			"testament": "NT",
+			"subject": "Angelic proclamation of peace on earth and goodwill toward humanity at Jesus' birth",
+			"categories": ["family_violence", "religious_persecution"],
+			"quote": "Proclaims glory to God in the highest, and on earth peace, goodwill toward men.",
+			"context": "Announces Jesus' arrival as an era of earthly peace and goodwill, contrasting with Matthew 10:34's declaration that he came not to bring peace on earth, but a sword.",
+			"classification": "Proclamation of universal earthly peace",
+			"related_passages": ["matthew_5.44", "luke_9.54-56"],
+			"contradicting_passages": [
+				{
+					"reference": "Matthew 10:34-36",
+					"note": "Jesus explicitly declares he did not come to bring peace on earth, but a sword dividing families"
+				},
+				{
+					"reference": "Luke 14:26",
+					"note": "Jesus requires disciples to 'hate' their own parents, spouse, children and siblings"
+				}
 			]
 		},
 		{
@@ -993,21 +1439,145 @@
 			"group_id": "male_genital_mutilation",
 			"reference": "Luke 2:21",
 			"testament": "NT",
-			"subject": "Genital cutting performed on the eight-day-old infant Jesus",
+			"subject": "Circumcision performed on the eight-day-old infant Jesus",
 			"categories": ["genital_mutilation", "bodily_mutilation", "child_abuse", "bodily_autonomy"],
-			"quote": "Notes that when eight days were completed, the infant was circumcised according to ritual custom.",
-			"context": "Carries forward non-consensual infant genital cutting into the opening narrative of the New Testament.",
-			"classification": "Narrative of routine infant genital cutting",
-			"anatomical_details": "Excision of healthy foreskin tissue from an eight-day-old newborn.",
+			"quote": "Notes that when eight days were completed for the circumcision of the Child, he was named Jesus.",
+			"context": "Carries routine eighth-day infant circumcision into the opening narrative of the New Testament.",
+			"classification": "Narrative of routine infant circumcision",
+			"anatomical_details": "Excision of foreskin tissue from an eight-day-old newborn.",
 			"medical_indication": "None.",
 			"related_passages": [
 				"genesis_17.10-14",
 				"leviticus_12.3"
 			],
 			"contradicting_passages": [
-				"galatians_5.2-6",
 				"1_corinthians_7.18-19",
+				"galatians_5.2-6",
 				"galatians_6.15"
+			]
+		},
+		{
+			"id": "luke_9.54-56",
+			"reference": "Luke 9:54-56",
+			"testament": "NT",
+			"subject": "Jesus rebuking disciples who wanted to call down fire to destroy a village that rejected him",
+			"categories": ["killing", "religious_persecution", "human_rights"],
+			"quote": "Records James and John asking to command fire down from heaven to consume an inhospitable Samaritan village, whereupon Jesus turns and rebukes them, stating the Son of Man did not come to destroy men's lives but to save them.",
+			"context": "Explicitly rejects lethal violence against religious outsiders who refuse allegiance, contrasting with biblical mandates to execute non-believers (the fuller saying in vv. 55-56 appears in the NKJV/Traditional Text).",
+			"classification": "Rejection of lethal religious coercion",
+			"related_passages": ["matthew_5.44", "john_8.3-11"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 13:6-10",
+					"note": "Commands stoning even close family members who suggest worshipping other gods"
+				},
+				{
+					"reference": "2 Chronicles 15:12-13",
+					"note": "Mandates executing anyone—small or great, man or woman—who refuses to seek the God of Israel"
+				},
+				{
+					"reference": "Revelation 14:10-11",
+					"note": "Depicts unending torment in fire and brimstone in the presence of the Lamb"
+				}
+			]
+		},
+		{
+			"id": "luke_12.47-48",
+			"reference": "Luke 12:47-48",
+			"testament": "NT",
+			"subject": "Jesus using the whipping of servants—even ignorant ones—as a parable of divine judgment",
+			"categories": ["slavery", "cruelty_and_torture", "human_rights"],
+			"quote": "Depicts a master beating a disobedient servant with many stripes, and beating an unknowing servant with few stripes, to illustrate degrees of divine accountability.",
+			"context": "Uses routine corporal flogging of enslaved servants—including those unaware of their master's wishes—as a model for God's judgment.",
+			"classification": "Endorsed slave-flogging analogy",
+			"related_passages": ["exodus_21.20-21", "ephesians_6.5", "1_peter_2.18"]
+		},
+		{
+			"id": "luke_14.26",
+			"reference": "Luke 14:26",
+			"testament": "NT",
+			"subject": "Jesus declaring that anyone who does not 'hate' their parents, spouse, children and siblings cannot be his disciple",
+			"categories": ["family_violence", "religious_persecution"],
+			"quote": "Declares that if anyone comes to Jesus and does not hate his father and mother, wife and children, brothers and sisters, and his own life also, he cannot be his disciple.",
+			"context": "Demands radical alienation from one's closest family bonds as a prerequisite for religious discipleship, colliding with Decalogue commands to honor parents.",
+			"classification": "Sectarian demand to repudiate family bonds",
+			"related_passages": ["matthew_10.34-36"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 20:12",
+					"note": "Commands honoring one's father and mother"
+				},
+				{
+					"reference": "Mark 7:10",
+					"note": "Jesus rebukes religious leaders for undermining the duty to honor father and mother"
+				},
+				{
+					"reference": "Luke 2:14",
+					"note": "Proclaims peace on earth and goodwill toward humanity"
+				}
+			]
+		},
+		{
+			"id": "john_8.3-11",
+			"reference": "John 8:3-11",
+			"testament": "NT",
+			"subject": "Jesus halting the stoning of a woman caught in adultery and refusing to condemn her",
+			"categories": ["killing", "death_penalty", "subjugation_of_women", "bodily_autonomy", "human_rights"],
+			"quote": "Recounts scribes and Pharisees bringing a woman caught in adultery to be stoned under Mosaic law, whereupon Jesus challenges anyone without sin to cast the first stone and dismisses her without condemnation.",
+			"context": "Nullifies the practical enforcement of Mosaic capital punishment for sexual offenses (Leviticus 20:10; Deuteronomy 22:20-21) by requiring sinlessness of the executioners.",
+			"classification": "New Testament suspension of Mosaic stoning law",
+			"related_passages": ["matthew_5.38-39", "luke_9.54-56"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 20:10",
+					"note": "Mandates putting adulterers to death without exception"
+				},
+				{
+					"reference": "Deuteronomy 22:20-21",
+					"note": "Commands stoning a bride to death on her father's doorstep if tokens of virginity are lacking"
+				}
+			]
+		},
+		{
+			"id": "acts_8.27-38",
+			"reference": "Acts 8:27-38",
+			"testament": "NT",
+			"subject": "Philip welcoming and baptizing an Ethiopian eunuch without restriction",
+			"categories": ["genital_mutilation", "genetic_discrimination", "religious_persecution", "human_rights"],
+			"quote": "Recounts Philip teaching the gospel to an Ethiopian court eunuch returning from worship in Jerusalem and baptizing him immediately upon his confession of faith.",
+			"context": "Demonstrates full inclusion of a castrated foreign official into the early Christian community, overturning the genital-status exclusion of Deuteronomy 23:1.",
+			"classification": "Narrative of full religious inclusion of a eunuch",
+			"related_passages": ["isaiah_56.3-5", "matthew_19.12", "acts_10.34-35"],
+			"contradicting_passages": [
+				{
+					"reference": "Deuteronomy 23:1",
+					"note": "Bars castrated or genitally mutilated men from entering the assembly of the LORD"
+				}
+			]
+		},
+		{
+			"id": "acts_10.34-35",
+			"reference": "Acts 10:34-35",
+			"testament": "NT",
+			"subject": "Peter declaring that God shows no partiality and accepts people from every nation",
+			"categories": ["genetic_discrimination", "religious_persecution", "human_rights"],
+			"quote": "Declares that in truth God shows no partiality, but in every nation whoever fears him and works righteousness is accepted by him.",
+			"context": "Repudiates ethnic and national favoritism, directly contrasting with Old Testament laws imposing perpetual ethnic bans (Deuteronomy 23:3) or hereditary enslavement of foreigners (Leviticus 25:44-46).",
+			"classification": "Declaration of divine ethnic impartiality",
+			"related_passages": ["leviticus_19.33-34", "ruth_4.10-22", "galatians_3.28"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 25:44-46",
+					"note": "Authorizes permanent hereditary enslavement specifically targeting non-Israelite foreigners"
+				},
+				{
+					"reference": "Deuteronomy 20:16-17",
+					"note": "Orders total extermination of six named nations"
+				},
+				{
+					"reference": "Deuteronomy 23:3",
+					"note": "Imposes a perpetual ethnic ban excluding Ammonites and Moabites from God's assembly"
+				}
 			]
 		},
 		{
@@ -1015,14 +1585,14 @@
 			"group_id": "male_genital_mutilation",
 			"reference": "Acts 15:1-29",
 			"testament": "NT",
-			"subject": "Early church leaders abolishing compulsory circumcision as an unbearable burden",
+			"subject": "Early church leaders rejecting compulsory circumcision as an unbearable yoke",
 			"categories": ["genital_mutilation", "bodily_autonomy"],
-			"quote": "Records apostles rejecting demands that converts must be circumcised to be saved, refusing to place an unbearable yoke upon gentile believers.",
-			"context": "Directly overturns the Genesis 17 claim that genital cutting is an 'everlasting' divine requirement for belonging to God's people.",
-			"classification": "Repeal of compulsory genital cutting",
+			"quote": "Records apostles and elders rejecting demands that Gentile converts must be circumcised to be saved, refusing to place an unbearable yoke upon believers.",
+			"context": "Sets aside the Genesis 17 mandate that physical circumcision is an everlasting requirement for membership among God's people.",
+			"classification": "Repeal of compulsory circumcision for converts",
 			"related_passages": [
-				"galatians_5.2-6",
 				"1_corinthians_7.18-19",
+				"galatians_5.2-6",
 				"galatians_6.15",
 				"philippians_3.2-3"
 			],
@@ -1033,27 +1603,54 @@
 			]
 		},
 		{
-			"id": "galatians_5.2-6",
-			"group_id": "male_genital_mutilation",
-			"reference": "Galatians 5:2-6",
+			"id": "romans_1.26-32",
+			"reference": "Romans 1:26-32",
 			"testament": "NT",
-			"subject": "Paul warning that submitting to circumcision renders Christ worthless",
-			"categories": ["genital_mutilation", "bodily_autonomy"],
-			"quote": "Declares that if believers submit to being circumcised, Christ will be of no benefit to them whatsoever.",
-			"context": "Reverses the Old Testament mandate (and goes on in Galatians 5:12 to wish that circumcision agitators would castrate/emasculate themselves completely).",
-			"classification": "Condemnation of religious genital cutting",
-			"related_passages": [
-				"acts_15.1-29",
-				"1_corinthians_7.18-19",
-				"galatians_6.15",
-				"philippians_3.2-3"
-			],
+			"subject": "Condemning same-sex relations alongside a vice catalog whose practitioners are 'deserving of death'",
+			"categories": ["religious_persecution", "bodily_autonomy", "human_rights"],
+			"quote": "Characterizes female and male same-sex passions as vile and against nature, grouping them with a broader list of vices whose practitioners are declared deserving of death under God's righteous judgment.",
+			"context": "Groups consensual same-sex intimacy alongside murder and malice, pronouncing practitioners worthy of death.",
+			"classification": "New Testament condemnation pronouncing death-worthiness",
+			"related_passages": ["leviticus_20.13"],
 			"contradicting_passages": [
-				"genesis_17.10-14",
-				"leviticus_12.3",
-				"exodus_4.24-26",
-				"joshua_5.2-9",
-				"luke_2.21"
+				{
+					"reference": "Romans 2:1",
+					"note": "Immediately warns in the next verse that anyone judging another is inexcusable and condemns themselves"
+				}
+			]
+		},
+		{
+			"id": "romans_2.1",
+			"reference": "Romans 2:1",
+			"testament": "NT",
+			"subject": "Paul warning that anyone who judges another is inexcusable and condemns themselves",
+			"categories": ["religious_persecution", "human_rights"],
+			"quote": "Declares every person who judges another inexcusable, asserting that in whatever you judge another you condemn yourself because you practice the same things.",
+			"context": "Immediately follows the sweeping death-worthiness condemnation of Romans 1:26-32 by warning against passing moral judgment on others.",
+			"classification": "Prohibition against passing condemnation on others",
+			"related_passages": ["john_8.3-11"],
+			"contradicting_passages": [
+				{
+					"reference": "Romans 1:26-32",
+					"note": "Pronounces practitioners of listed offenses deserving of death in the immediately preceding verse"
+				}
+			]
+		},
+		{
+			"id": "romans_14.5",
+			"reference": "Romans 14:5",
+			"testament": "NT",
+			"subject": "Paul treating observance of holy days and Sabbaths as an optional matter of individual conscience",
+			"categories": ["religious_persecution", "death_penalty", "human_rights"],
+			"quote": "Notes that one person esteems one day above another while another esteems every day alike, instructing each person to be fully convinced in their own mind.",
+			"context": "Relativizes sacred-day observance as personal preference, overturning Mosaic statutes that enforced Sabbath rest under penalty of death (Exodus 31:14-15).",
+			"classification": "Relativization of compulsory sacred-day laws",
+			"related_passages": ["mark_2.27"],
+			"contradicting_passages": [
+				{
+					"reference": "Exodus 31:14-15",
+					"note": "Mandates executing anyone who performs work on the seventh-day Sabbath"
+				}
 			]
 		},
 		{
@@ -1061,11 +1658,11 @@
 			"group_id": "male_genital_mutilation",
 			"reference": "1 Corinthians 7:18-19",
 			"testament": "NT",
-			"subject": "Paul instructing intact men not to get circumcised",
+			"subject": "Paul instructing uncircumcised men not to get circumcised",
 			"categories": ["genital_mutilation", "bodily_autonomy"],
-			"quote": "Instructs any uncircumcised man not to undergo circumcision, stating that circumcision itself means nothing.",
-			"context": "Explicitly commands leaving healthy male anatomy intact, contradicting the 'everlasting' requirement of Genesis 17.",
-			"classification": "Direct prohibition against undergoing religious circumcision",
+			"quote": "Instructs any man called while uncircumcised not to become circumcised, stating that circumcision is nothing and uncircumcision is nothing.",
+			"context": "Directs intact male believers to remain uncircumcised, contrasting sharply with the 'everlasting' requirement of Genesis 17.",
+			"classification": "Direct instruction against undergoing religious circumcision",
 			"related_passages": [
 				"acts_15.1-29",
 				"galatians_5.2-6",
@@ -1074,8 +1671,82 @@
 			],
 			"contradicting_passages": [
 				"genesis_17.10-14",
-				"leviticus_12.3",
 				"exodus_4.24-26",
+				"leviticus_12.3",
+				"joshua_5.2-9",
+				"luke_2.21"
+			]
+		},
+		{
+			"id": "1_corinthians_7.23",
+			"reference": "1 Corinthians 7:23",
+			"testament": "NT",
+			"subject": "Paul urging believers bought at a price not to become slaves of human masters",
+			"categories": ["slavery", "human_rights"],
+			"quote": "Declares that believers were bought at a price and instructs them not to become slaves of men.",
+			"context": "Discourages submission to human ownership (alongside v. 21's advice to gain freedom if able), contrasting with New Testament household codes commanding slaves to obey masters as Christ (Ephesians 6:5; 1 Peter 2:18).",
+			"classification": "Apostolic admonition against human enslavement",
+			"related_passages": ["galatians_3.28"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 25:44-46",
+					"note": "Authorizes buying and bequeathing enslaved people as permanent chattel property"
+				},
+				{
+					"reference": "Ephesians 6:5",
+					"note": "Commands slaves to obey earthly masters with fear and trembling as to Christ"
+				},
+				{
+					"reference": "1 Peter 2:18",
+					"note": "Orders household servants to submit even to harsh and abusive masters"
+				}
+			]
+		},
+		{
+			"id": "galatians_3.28",
+			"reference": "Galatians 3:28",
+			"testament": "NT",
+			"subject": "Proclaiming there is neither Jew nor Greek, slave nor free, male nor female in Christ",
+			"categories": ["slavery", "subjugation_of_women", "genetic_discrimination", "human_rights"],
+			"quote": "Declares that in Christ Jesus there is neither Jew nor Greek, neither slave nor free, neither male nor female, for all are one.",
+			"context": "Proclaims spiritual equality across ethnic, slave-status and gender boundaries, standing in tension with biblical laws enforcing chattel slavery, ethnic exclusion and female subordination.",
+			"classification": "Declaration of ethnic, social and gender equality",
+			"related_passages": ["leviticus_19.33-34", "judges_4.4-5", "ruth_4.10-22", "acts_10.34-35", "1_corinthians_7.23"],
+			"contradicting_passages": [
+				{
+					"reference": "Leviticus 25:44-46",
+					"note": "Establishes permanent hereditary chattel slavery based on non-Israelite origin"
+				},
+				{
+					"reference": "Ephesians 6:5",
+					"note": "Reinforces slaveholding hierarchy by commanding slaves to obey earthly masters with fear and trembling"
+				},
+				{
+					"reference": "1 Timothy 2:11-12",
+					"note": "Bars women from teaching or holding authority over men and commands silence"
+				}
+			]
+		},
+		{
+			"id": "galatians_5.2-6",
+			"group_id": "male_genital_mutilation",
+			"reference": "Galatians 5:2-6",
+			"testament": "NT",
+			"subject": "Paul warning that submitting to circumcision renders Christ of no profit",
+			"categories": ["genital_mutilation", "bodily_autonomy"],
+			"quote": "Declares that if believers become circumcised, Christ will profit them nothing, adding that neither circumcision nor uncircumcision avails anything in Christ.",
+			"context": "Reverses the Old Testament mandate (and adds in Galatians 5:12 a wish that those troubling the church over circumcision would cut themselves off completely).",
+			"classification": "Condemnation of religious circumcision",
+			"related_passages": [
+				"acts_15.1-29",
+				"1_corinthians_7.18-19",
+				"galatians_6.15",
+				"philippians_3.2-3"
+			],
+			"contradicting_passages": [
+				"genesis_17.10-14",
+				"exodus_4.24-26",
+				"leviticus_12.3",
 				"joshua_5.2-9",
 				"luke_2.21"
 			]
@@ -1085,15 +1756,15 @@
 			"group_id": "male_genital_mutilation",
 			"reference": "Galatians 6:15",
 			"testament": "NT",
-			"subject": "Declaring genital cutting completely meaningless",
+			"subject": "Declaring circumcision and uncircumcision completely meaningless",
 			"categories": ["genital_mutilation", "bodily_autonomy"],
-			"quote": "States that neither being circumcised nor remaining uncircumcised counts for anything at all.",
-			"context": "Dismisses as religiously worthless a painful, irreversible operation that Old Testament law enforced under threat of banishment or death.",
+			"quote": "States that in Christ Jesus neither circumcision nor uncircumcision avails anything, but only a new creation.",
+			"context": "Dismisses as religiously inconsequential an irreversible operation that Old Testament law enforced under penalty of being cut off.",
 			"classification": "Nullification of genital cutting requirement",
 			"related_passages": [
 				"acts_15.1-29",
-				"galatians_5.2-6",
 				"1_corinthians_7.18-19",
+				"galatians_5.2-6",
 				"philippians_3.2-3"
 			],
 			"contradicting_passages": [
@@ -1103,24 +1774,136 @@
 			]
 		},
 		{
+			"id": "ephesians_6.5",
+			"reference": "Ephesians 6:5",
+			"testament": "NT",
+			"subject": "Commanding enslaved people to obey earthly masters with fear and trembling as to Christ",
+			"categories": ["slavery", "human_rights"],
+			"quote": "Instructs bondservants to obey their human masters according to the flesh with fear, trembling and sincerity of heart, as though obeying Christ.",
+			"context": "Reinforces slaveholding hierarchy in the New Testament by equating obedience to human slaveholders with service to Christ.",
+			"classification": "Explicit New Testament slavery command",
+			"related_passages": ["exodus_21.20-21", "leviticus_25.44-46", "luke_12.47-48", "1_peter_2.18"],
+			"contradicting_passages": [
+				{
+					"reference": "1 Corinthians 7:23",
+					"note": "Urges believers bought at a price not to become slaves of human masters"
+				}
+			]
+		},
+		{
 			"id": "philippians_3.2-3",
 			"group_id": "male_genital_mutilation",
 			"reference": "Philippians 3:2-3",
 			"testament": "NT",
-			"subject": "Paul denouncing circumcision advocates as 'evil workers' and 'mutilators of the flesh'",
+			"subject": "Paul denouncing circumcision advocates as 'dogs,' 'evil workers' and 'the mutilation'",
 			"categories": ["genital_mutilation", "bodily_mutilation", "bodily_autonomy"],
-			"quote": "Warns readers to beware of 'dogs' and 'evil workers,' labeling proponents of physical circumcision 'the mutilation' (concision).",
-			"context": "Explicitly characterizes religious genital cutting as flesh-mutilation.",
-			"classification": "Explicit condemnation of circumcision as mutilation",
+			"quote": "Warns readers to beware of 'dogs,' 'evil workers' and 'the mutilation,' contrasting physical flesh-cutting with spiritual worship.",
+			"context": "Uses a Greek wordplay (katatome) to label proponents of physical ritual circumcision 'the mutilation.'",
+			"classification": "Explicit condemnation of ritual circumcision as mutilation",
 			"related_passages": [
 				"acts_15.1-29",
-				"galatians_5.2-6",
 				"1_corinthians_7.18-19",
+				"galatians_5.2-6",
 				"galatians_6.15"
 			],
 			"contradicting_passages": [
 				"genesis_17.10-14",
 				"leviticus_12.3"
+			]
+		},
+		{
+			"id": "1_timothy_2.11-12",
+			"reference": "1 Timothy 2:11-12",
+			"testament": "NT",
+			"subject": "Forbidding women to teach or exercise authority over men and commanding silence",
+			"categories": ["subjugation_of_women", "human_rights"],
+			"quote": "Instructs women to learn in silence with all submission, refusing to permit a woman to teach or hold authority over a man.",
+			"context": "Grounds female subordination and silence in the Genesis creation and fall narrative (vv. 13-14).",
+			"classification": "Explicit New Testament female-subjugation doctrine",
+			"related_passages": ["exodus_21.7-11", "ephesians_6.5"],
+			"contradicting_passages": [
+				{
+					"reference": "Judges 4:4-5",
+					"note": "Deborah serves openly as prophetess and judge leading Israel"
+				},
+				{
+					"reference": "Galatians 3:28",
+					"note": "Asserts there is neither male nor female in Christ Jesus"
+				}
+			]
+		},
+		{
+			"id": "1_peter_2.18",
+			"reference": "1 Peter 2:18",
+			"testament": "NT",
+			"subject": "Commanding household servants to submit even to harsh and abusive masters",
+			"categories": ["slavery", "cruelty_and_torture", "human_rights"],
+			"quote": "Orders household servants to be submissive to their masters with all fear—not only to good and gentle owners, but also to harsh ones.",
+			"context": "Instructs mistreated servants to endure unjust suffering quietly as conduct commendable before God (vv. 19-20).",
+			"classification": "Explicit New Testament command to endure master abuse",
+			"related_passages": ["exodus_21.20-21", "luke_12.47-48", "ephesians_6.5"]
+		},
+		{
+			"id": "2_peter_2.7-8",
+			"reference": "2 Peter 2:7-8",
+			"testament": "NT",
+			"subject": "Praising Lot—who offered his virgin daughters to a mob—as a 'righteous man'",
+			"categories": ["sexual_violence", "subjugation_of_women", "family_violence"],
+			"quote": "Commends God for delivering 'righteous Lot,' stating that this righteous man dwelling in Sodom tormented his righteous soul day to day over their lawless deeds.",
+			"context": "Holds Lot up as a paragon of righteousness while completely overlooking his offer to hand his two virgin daughters over to a violent crowd in Genesis 19:8.",
+			"classification": "New Testament commendation of Lot as righteous",
+			"related_passages": ["genesis_19.8"],
+			"contradicting_passages": [
+				{
+					"reference": "Genesis 19:8",
+					"note": "Records Lot offering his two virgin daughters to an abusive mob to do to them as they pleased"
+				}
+			]
+		},
+		{
+			"id": "1_john_4.8",
+			"reference": "1 John 4:8",
+			"testament": "NT",
+			"subject": "Declaring that God's essential nature is love",
+			"categories": ["cruelty_and_torture", "human_rights"],
+			"quote": "States that whoever does not love does not know God, for God is love.",
+			"context": "Defines God's very essence as love, standing in stark contrast to passages depicting divinely commanded genocide, infanticide, slavery and unending torment in fire and brimstone.",
+			"classification": "Theological definition of God as love",
+			"related_passages": ["psalm_145.9", "luke_9.54-56"],
+			"contradicting_passages": [
+				{
+					"reference": "1 Samuel 15:2-3",
+					"note": "Orders the total slaughter of Amalekite men, women, children and nursing infants"
+				},
+				{
+					"reference": "Hosea 13:16",
+					"note": "Decrees that rebellious Samaria's infants will be dashed in pieces and pregnant women ripped open"
+				},
+				{
+					"reference": "Revelation 14:10-11",
+					"note": "Depicts unending torment in fire and brimstone day and night forever"
+				}
+			]
+		},
+		{
+			"id": "revelation_14.10-11",
+			"reference": "Revelation 14:10-11",
+			"testament": "NT",
+			"subject": "Unending torment in fire and brimstone day and night forever",
+			"categories": ["cruelty_and_torture", "religious_persecution", "human_rights"],
+			"quote": "Declares that worshippers of the beast and its image will drink the wine of God's wrath and be tormented with fire and brimstone in the presence of the holy angels and the Lamb, with the smoke of their torment ascending forever without rest.",
+			"context": "Depicts unending conscious torment in the presence of the Lamb and holy angels as divine punishment for idolatrous allegiance.",
+			"classification": "New Testament eternal-torment doctrine",
+			"related_passages": ["2_chronicles_15.12-13", "luke_12.47-48"],
+			"contradicting_passages": [
+				{
+					"reference": "Psalm 145:9",
+					"note": "Declares the LORD is good to all and his tender mercies are over all his works"
+				},
+				{
+					"reference": "1 John 4:8",
+					"note": "States that God's essential nature is love"
+				}
 			]
 		}
 	],
@@ -1133,59 +1916,59 @@
 				{
 					"id": "exodus_20.5",
 					"reference": "Exodus 20:5",
-					"quote": "Declares that the LORD is a jealous God who punishes children for the guilt of their fathers down to the third and fourth generation."
+					"quote": "Declares that the LORD is a jealous God who visits the iniquity of fathers upon the children to the third and fourth generations."
 				},
 				{
 					"id": "deuteronomy_23.2",
 					"reference": "Deuteronomy 23:2",
-					"quote": "Banishes children born of forbidden unions—and ten generations of their innocent descendants—from the congregation of the LORD."
-				},
-				{
-					"id": "2_samuel_12.14",
-					"reference": "2 Samuel 12:14-18",
-					"quote": "God strikes David's newborn infant with a fatal seven-day illness specifically to punish David's sin."
+					"quote": "Excludes people of illegitimate birth—and ten generations of their innocent descendants—from entering the assembly."
 				},
 				{
 					"id": "deuteronomy_24.16",
 					"reference": "Deuteronomy 24:16",
-					"quote": "Commands that children must never be put to death for their fathers, insisting each person be punished only for their own sin."
+					"quote": "Commands that children must not be put to death for their fathers, insisting each person be put to death only for their own sin."
+				},
+				{
+					"id": "2_samuel_12.14-18",
+					"reference": "2 Samuel 12:14-18",
+					"quote": "God strikes David and Bathsheba's newborn infant with a fatal seven-day illness in response to David's sin."
 				},
 				{
 					"id": "ezekiel_18.20",
 					"reference": "Ezekiel 18:20",
-					"quote": "Declares unequivocally that a son shall not bear the guilt or punishment of his father's iniquity."
+					"quote": "Declares that a son shall not bear the guilt of his father's iniquity, nor a father bear the guilt of his son's."
 				}
 			],
-			"explanation": "While Deuteronomy 24:16 and Ezekiel 18:20 declare punishing children for a parent's offense unjust, God repeatedly threatens, legislates and personally carries out lethal punishment against infants and descendants for ancestral guilt (including Bathsheba's baby, Egyptian firstborns, Saul's seven grandsons and Amalekite infants).",
+			"explanation": "While Deuteronomy 24:16 and Ezekiel 18:20 reject punishing children for a parent's offense, other passages legislate, threaten and depict lethal divine punishment against infants and descendants for ancestral guilt (including David's infant, Egyptian firstborns, Saul's seven descendants and Amalekite infants).",
 			"classification": "Direct contradiction on collective punishment and infanticide"
 		},
 		{
 			"id": "everlasting_genital_cutting_vs_mutilation",
-			"subject": "Is male genital cutting an 'everlasting' divine requirement or useless flesh-mutilation?",
+			"subject": "Is male genital cutting an 'everlasting' divine requirement or meaningless 'mutilation'?",
 			"categories": ["genital_mutilation", "bodily_mutilation", "bodily_autonomy", "child_abuse"],
 			"passages": [
 				{
-					"id": "genesis_17.13-14",
-					"reference": "Genesis 17:13-14",
-					"quote": "Declares circumcision of infants and purchased slaves an everlasting covenant in their flesh, banishing any intact male."
+					"id": "genesis_17.10-14",
+					"reference": "Genesis 17:10-14",
+					"quote": "Declares circumcision of infants and purchased slaves an everlasting covenant in their flesh, cutting off any uncircumcised male from his people."
 				},
 				{
-					"id": "1_corinthians_7.18",
+					"id": "1_corinthians_7.18-19",
 					"reference": "1 Corinthians 7:18-19",
-					"quote": "Commands intact men not to get circumcised and states that circumcision means nothing."
+					"quote": "Instructs uncircumcised men not to become circumcised and states that circumcision is nothing."
 				},
 				{
-					"id": "galatians_5.2",
-					"reference": "Galatians 5:2",
-					"quote": "Warns that if believers allow themselves to be circumcised, Christ is of no value to them at all."
+					"id": "galatians_5.2-6",
+					"reference": "Galatians 5:2-6",
+					"quote": "Warns that if believers become circumcised, Christ will profit them nothing at all."
 				},
 				{
-					"id": "philippians_3.2",
-					"reference": "Philippians 3:2",
-					"quote": "Denounces those demanding physical circumcision as 'evil workers' and 'mutilators of the flesh.'"
+					"id": "philippians_3.2-3",
+					"reference": "Philippians 3:2-3",
+					"quote": "Denounces advocates of physical circumcision as 'dogs,' 'evil workers' and 'the mutilation.'"
 				}
 			],
-			"explanation": "The Old Testament mandates irreversible genital cutting on non-consenting infants and enslaved men as an 'everlasting' decree—even depicting God threatening murder over an uncircumcised child (Exodus 4:24-26)—whereas Paul forbids intact converts from undergoing it and brands its advocates flesh-mutilators.",
+			"explanation": "The Old Testament mandates irreversible genital cutting on non-consenting infants and enslaved men as an 'everlasting' covenant—even depicting a lethal divine encounter averted by flint circumcision (Exodus 4:24-26)—whereas Paul instructs uncircumcised converts not to undergo it and labels its proponents 'the mutilation.'",
 			"classification": "Direct contradiction on bodily mutilation"
 		},
 		{
@@ -1194,85 +1977,85 @@
 			"categories": ["genital_mutilation", "genetic_discrimination", "religious_persecution", "human_rights"],
 			"passages": [
 				{
-					"id": "deuteronomy_23.1_contra",
+					"id": "deuteronomy_23.1",
 					"reference": "Deuteronomy 23:1",
-					"quote": "Bars any man with crushed testicles or a severed penis from entering the assembly of the LORD."
+					"quote": "Excludes any man emasculated by crushing of the testicles or severing of the male organ from entering the assembly of the LORD."
 				},
 				{
 					"id": "isaiah_56.3-5",
 					"reference": "Isaiah 56:3-5",
-					"quote": "Promises compliant eunuchs a monument and a place inside God's house and walls better than sons and daughters."
+					"quote": "Promises observant eunuchs a memorial and a place inside God's house and walls better than sons and daughters."
 				},
 				{
-					"id": "acts_8.36-38",
-					"reference": "Acts 8:36-38",
+					"id": "acts_8.27-38",
+					"reference": "Acts 8:27-38",
 					"quote": "Philip baptizes an Ethiopian eunuch into the Christian community without hesitation or exclusion."
 				}
 			],
-			"explanation": "Mosaic law enforces harsh discrimination against victims of castration or genital trauma, excluding them from worship, whereas later prophetic and New Testament texts reverse that exclusion.",
+			"explanation": "Mosaic law bars victims of castration or severe genital trauma from entering the religious congregation, whereas later prophetic and New Testament texts reverse that exclusion.",
 			"classification": "Direct contradiction on genital-status discrimination"
 		},
 		{
 			"id": "child_and_human_sacrifice",
-			"subject": "Does God abhor human sacrifice or demand and accept human burnt offerings and executions?",
+			"subject": "Does God abhor human sacrifice or accept human burnt-offering vows and blood-atonement executions?",
 			"categories": ["human_sacrifice", "child_abuse", "killing", "collective_punishment"],
 			"passages": [
 				{
-					"id": "jeremiah_7.31",
-					"reference": "Jeremiah 7:31",
-					"quote": "Declares that burning sons and daughters in fire is something God never commanded and that never entered his mind."
-				},
-				{
 					"id": "leviticus_27.28-29",
 					"reference": "Leviticus 27:28-29",
-					"quote": "Rules that any human being devoted under a sacred ban to the LORD cannot be ransomed and must surely be put to death."
+					"quote": "Rules that any human being devoted to destruction under a sacred ban to the LORD cannot be ransomed and must surely be put to death."
 				},
 				{
-					"id": "judges_11.31-39",
-					"reference": "Judges 11:31-39",
-					"quote": "Empowered by the Spirit of the LORD, Jephthah vows and carries out the burnt-offering sacrifice of his virgin daughter, and is later praised in Hebrews 11:32."
+					"id": "judges_11.30-39",
+					"reference": "Judges 11:30-39",
+					"quote": "Jephthah vows a burnt offering to the LORD for military victory and carries out his vow upon his virgin daughter, and is later listed among heroes of faith in Hebrews 11:32."
 				},
 				{
-					"id": "2_samuel_21.6-14",
-					"reference": "2 Samuel 21:6-14",
-					"quote": "Seven descendants of Saul are executed and exposed 'before the LORD,' after which God accepts the entreaty for the land and ends a famine."
+					"id": "2_samuel_21.1-14",
+					"reference": "2 Samuel 21:1-14",
+					"quote": "Seven descendants of Saul are executed and exposed 'before the LORD' to atone for Saul's bloodguilt, after which God heeds prayer for the land and ends a famine."
+				},
+				{
+					"id": "jeremiah_7.31",
+					"reference": "Jeremiah 7:31",
+					"quote": "Declares that burning sons and daughters in fire is something God never commanded and that never entered his heart."
 				}
 			],
-			"explanation": "Prophetic passages claim human sacrifice is an unthinkable abomination, yet Levitical law forbids redeeming humans devoted to destruction, Jephthah burns his daughter to fulfill a vow to Yahweh without rebuke, and Yahweh ends a famine only after seven innocent men are executed before him.",
+			"explanation": "Prophetic texts condemn child sacrifice as an unthinkable abomination, yet Levitical law forbids ransoming humans devoted under the ban, Jephthah fulfills a burnt-offering vow on his daughter without textual rebuke, and a three-year famine ends after seven of Saul's descendants are executed before the LORD.",
 			"classification": "Direct contradiction on human sacrifice"
 		},
 		{
 			"id": "bodily_mutilation_retaliation_vs_nonviolence",
-			"subject": "Pitiless bodily mutilation ('eye for an eye') versus turning the other cheek",
+			"subject": "Pitiless bodily retaliation ('eye for an eye') versus turning the other cheek",
 			"categories": ["bodily_mutilation", "cruelty_and_torture", "death_penalty"],
 			"passages": [
 				{
-					"id": "deuteronomy_19.21",
-					"reference": "Deuteronomy 19:21",
-					"quote": "Commands showing zero pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot."
-				},
-				{
 					"id": "leviticus_24.19-20",
 					"reference": "Leviticus 24:19-20",
-					"quote": "Mandates inflicting the exact fracture, eye-destruction or tooth-loss on an offender that he caused another."
+					"quote": "Mandates inflicting the same fracture, eye-injury or tooth-loss on an offender that he caused another."
 				},
 				{
-					"id": "deuteronomy_25.11-12_contra",
+					"id": "deuteronomy_19.21",
+					"reference": "Deuteronomy 19:21",
+					"quote": "Commands showing no pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot."
+				},
+				{
+					"id": "deuteronomy_25.11-12",
 					"reference": "Deuteronomy 25:11-12",
-					"quote": "Commands cutting off a woman's hand without pity for seizing an attacker's genitals while defending her husband."
+					"quote": "Orders cutting off a woman's hand without pity for seizing an opponent's genitals while rescuing her husband."
 				},
 				{
 					"id": "matthew_5.38-39",
 					"reference": "Matthew 5:38-39",
-					"quote": "Explicitly cites 'eye for an eye, tooth for tooth' and overturns it, instructing followers not to resist violently and to turn the other cheek."
+					"quote": "Explicitly cites 'an eye for an eye and a tooth for a tooth' and sets it aside, instructing followers not to resist an evil person and to turn the other cheek."
 				}
 			],
-			"explanation": "God's supposedly immutable law explicitly mandates pitiless judicial mutilation and bodily maiming, which Jesus directly quotes and repudiates.",
+			"explanation": "Mosaic law mandates pitiless judicial maiming and retaliatory injury, which Jesus directly cites and overturns in the Sermon on the Mount.",
 			"classification": "Direct contradiction on judicial mutilation and violence"
 		},
 		{
 			"id": "peace_and_family_love_vs_sword_and_hatred",
-			"subject": "Honoring family and bringing peace versus demanding family hatred and bringing a sword",
+			"subject": "Honoring family and proclaiming peace versus demanding family hatred and bringing a sword",
 			"categories": ["family_violence", "religious_persecution"],
 			"passages": [
 				{
@@ -1281,22 +2064,22 @@
 					"quote": "Commands honoring one's father and mother."
 				},
 				{
+					"id": "matthew_10.34-36",
+					"reference": "Matthew 10:34-36",
+					"quote": "Jesus declares he did not come to bring peace on earth, but a sword—setting sons, daughters and in-laws at variance against their own households."
+				},
+				{
 					"id": "luke_2.14",
 					"reference": "Luke 2:14",
 					"quote": "Proclaims peace on earth and goodwill toward humanity at Jesus' birth."
 				},
 				{
-					"id": "matthew_10.34-36",
-					"reference": "Matthew 10:34-36",
-					"quote": "Jesus declares he did not come to bring peace on earth, but a sword—to turn sons, daughters and in-laws into enemies within their own households."
-				},
-				{
 					"id": "luke_14.26",
 					"reference": "Luke 14:26",
-					"quote": "Jesus states that anyone coming to him who does not hate their own father, mother, spouse, children, brothers and sisters cannot be his disciple."
+					"quote": "Jesus states that anyone coming to him who does not hate their own father, mother, wife, children, brothers and sisters cannot be his disciple."
 				}
 			],
-			"explanation": "Biblical commands to honor parents and proclamations of peace collide directly with sectarian demands to sever family bonds, cultivate household enmity and 'hate' one's closest relatives for religious loyalty.",
+			"explanation": "Commands to honor parents and angelic proclamations of peace stand in sharp tension with demands to divide households and 'hate' one's closest family members for discipleship.",
 			"classification": "Direct contradiction on family loyalty and peace"
 		}
 	]
